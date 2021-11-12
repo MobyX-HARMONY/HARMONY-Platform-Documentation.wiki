@@ -12,3 +12,8 @@ This is a list of terms that are used in the HARMONY Modeling Suite (HMS).
 * __Experiment__: Represents the basic unit of analysis of the platform. It corresponds to a single run of all the components that are specified in the Project Template for its hosting Project. We distinguish between: 
   * __Default Experiment__: This is generated automatically when a project is created. By running it, the Planner can obtain a baseline over the project. Each Project has a single Default Experiment. 
   * __Alternative Experiment__: It is specified by changing one or more of the values used in the input parameters of the Default Experiment. By running it, the Planner can obtain results that can be compared to other experiments in the same project (including the Default Experiment). Each Project has zero or more Alternative Experiments. 
+
+***
+
+Here is a graphical overview of the complete flow in the HMS: 
+[[/images/HMS-flow.png| HMS flow]]
