@@ -92,3 +92,5 @@ able to start the component (by providing also the necessary inputs) that correp
 requested to run via the Web UI.  
 
 1. `TODO: Describe the process of integrating the visualization (dash) templates.` 
+
+1. `TODO: Describe the process of creating the component.json, with all the inputs and output parameters of the component.`
