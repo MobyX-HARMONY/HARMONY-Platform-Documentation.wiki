@@ -1,4 +1,4 @@
-## Steps performed by developers of individual components
+## Steps performed by HARMONY MS developers (of individual components)
 
 To enhance the HARMOMY MS with your custom functionality, the developer of HARMONY MS Component needs to follow the 
 following steps to prepare their code and make it available as a Component in the HARMONY MS:  
@@ -94,3 +94,8 @@ requested to run via the Web UI.
 1. `TODO: Describe the process of integrating the visualization (dash) templates.` 
 
 1. `TODO: Describe the process of creating the component.json, with all the inputs and output parameters of the component.`
+
+## Steps performed by HARMONY MS modelers 
+
+Once all the above steps are performed, then the new component can be used to within a project template. This process is 
+straightforward and will be supported directly by the HARMONY MS Web UI.
