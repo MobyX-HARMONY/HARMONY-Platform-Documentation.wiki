@@ -1,3 +1,5 @@
+## Steps performed by developers of individual components
+
 To enhance the HARMOMY MS with your custom functionality, the developer of HARMONY MS Component needs to follow the 
 following steps to prepare their code and make it available as a Component in the HARMONY MS:  
 
@@ -68,7 +70,8 @@ as a comment below the definition of an output.
 1. Make sure that at the very end of the execution of your code, you send a periodic progress mesage via Kafka with 
 100\% progress.  
 
-___
+
+## Steps performed by HARMONY MS integrators
 
 Once the above steps have been completed, the integrators of the HARMONY MS need to still perform some extra steps, 
 in particular: 
