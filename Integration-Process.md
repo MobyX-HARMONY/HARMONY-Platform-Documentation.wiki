@@ -4,7 +4,7 @@ To enhance the HARMOMY MS with your custom functionality, the developer of HARMO
 following steps to prepare their code and make it available as a Component in the HARMONY MS:  
 
 1. Clone the [TemplateProject](https://github.com/MobyX-HARMONY/TemplateProject) and create a new branch off of the 
-main branch of the (you need to first be given access to the Github project, since it's a private one). Give the branch 
+main branch (you need to first be given access to the Github project, since it's a private one). Give the branch 
 a name that corresponds to the component you are contributing.
 
 1. Add your (Python) code in the `src/consumer` folder. This folder has initially the following structure: 
