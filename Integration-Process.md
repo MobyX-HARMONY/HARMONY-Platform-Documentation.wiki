@@ -92,7 +92,7 @@ of the original branch) under the `protos` folder.
 Add a new method `send_start_X` where `X` is the name of the modelId of the new component.
 Commit the push the changes in this Github project! 
 
-1. Update the method `start_scenario` in the main HARMONY Platform project, file `controllers/scenarios.py` to be 
+1. In the main HARMONY Platform project, file `controllers/scenarios.py`: Add a new `KafkaMessageSender` for this model at the beginning of the file and update the method `start_scenario`  to be 
 able to start the component (by providing also the necessary inputs) that correponds to the experiment the user 
 requested to run via the Web UI.  
 
