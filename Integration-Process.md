@@ -87,7 +87,7 @@ of the original branch) under the `protos` folder. Update the `check_for_start_m
 `kafka_message_receiver.py` to include the `ProtobufDeserializer` corresponding to the new `proto` file. 
 Commit the push the changes in this Github project! 
 
-1. Update the method `start_experiment` in the main HARMONY Platform project, file `controllers/experiments.py` to be 
+1. Update the method `start_scenario` in the main HARMONY Platform project, file `controllers/scenarios.py` to be 
 able to start the component (by providing also the necessary inputs) that correponds to the experiment the user 
 requested to run via the Web UI.  
 
