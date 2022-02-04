@@ -96,6 +96,8 @@ Commit the push the changes in this Github project!
 able to start the component (by providing also the necessary inputs) that correponds to the experiment the user 
 requested to run via the Web UI.  
 
+1. Build the server without cache (to reload the interfaces): `sudo docker build --no-cache server`
+
 1. `TODO: Describe the process of integrating the visualization (dash) templates.` 
 
 1. `TODO: Describe the process of creating the component.json, with all the inputs and output parameters of the component.`
