@@ -83,8 +83,11 @@ and implements its abstract method `def start_message_received(self, json_msg)`.
 
 1. Create the `proto` file with the specification of the inputs of the component and add it to the 
 [harmony_inteface](https://github.com/MobyX-HARMONY/harmony_interface) Github project, in a new folder (with the name 
-of the original branch) under the `protos` folder. Update the `check_for_start_messages` method in 
+of the original branch) under the `protos` folder. 
+
+1. Update the `check_for_start_messages` method in 
 `kafka_message_receiver.py` to include the `ProtobufDeserializer` corresponding to the new `proto` file. 
+Add a new method `send_start_X` where `X` is the name of the modelId of the new component.
 Commit the push the changes in this Github project! 
 
 1. Update the method `start_scenario` in the main HARMONY Platform project, file `controllers/scenarios.py` to be 
