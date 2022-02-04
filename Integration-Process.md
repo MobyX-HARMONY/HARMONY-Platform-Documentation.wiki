@@ -81,6 +81,8 @@ in particular:
 [KafkaMessageReceiver](https://github.com/MobyX-HARMONY/harmony_interface/blob/main/harmony_interface/kafka_message_receiver.py) 
 and implements its abstract method `def start_message_received(self, json_msg)`. 
 
+1. Update the `docker-compose.yml` to add a new service with the name of the new component.
+
 1. Create the `proto` file with the specification of the inputs of the component and add it to the 
 [harmony_inteface](https://github.com/MobyX-HARMONY/harmony_interface) Github project, in a new folder (with the name 
 of the original branch) under the `protos` folder. 
