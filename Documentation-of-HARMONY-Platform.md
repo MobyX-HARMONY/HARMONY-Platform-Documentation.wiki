@@ -1,4 +1,6 @@
-## Introduction
+This page is the starting point for the documentation of the HARMONY Platform. 
+
+## Contents
 
 [Glossary](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/wiki/Glossary)
 
