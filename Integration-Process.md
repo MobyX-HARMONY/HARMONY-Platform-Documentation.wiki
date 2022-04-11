@@ -77,7 +77,17 @@ Once the above steps have been completed, the integrators of the HARMONY MS need
 in particular: 
 
 1. Take the code pushed to the branch of the Github `TemplateProject` and add it to the main HARMONY Platform project 
-(private project). Refactor the `consumer.py` in the provided code to have a class that inherits from 
+(private project). 
+
+1. Check that the `requirements.txt` includes the following lines (and add them if needed):
+    ```
+    protobuf==3.15.7
+    confluent-kafka==1.6.1
+    python-schema-registry-client==1.8.1
+    requests==2.7.0
+    ```
+
+1. Refactor the `consumer.py` in the provided code to have a class that inherits from 
 [KafkaMessageReceiver](https://github.com/MobyX-HARMONY/harmony_interface/blob/main/harmony_interface/kafka_message_receiver.py) 
 and implements its abstract method `def start_message_received(self, json_msg)`. 
 
