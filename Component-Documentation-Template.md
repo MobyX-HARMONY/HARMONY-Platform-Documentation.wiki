@@ -22,7 +22,7 @@ E.g. how to change a default value that prescribes whether calibration will be d
 
 ## Inputs
 Link to dummy input data
-* [LICENCE](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/blob/main/LICENSE)
+* [LICENCE](https://raw.githubusercontent.com/MobyX-HARMONY/HARMONY-Platform-Documentation/main/dummy_files/rem/inputs/sampleinput.csv)
 
 ## Outputs
 Link to dummy input data
