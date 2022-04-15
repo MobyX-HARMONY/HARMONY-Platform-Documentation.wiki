@@ -5,18 +5,26 @@ General introduction of the software component/model.
 - Scope
 - Formulation
 - Interaction with other models of the HARMONY MS
+- link to theoretical background and analysis in HARMONY deliverable
 
-## Model description
-Description of the software structure of the component.
+## How to run
+What is the start script?
+
+## Expected output
+E.g.: If the model successfully runs, one should see X files generated in Y folder
+
+## Code structure
+Description of the software structure of the component (figure/picture of the folder breakdown with some explanation)
+
+## Extension points
+How to do simple modification to the model (which files/folders to look at)
+E.g. how to change a default value that prescribes whether calibration will be done. 
 
 ## Inputs
-Details of input files.
+Link to dummy input data
 
 ## Outputs
-Description of outputs.
+Link to dummy input data
 
 ## Requirements/dependencies
-Specification of model requirements
-
-## References
-List of references
+Where are the requirements listed? if in requirements.py, just say this.
