@@ -85,6 +85,7 @@ in particular:
     confluent-kafka==1.6.1
     python-schema-registry-client==1.8.1
     requests==2.7.0
+    git+https://github.com/MobyX-HARMONY/harmony_interface.git
     ```
 
 1. Refactor the `consumer.py` in the provided code to have a class that inherits from 
