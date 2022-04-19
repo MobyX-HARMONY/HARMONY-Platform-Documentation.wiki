@@ -92,6 +92,12 @@ in particular:
 [KafkaMessageReceiver](https://github.com/MobyX-HARMONY/harmony_interface/blob/main/harmony_interface/kafka_message_receiver.py) 
 and implements its abstract method `def start_message_received(self, json_msg)`. 
 
+1. After each line that generates an output file add the following line: 
+    ```
+    kafkaHandler.send_progress_and_outputs(scenarioId, <progress>, [{'key': <output_key>, 'value': outputs[<output_key>]}])
+    ```
+    Make sure that the last output created sets the `<progress>` to 100.
+
 1. Update the `docker-compose.yml` to add a new service with the name of the new component.
 
 1. Create the `proto` file with the specification of the inputs of the component and add it to the 
