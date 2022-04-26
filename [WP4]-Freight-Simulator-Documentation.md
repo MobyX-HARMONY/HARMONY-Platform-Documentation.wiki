@@ -22,11 +22,11 @@ E.g. how to change a default value that prescribes whether calibration will be d
 
 ## Inputs
 Link to dummy input data
-* [Sample_REM_Input](https://raw.githubusercontent.com/MobyX-HARMONY/HARMONY-Platform-Documentation/main/dummy_files/fs/inputs/sampleinput.csv)
+* [Sample_FS_Input](https://raw.githubusercontent.com/MobyX-HARMONY/HARMONY-Platform-Documentation/main/dummy_files/fs/inputs/sampleinput.csv)
 
 ## Outputs
 Link to dummy input data
-* [Sample_REM_Output](https://raw.githubusercontent.com/MobyX-HARMONY/HARMONY-Platform-Documentation/main/dummy_files/fs/outputs/sampleoutput.csv)
+* [Sample_FS_Output](https://raw.githubusercontent.com/MobyX-HARMONY/HARMONY-Platform-Documentation/main/dummy_files/fs/outputs/sampleoutput.csv)
 
 
 ## Requirements/dependencies
