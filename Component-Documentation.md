@@ -1,1 +1,1 @@
-bla
+Here comes the list of WPs or components. 
