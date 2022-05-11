@@ -9,6 +9,7 @@ General introduction of the software component/model.
 
 ## How to run
 What is the start script?
+Launch_LUTI_Application.py is the first script the user should use in order to run the model.
 
 ## Expected output
 E.g.: If the model successfully runs, one should see X files generated in Y folder
