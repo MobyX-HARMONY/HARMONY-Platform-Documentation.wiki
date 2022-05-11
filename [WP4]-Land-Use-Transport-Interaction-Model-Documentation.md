@@ -9,10 +9,10 @@ General introduction of the software component/model.
 
 ## How to run
 What is the start script?
-Launch_LUTI_Application.py is the first script the user should use in order to run the model.
+Launch_LUTI_Application.py is the first script the user should use in order to run the model. The user should select the case study that wants to run.
 
 ## Expected output
-E.g.: If the model successfully runs, one should see X files generated in Y folder
+E.g.: If the model successfully runs, one should see X files generated in model-runs folder
 
 ## Code structure
 Description of the software structure of the component (figure/picture of the folder breakdown with some explanation)
