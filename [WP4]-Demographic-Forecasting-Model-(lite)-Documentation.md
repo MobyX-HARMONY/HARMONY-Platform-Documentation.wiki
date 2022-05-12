@@ -18,6 +18,7 @@ In particular, once population and households are computed, addition outputs are
 
 ## How to run
 What is the start script?
+***config full /| config pop only***
 
 ## Expected output
 E.g.: If the model successfully runs, one should see X files generated in Y folder
@@ -30,6 +31,7 @@ How to do simple modification to the model (which files/folders to look at)
 E.g. how to change a default value that prescribes whether calibration will be done. 
 
 ## Inputs
+***zone mapping***
 Link to dummy input data
 * [Sample_DFM_lite_Input](https://raw.githubusercontent.com/MobyX-HARMONY/HARMONY-Platform-Documentation/main/dummy_files/dfm_lite/inputs/sampleinput.csv)
 
