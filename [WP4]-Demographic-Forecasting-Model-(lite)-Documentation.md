@@ -53,15 +53,35 @@ Instead, if one has direct access to the `config` file, it is possible to change
 Also, in the `config` file, one can change the threshold used for the consistency check, as explained in the [Code structure](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/wiki/%5BWP4%5D-Demographic-Forecasting-Model-(lite)-Documentation#code-structure) section.
 
 ## Inputs
-***zone mapping***
+As shown in the [Sample inputs](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/tree/main/dummy_files/dfm_lite/inputs), the inputs required for the **DFM lite**, in both the configurations, are:
+- population
+- population rate
+- zone mapping
+- years
 
-Link to dummy input data
-* [Sample_DFM_lite_Input](https://raw.githubusercontent.com/MobyX-HARMONY/HARMONY-Platform-Documentation/main/dummy_files/dfm_lite/inputs/sampleinput.csv)
+In particular, `years` is used to set the list of base year and projected years. Instead, the `zone mapping` is used to link the population rate to the population, as explained in the [Code Structure](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/wiki/%5BWP4%5D-Demographic-Forecasting-Model-(lite)-Documentation#code-structure) section.
+
+If one set the `full` mode, other inputs are required:
+- households
+- households rate
+- university housing
+- university share
+
+`Households` and `households rate` are used as `population` and `population rate`. Instead, `University housing` is the number of students living in the university housings at base year, by zone. Last, `University share` is the share of the university population, with respect to the whole population, per each age class at base year. 
 
 ## Outputs
-Link to dummy input data
-* [Sample_DFM_lite_Output](https://raw.githubusercontent.com/MobyX-HARMONY/HARMONY-Platform-Documentation/main/dummy_files/dfm_lite/outputs/sampleoutput.csv)
+As output, the **DFM lite** produces two main files:
+- results population
+- results households
+These files contain a value for each zone, year, age class and gender. The first is related to population, and the second to households. To have a complete overview of the results, not only the absolute values are saved, but also the rates used. For the base year, the rate is not used, and in the output is saved as `nan` (*non a number*).
 
+Additionally, school and university aggregations are computed, as explained in the [Code Structure](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/wiki/%5BWP4%5D-Demographic-Forecasting-Model-(lite)-Documentation#code-structure) section. So, other outputs are saved:
+- total population (json format)
+- population distribution (base year and projected year)
+- pupils (base year and projected year)
+- university population (base year and projected year)
+
+A list of sample outputs is available in the [Sample output](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/tree/main/dummy_files/dfm_lite/outputs) section.
 
 ## Requirements/dependencies
 All the python packages required to run the **DFM lite** are listed in the `requirements.txt` file. The list contains both the names of the packages, and the version used.
