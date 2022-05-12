@@ -5,18 +5,20 @@ The Demographic Forecasting Model LITE is designed to require only few inputs to
 
 The model is fed by the initial values and the future growth rates. Based on these parameters, the core equation is the same for population and households. More in details, the equations are computed on a yearly basis, for each zone, age class and gender used to collect the input data. 
 
-#### Interaction with other models of the HARMONY MS
-The **Demographic Forecasting Model (DFM) lite** is the first element of the model framework. Thus, the input data are directly collected, typically from the national statistical databases. On the contrary, the outputs computed by the **DFM lite** feed several models:
-- [Land Use Transport Interaction Model](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/wiki/%5BWP4%5D-Land-Use-Transport-Interaction-Model-Documentation)
-- [Regional Economy Model](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/wiki/%5BWP4%5D-Regional-Economy-Model-Documentation)
-- [Synthetic Population Model](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/wiki/%5BWP4%5D-Synthetic-Population-Model-Documentation)
+- **Interaction with other models of the HARMONY MS**
 
-In particular, once population and households are computed, addition outputs are extracted to feed the other MS models. For the **REM**, the total population by year is calculated adding up all the categories. For the **LUTI**, school aged population are estimated on the basis of the age distribution. Also, university population is computed on the basis of population, specific population share and university housings' population.
+    The **Demographic Forecasting Model (DFM) lite** is the first element of the model framework. Thus, the input data are directly collected, typically from the national statistical databases. On the contrary, the outputs computed by the **DFM lite** feed several models:
+    - [Land Use Transport Interaction Model](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/wiki/%5BWP4%5D-Land-Use-Transport-Interaction-Model-Documentation)
+    - [Regional Economy Model](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/wiki/%5BWP4%5D-Regional-Economy-Model-Documentation)
+    - [Synthetic Population Model](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/wiki/%5BWP4%5D-Synthetic-Population-Model-Documentation)
 
-In addition to the whole dataset, the same results are saved both for the base year, and for the projection year, as separate outputs.
+    In particular, once population and households are computed, addition outputs are extracted to feed the other MS models. For the **REM**, the total population by year is calculated adding up all the categories. For the **LUTI**, school aged population are estimated on the basis of the age distribution. Also, university population is computed on the basis of population, specific population share and university housings' population.
 
-#### Link to theoretical background and analysis in HARMONY deliverable
-\[*TO DO*\]
+    In addition to the whole dataset, the same results are saved both for the base year, and for the projection year, as separate outputs.
+
+- **Link to theoretical background and analysis in HARMONY deliverable**
+
+    \[*TO DO*\]
 
 ## How to run
 In order to run the model, no options are required. All the configuration options are read from the `config` file, like all the other models of the **HARMONY MS**.
@@ -42,18 +44,13 @@ Second, the `zone mapping` is read. This mapping is coded to make possible to us
 Once the input data are read and arranged with the same zone distribution, the equations of the model are computed. With the whole matrixes computed, the results are aggregated for school pupils and university population. At the moment the classes used to aggregate school and university population are hard-coded in the model, so these classes must be used in the input files.
 Last, before saving the results, a coherence check is performed. Due to population and households are computed as two parallel models, the code checks if the results are similar. A difference threshold between population and households outputs (e.g.: 10%) is set in the `config` file. For each pair of year and zone that exceeds the threshold, a warning line is wrote in the log file, indicating the pair in question.
 
-Finally, the output files are generated and stored in the `/output/area` folder. In addition, for each run the whole set of input used, output generated and log file is saved in the `RUN_INFO` folder, in a subfolder named with the current date and time. One can choose to save this folder or not, changing the specific flag in the `config` file.
+Finally, the output files are generated and stored in the `/output/area` folder. 
 
 ## Extension points
-How to do simple modification to the model (which files/folders to look at)
-E.g. how to change a default value that prescribes whether calibration will be done. 
+Through the **HARMONY MS** one can set only the years to export as single files. All the possible configurations in the age classes are made through the input files. These files must be named as the [sample input files](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/tree/main/dummy_files/dfm_lite/inputs) and all the files must contain the same age classes. One can set different age classes, without any restriction in the format, as long as all the files are coherent. At the moment, the school age classes are hard-coded in the model, thus the classes used as school classes must exist in the age classes. 
+Instead, if one has direct access to the `config` file, it is possible to change the classes used to aggregate the school population. This way, it is possible to change all the age classes. Note that there is no limit in the format of the age classes, since are read as string. The only constraint is the consistency between the different input files.
 
-
-
-All the possible configurations are made trough the input files. These files must be named as the [sample input files](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/tree/main/dummy_files/dfm_lite/inputs) and all the files must contain the same age classes. One can set different age classes, without any restriction in the format, as long as all the files are coherent. At the moment are hard-coded
-
-
-
+Also, in the `config` file, one can change the threshold used for the consistency check, as explained in the [Code structure](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/wiki/%5BWP4%5D-Demographic-Forecasting-Model-(lite)-Documentation#code-structure) section.
 
 ## Inputs
 ***zone mapping***
@@ -67,4 +64,4 @@ Link to dummy input data
 
 
 ## Requirements/dependencies
-Where are the requirements listed? if in requirements.py, just say this.
+All the python packages required to run the **DFM lite** are listed in the `requirements.txt` file. The list contains both the names of the packages, and the version used.
