@@ -5,7 +5,7 @@ The Demographic Forecasting Model LITE is designed to require only few inputs to
 
 The model is fed by the initial values and the future growth rates. Based on these parameters, the core equation is the same for population and households. More in details, the equations are computed on a yearly basis, for each zone, age class and gender used to collect the input data. 
 
-### Interaction with other models of the HARMONY MS
+#### Interaction with other models of the HARMONY MS
 
 - link to theoretical background and analysis in HARMONY deliverable
 
