@@ -6,7 +6,10 @@ The Demographic Forecasting Model LITE is designed to require only few inputs to
 The model is fed by the initial values and the future growth rates. Based on these parameters, the core equation is the same for population and households. More in details, the equations are computed on a yearly basis, for each zone, age class and gender used to collect the input data. 
 
 #### Interaction with other models of the HARMONY MS
-
+The **Demographic Forecasting Model (DFM) lite** is the first element of the model framework. Thus, the input data are directly collected, tipically from the national statistical databases. On the contrary, the outputs computed by the **DFM lite** feed several models:
+- [Land Use Transport Interaction Model](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/wiki/%5BWP4%5D-Land-Use-Transport-Interaction-Model-Documentation)
+- [Regional Economy Model](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/wiki/%5BWP4%5D-Regional-Economy-Model-Documentation)
+- [Synthetic Population Model](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/wiki/%5BWP4%5D-Synthetic-Population-Model-Documentation)
 
 #### Link to theoretical background and analysis in HARMONY deliverable
 
