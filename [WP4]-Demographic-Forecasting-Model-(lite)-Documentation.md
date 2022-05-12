@@ -18,7 +18,7 @@ In particular, once population and households are computed, addition outputs are
 
 ## How to run
 What is the start script?
-***config full /| config pop only***
+***config full \| config pop only***
 
 ## Expected output
 E.g.: If the model successfully runs, one should see X files generated in Y folder
