@@ -3,7 +3,6 @@
 ## Introduction
 The Demographic Forecasting Model LITE is designed to require only few inputs to estimate directly the evolution of population and households with basic equations. The idea is to use this model for simplified applications e.g., when there is no possibility to collect all the inputs needed for the SPENCER model. 
 - Scope
-    Try 
 - Formulation
 - Interaction with other models of the HARMONY MS
 - link to theoretical background and analysis in HARMONY deliverable
