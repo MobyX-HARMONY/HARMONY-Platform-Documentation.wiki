@@ -11,19 +11,26 @@ The **Demographic Forecasting Model (DFM) lite** is the first element of the mod
 - [Regional Economy Model](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/wiki/%5BWP4%5D-Regional-Economy-Model-Documentation)
 - [Synthetic Population Model](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/wiki/%5BWP4%5D-Synthetic-Population-Model-Documentation)
 
-In particular, once population and households are computed, addition outputs are extracted to feed the other MS models. For the **REM**, the total population by year is calculated adding up all the categories. For the **LUTI**, school aged population are estimated on the basis of the age distribution. 
+In particular, once population and households are computed, addition outputs are extracted to feed the other MS models. For the **REM**, the total population by year is calculated adding up all the categories. For the **LUTI**, school aged population are estimated on the basis of the age distribution. Also, university population is computed on the basis of population, specific population share and university housings' population.
+
+In addition to the whole dataset, the same results are saved both for the base year, and for the projection year, as separate outputs.
 
 #### Link to theoretical background and analysis in HARMONY deliverable
 \[*TO DO*\]
 
 ## How to run
-What is the start script?
-***config full \| config pop only***
+In order to run the model, no options are required. All the configuration options are read from the 'config' file, like all the other models of the **HARMONY MS**.
+
+The **DFM lite** is coded to run in two configuration: *full* and *population only*. In the MS this double configuration is built as two different components. in the *population only* mode, all the households inputs, equations and outputs are ignored.
+
+Either way, one can set two single years to export, e.g.: base year and projection years. Apart from that, all the possible configurations are made trough the input files. These files must be named as the [sample input files](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/tree/main/dummy_files/dfm_lite/inputs) and all the files must contain the same age classes. One can set different age classes, without any restriction in the format, as long as all the files are coherent. 
 
 ## Expected output
 E.g.: If the model successfully runs, one should see X files generated in Y folder
 
 ## Code structure
+***coherence check***
+
 Description of the software structure of the component (figure/picture of the folder breakdown with some explanation)
 
 ## Extension points
