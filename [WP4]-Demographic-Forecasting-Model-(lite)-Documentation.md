@@ -21,7 +21,7 @@ In addition to the whole dataset, the same results are saved both for the base y
 ## How to run
 In order to run the model, no options are required. All the configuration options are read from the `config` file, like all the other models of the **HARMONY MS**.
 
-The **DFM lite** is coded to run in two configuration: `full` and `population only`. In the MS this double configuration is built as two different components. in the *population only* mode, all the households inputs, equations and outputs are ignored.
+The **DFM lite** is coded to run in two configuration: `full` and `population only`. In the MS this double configuration is built as two different components. In the `population only` mode, all the households inputs, equations and outputs are ignored.
 
 Either way, one can set two single years to export, e.g.: base year and projection years. Also, as explained in the *Code structure* section, the model is able to check the coherence between population and households output. To do this, a threshold is set in the `config` file, thus it is possible to change this threshold to check major or minor differences.
 
@@ -33,14 +33,14 @@ Regarding the outputs saved for the single years, the year set is contained in t
 The code is made of two python files:
 - main.py
 - config.py
+Additionally, all the steps of the model (input checks, parameters used, equations, etc.) are stored in the `demo.log` file during each run.
+
 All the configurations, file paths and parameters are in the config file. A dictionary collects all this information, and is read by the main file.
 First, the main checks if the input files exists, and if they contains the same age classes. Also, the rates must contain all the modelled years - except the first - so the code checks if the rates are available for all the years specified as input.
 Second, the `zone mapping` is read. This mapping is coded to make possible to use one zone distribution for the population and households population, and another zone distribution for the rates. The reason is that the rates are often available in a more aggregate way (even at national level, in principle). To match the population values and the rates, one of the first functions of the DFM lite associates a rate (mapped with macro-zones) to each of the zones.
 
-Once the input data are read and arranged with the same zone distribution, the equations of the model are computed. With the whole matrixes computed, the results are aggregated for school pupils and university population.
-
-***coherence check***
-
+Once the input data are read and arranged with the same zone distribution, the equations of the model are computed. With the whole matrixes computed, the results are aggregated for school pupils and university population. At the moment the classes used to aggregate school and university population are hard-coded in the model, so these classes must be used in the input files.
+Last, before saving the results, a coherence check is performed. Due to population and households are computed as two parallel models, the code checks if the results are similar. A difference threshold (e.g.: 10%) is set in the `config` file: for each pair of year and zone that exceeds the threshold, a warning is wrote in the log file.
 
 ## Extension points
 How to do simple modification to the model (which files/folders to look at)
@@ -48,7 +48,7 @@ E.g. how to change a default value that prescribes whether calibration will be d
 
 
 
-All the possible configurations are made trough the input files. These files must be named as the [sample input files](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/tree/main/dummy_files/dfm_lite/inputs) and all the files must contain the same age classes. One can set different age classes, without any restriction in the format, as long as all the files are coherent. 
+All the possible configurations are made trough the input files. These files must be named as the [sample input files](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/tree/main/dummy_files/dfm_lite/inputs) and all the files must contain the same age classes. One can set different age classes, without any restriction in the format, as long as all the files are coherent. At the moment are hard-coded
 
 
 
