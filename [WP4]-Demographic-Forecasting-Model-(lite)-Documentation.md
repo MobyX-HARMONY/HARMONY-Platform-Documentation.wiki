@@ -8,7 +8,7 @@ The model is fed by the initial values and the future growth rates. Based on the
 #### Interaction with other models of the HARMONY MS
 
 
-####link to theoretical background and analysis in HARMONY deliverable
+#### Link to theoretical background and analysis in HARMONY deliverable
 
 ## How to run
 What is the start script?
