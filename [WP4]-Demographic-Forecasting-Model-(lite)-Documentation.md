@@ -37,6 +37,8 @@ All the configurations, file paths and parameters are in the config file. A dict
 First, the main checks if the input files exists, and if they contains the same age classes. Also, the rates must contain all the modelled years - except the first - so the code checks if the rates are available for all the years specified as input.
 Second, the `zone mapping` is read. This mapping is coded to make possible to use one zone distribution for the population and households population, and another zone distribution for the rates. The reason is that the rates are often available in a more aggregate way (even at national level, in principle). To match the population values and the rates, one of the first functions of the DFM lite associates a rate (mapped with macro-zones) to each of the zones.
 
+Once the input data are read and arranged with the same zone distribution, the equations of the model are computed. With the whole matrixes computed, the results are aggregated for school pupils and university population.
+
 ***coherence check***
 
 
