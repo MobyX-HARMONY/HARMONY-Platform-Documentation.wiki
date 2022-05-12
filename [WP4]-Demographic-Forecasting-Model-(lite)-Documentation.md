@@ -21,12 +21,13 @@ In addition to the whole dataset, the same results are saved both for the base y
 ## How to run
 In order to run the model, no options are required. All the configuration options are read from the 'config' file, like all the other models of the **HARMONY MS**.
 
-The **DFM lite** is coded to run in two configuration: *full* and *population only*. In the MS this double configuration is built as two different components. in the *population only* mode, all the households inputs, equations and outputs are ignored.
+The **DFM lite** is coded to run in two configuration: ***full*** and ***population only***. In the MS this double configuration is built as two different components. in the *population only* mode, all the households inputs, equations and outputs are ignored.
 
-Either way, one can set two single years to export, e.g.: base year and projection years. Apart from that, all the possible configurations are made trough the input files. These files must be named as the [sample input files](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/tree/main/dummy_files/dfm_lite/inputs) and all the files must contain the same age classes. One can set different age classes, without any restriction in the format, as long as all the files are coherent. 
+Either way, one can set two single years to export, e.g.: base year and projection years. Also, as explained in the *Code structure* section, the model is able to check the coherence between population and households output. To do this, a threshold is set in the 'config' file, thus it is possible to change this threshold to check major or minor differences.
 
 ## Expected output
-E.g.: If the model successfully runs, one should see X files generated in Y folder
+All the output previously described are saved in the output folder, in a subfolder named as the study area. So, if one is working on Oxfordshire data, the output will be saved in the '/output/oxfordshire' folder. All the outputs are saved as comma separated values (csv) except the total population built for the **REM** model, that is saved in the *json* format.
+Regarding the outputs saved for the single years, the filename contains the year. So, if one specify as input that the single years should be 2019 and 2030, he will obtain PopDistr_2019.csv and PopDistr_2030.csv, as additional population outputs.
 
 ## Code structure
 ***coherence check***
@@ -36,6 +37,13 @@ Description of the software structure of the component (figure/picture of the fo
 ## Extension points
 How to do simple modification to the model (which files/folders to look at)
 E.g. how to change a default value that prescribes whether calibration will be done. 
+
+
+
+All the possible configurations are made trough the input files. These files must be named as the [sample input files](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/tree/main/dummy_files/dfm_lite/inputs) and all the files must contain the same age classes. One can set different age classes, without any restriction in the format, as long as all the files are coherent. 
+
+
+
 
 ## Inputs
 ***zone mapping***
