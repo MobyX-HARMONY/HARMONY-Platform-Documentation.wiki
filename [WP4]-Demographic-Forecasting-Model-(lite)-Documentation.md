@@ -19,20 +19,26 @@ In addition to the whole dataset, the same results are saved both for the base y
 \[*TO DO*\]
 
 ## How to run
-In order to run the model, no options are required. All the configuration options are read from the 'config' file, like all the other models of the **HARMONY MS**.
+In order to run the model, no options are required. All the configuration options are read from the `config` file, like all the other models of the **HARMONY MS**.
 
-The **DFM lite** is coded to run in two configuration: ***full*** and ***population only***. In the MS this double configuration is built as two different components. in the *population only* mode, all the households inputs, equations and outputs are ignored.
+The **DFM lite** is coded to run in two configuration: `full` and `population only`. In the MS this double configuration is built as two different components. in the *population only* mode, all the households inputs, equations and outputs are ignored.
 
-Either way, one can set two single years to export, e.g.: base year and projection years. Also, as explained in the *Code structure* section, the model is able to check the coherence between population and households output. To do this, a threshold is set in the 'config' file, thus it is possible to change this threshold to check major or minor differences.
+Either way, one can set two single years to export, e.g.: base year and projection years. Also, as explained in the *Code structure* section, the model is able to check the coherence between population and households output. To do this, a threshold is set in the `config` file, thus it is possible to change this threshold to check major or minor differences.
 
 ## Expected output
-All the output previously described are saved in the output folder, in a subfolder named as the study area. So, if one is working on Oxfordshire data, the output will be saved in the '/output/oxfordshire' folder. All the outputs are saved as comma separated values (csv) except the total population built for the **REM** model, that is saved in the *json* format.
-Regarding the outputs saved for the single years, the filename contains the year. So, if one specify as input that the single years should be 2019 and 2030, he will obtain PopDistr_2019.csv and PopDistr_2030.csv, as additional population outputs.
+All the output previously described are saved in the output folder, in a subfolder named as the study area. So, if one is working on Oxfordshire data, the output will be saved in the `/output/oxfordshire` folder. All the outputs are saved as comma separated values (csv) except the total population built for the **REM** model, that is saved in the *json* format.
+Regarding the outputs saved for the single years, the year set is contained in the filename. So, if one specify as input that the single years should be 2019 and 2030, he will obtain PopDistr_2019.csv and PopDistr_2030.csv, as additional population outputs.
 
 ## Code structure
+The code is made of two python files:
+- main.py
+- config.py
+All the configurations, file paths and parameters are in the config file. A dictionary collects all this information, and is read by the main file.
+First, the main checks if the input files exists, and if they contains the same age classes. Also, the rates must contain all the modelled years - except the first - so the code checks if the rates are available for all the years specified as input.
+Second, the `zone mapping` is read. This mapping is coded to make possible to use one zone distribution for the population and households population, and another zone distribution for the rates. The reason is that the rates are often available in a more aggregate way (even at national level, in principle). To match the population values and the rates, one of the first functions of the DFM lite associates a rate (mapped with macro-zones) to each of the zones.
+
 ***coherence check***
 
-Description of the software structure of the component (figure/picture of the folder breakdown with some explanation)
 
 ## Extension points
 How to do simple modification to the model (which files/folders to look at)
