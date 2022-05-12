@@ -59,7 +59,7 @@ As shown in the [Sample inputs](https://github.com/MobyX-HARMONY/HARMONY-Platfor
 - zone mapping
 - years
 
-In particular, `years` is used to set the list of base year and projected years. Instead, the `zone mapping` is used to link the population rate to the population, as explained in the [Code Structure](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/wiki/%5BWP4%5D-Demographic-Forecasting-Model-(lite)-Documentation#code-structure) section.
+In particular, `years` is used to set the list of base year and projected years. Instead, the `zone mapping` is used to link the population rate to the population, as explained in the [Code structure](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/wiki/%5BWP4%5D-Demographic-Forecasting-Model-(lite)-Documentation#code-structure) section.
 
 If one set the `full` mode, other inputs are required:
 - households
@@ -75,7 +75,7 @@ As output, the **DFM lite** produces two main files:
 - results households
 These files contain a value for each zone, year, age class and gender. The first is related to population, and the second to households. To have a complete overview of the results, not only the absolute values are saved, but also the rates used. For the base year, the rate is not used, and in the output is saved as `nan` (*non a number*).
 
-Additionally, school and university aggregations are computed, as explained in the [Code Structure](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/wiki/%5BWP4%5D-Demographic-Forecasting-Model-(lite)-Documentation#code-structure) section. So, other outputs are saved:
+Additionally, school and university aggregations are computed, as explained in the [Code structure](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/wiki/%5BWP4%5D-Demographic-Forecasting-Model-(lite)-Documentation#code-structure) section. So, other outputs are saved:
 - total population (json format)
 - population distribution (base year and projected year)
 - pupils (base year and projected year)
