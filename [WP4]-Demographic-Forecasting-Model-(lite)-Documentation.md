@@ -23,7 +23,7 @@ In order to run the model, no options are required. All the configuration option
 
 The **DFM lite** is coded to run in two configuration: `full` and `population only`. In the MS this double configuration is built as two different components. In the `population only` mode, all the households inputs, equations and outputs are ignored.
 
-Either way, one can set two single years to export, e.g.: base year and projection years. Also, as explained in the *Code structure* section, the model is able to check the coherence between population and households output. To do this, a threshold is set in the `config` file, thus it is possible to change this threshold to check major or minor differences.
+Either way, one can set two single years to export, e.g.: base year and projection years. Also, as explained in the [Code structure](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/wiki/%5BWP4%5D-Demographic-Forecasting-Model-(lite)-Documentation#code-structure) section, the model is able to check the coherence between population and households output. To do this, a threshold is set in the `config` file, thus it is possible to change this threshold to check major or minor differences.
 
 ## Expected output
 All the output previously described are saved in the output folder, in a subfolder named as the study area. So, if one is working on Oxfordshire data, the output will be saved in the `/output/oxfordshire` folder. All the outputs are saved as comma separated values (csv) except the total population built for the **REM** model, that is saved in the *json* format.
@@ -40,7 +40,9 @@ First, the main checks if the input files exists, and if they contains the same 
 Second, the `zone mapping` is read. This mapping is coded to make possible to use one zone distribution for the population and households population, and another zone distribution for the rates. The reason is that the rates are often available in a more aggregate way (even at national level, in principle). To match the population values and the rates, one of the first functions of the DFM lite associates a rate (mapped with macro-zones) to each of the zones.
 
 Once the input data are read and arranged with the same zone distribution, the equations of the model are computed. With the whole matrixes computed, the results are aggregated for school pupils and university population. At the moment the classes used to aggregate school and university population are hard-coded in the model, so these classes must be used in the input files.
-Last, before saving the results, a coherence check is performed. Due to population and households are computed as two parallel models, the code checks if the results are similar. A difference threshold (e.g.: 10%) is set in the `config` file: for each pair of year and zone that exceeds the threshold, a warning is wrote in the log file.
+Last, before saving the results, a coherence check is performed. Due to population and households are computed as two parallel models, the code checks if the results are similar. A difference threshold between population and households outputs (e.g.: 10%) is set in the `config` file. For each pair of year and zone that exceeds the threshold, a warning line is wrote in the log file, indicating the pair in question.
+
+Finally, the output files are generated and stored in the `/output/area` folder. In addition, for each run the whole set of input used, output generated and log file is saved in the `RUN_INFO` folder, in a subfolder named with the current date and time. One can choose to save this folder or not, changing the specific flag in the `config` file.
 
 ## Extension points
 How to do simple modification to the model (which files/folders to look at)
