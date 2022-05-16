@@ -1,7 +1,7 @@
 # Demographic Forecasting Model (lite) Documentation
 
 ## Introduction
-The Demographic Forecasting Model LITE is designed to require only few inputs to estimate directly the evolution of population and households with basic equations. The idea is to use this model for simplified applications e.g., when there is no possibility to collect all the inputs needed for the SPENCER model.
+The Demographic Forecasting Model LITE is designed to require only few inputs to estimate directly the evolution of population and households with basic equations. The idea is to use this model for simplified applications e.g., when there is no possibility to collect all the inputs needed for the SPENSER model.
 
 The model is fed by the initial values and the future growth rates. Based on these parameters, the core equation is the same for population and households. More in details, the equations are computed on a yearly basis, for each zone, age class and gender used to collect the input data. 
 
