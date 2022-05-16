@@ -73,6 +73,7 @@ If one set the `full` mode, other inputs are required:
 As output, the **DFM lite** produces two main files:
 - results population
 - results households
+
 These files contain a value for each zone, year, age class and gender. The first is related to population, and the second to households. To have a complete overview of the results, not only the absolute values are saved, but also the rates used. For the base year, the rate is not used, and in the output is saved as `nan` (*non a number*).
 
 Additionally, school and university aggregations are computed, as explained in the [Code structure](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/wiki/%5BWP4%5D-Demographic-Forecasting-Model-(lite)-Documentation#code-structure) section. So, other outputs are saved:
