@@ -6,7 +6,7 @@ General introduction of the software component/model.
 <br/>The main scope is to build a stand-alone LUTI model in Python programming language that can also be combined and interact with other models within the HARMONY MS. It also aims to provide a novel software framework, as an open and free LUTI model framework as a set of web-based services only exists written on C# programming language but not in Python. Another objective of LUTI model is to offer the potential of exploring many different what-if scenarios regarding land use changes, infrastructure developments, demographic and employment changes. This implies that the model will be a useful tool for local authorities, scientific and educational institutions.
 - Formulation
 - Interaction with other models of the HARMONY MS
-![linking_models](https://user-images.githubusercontent.com/72497198/167892223-aed12a72-0134-47b8-830c-b5cbcabaa57a.png)
+![Data Flow](https://user-images.githubusercontent.com/72497198/168850848-99270f90-d21b-4963-8119-250230af47d9.jpeg)
 
 - link to theoretical background and analysis in HARMONY deliverable
 
@@ -18,6 +18,8 @@ E.g.: If the model successfully runs, one should see X files generated in output
 
 ## Code structure
 Description of the software structure of the component (figure/picture of the folder breakdown with some explanation)
+
+![Methodology](https://user-images.githubusercontent.com/72497198/168850995-cdf8e204-b4dc-4f50-980d-1d1f3860a18e.jpeg)
 
 ## Extension points
 How to do simple modification to the model (which files/folders to look at)
