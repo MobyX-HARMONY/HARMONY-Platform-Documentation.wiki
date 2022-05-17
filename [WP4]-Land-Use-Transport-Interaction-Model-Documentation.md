@@ -35,4 +35,4 @@ Link to dummy input data
 
 
 ## Requirements/dependencies
-Where are the requirements listed? if in requirements.py, just say this.
+All the python packages required to run the **LUTI Model** are listed in the `requirements.txt` file. The list contains both the names of the packages, and the version used.
