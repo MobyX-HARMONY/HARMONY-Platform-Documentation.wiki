@@ -11,7 +11,7 @@ General introduction of the software component/model.
 ![Data Flow](https://user-images.githubusercontent.com/72497198/168850848-99270f90-d21b-4963-8119-250230af47d9.jpeg)
 
 - link to theoretical background and analysis in HARMONY deliverable
-
+<br/> For more details regarding theoretical background and analysis of LUTI models, see Deliverable 4.2 (link is missing).
 ## How to run
 What is the start script? <br/>Launch_LUTI_Application.py is the first script the user should use in order to run the model. The user should select the case study that wants to run.
 
