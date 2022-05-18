@@ -13,7 +13,7 @@ General introduction of the software component/model.
 - link to theoretical background and analysis in HARMONY deliverable
 <br/> For more details regarding theoretical background and analysis of LUTI models, see Deliverable 4.2 (link is missing).
 ## How to run
-What is the start script? <br/>Launch_LUTI_Application.py is the first script the user should use in order to run the model. The user should select the case study that wants to run.
+In order to run the model, no options are required. All the configuration options are read from the `config` file, like all the other models of the **HARMONY MS**.
 
 ## Expected output
 E.g.: If the model successfully runs, one should see X files generated in outputs folder
