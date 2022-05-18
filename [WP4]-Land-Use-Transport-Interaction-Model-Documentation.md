@@ -5,7 +5,9 @@ General introduction of the software component/model.
 - Scope
 <br/>The main scope is to build a stand-alone LUTI model in Python programming language that can also be combined and interact with other models within the HARMONY MS. It also aims to model the flows of people travelling to work, schools, hospitals and retail points, to predict the redistributions of flows in case of land use changes, to provide modal split, to assess the transportation infrastructure supply and review the land use policies. Another objective of LUTI model is to offer the potential of exploring many different what-if scenarios regarding land use changes, infrastructure developments, demographic and employment changes. This implies that the model will be a useful tool for local authorities, scientific and educational institutions.
 - Formulation
+<br/> The model is fed by the initial values of the base scenario and predicts the values of future scenarios. From the family of spatial interaction models, the Origin – Constrained Model is chosen to build all LUTI models, which means that the activity of the origin is constrained and the activity of the destination is predicted. The core equation remains the same for each sub-model, changing only the parameters of each sub-model.
 - Interaction with other models of the HARMONY MS
+<br/> The following Flowchart describes the interaction of LUTI model with the other models of the HARMONY MS. Basically, DFM lite provides LUTI with population data and REM with employment data. Simultaneously, LUTI's outputs for jobs and housing accessibility are used as inputs from LDM.
 ![Data Flow](https://user-images.githubusercontent.com/72497198/168850848-99270f90-d21b-4963-8119-250230af47d9.jpeg)
 
 - link to theoretical background and analysis in HARMONY deliverable
