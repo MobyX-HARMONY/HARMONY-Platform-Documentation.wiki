@@ -14,7 +14,8 @@ General introduction of the software component/model.
 <br/> For more details regarding theoretical background and analysis of LUTI models, see Deliverable 4.2 (link is missing).
 ## How to run
 In order to run the model, no options are required. All the configuration options are read from the `config` file, like all the other models of the **HARMONY MS**.
-The **LUTI** model is coded to run all the sub-models in the `main.py` file. This implies that the code contained in `quantlhmodel.py`, `quantschoolsmodel.py`, `quantretailmodel.py`, `quanthospitalsmodel.py` and `maps.py` files are called inside the `main.py`, so the user needs to run only the `main.py` file in order to produce outputs. More detailed information is described in the Code structure section.
+
+The **LUTI** model is coded to run all the sub-models in the `main.py` file. This implies that the code contained in `quantlhmodel.py`, `quantschoolsmodel.py`, `quantretailmodel.py`, `quanthospitalsmodel.py` and `maps.py` files are called inside the `main.py`, so the user needs to run only the `main.py` file in order to produce outputs. More detailed information is described in the [Code structure](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/wiki/%5BWP4%5D-Demographic-Forecasting-Model-(lite)-Documentation#code-structure) section.
 
 ## Expected output
 E.g.: If the model successfully runs, one should see X files generated in outputs folder
