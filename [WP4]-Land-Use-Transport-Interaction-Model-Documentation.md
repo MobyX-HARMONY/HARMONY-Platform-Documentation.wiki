@@ -18,7 +18,7 @@ In order to run the model, no options are required. All the configuration option
 The **LUTI** model is coded to run all the sub-models in the `main.py` file. This implies that the code contained in files `quantlhmodel.py`, `quantschoolsmodel.py`, `quantretailmodel.py`, `quanthospitalsmodel.py` and `maps.py` are called inside the `main.py`, so the user needs to run only the `main.py` file in order to produce outputs. More detailed information on the process of how to run the code is described in the [Code structure](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/wiki/%5BWP4%5D-Land-Use-Transport-Interaction-Model-Documentation#code-structure) section.
 
 ## Expected output
-E.g.: If the model successfully runs, one should see X files generated in outputs folder
+All the outputs of the model are defined in the `config.py` and saved in the output folder. The majority of the outputs are saved as comma separated values (csv) except the arrows that indicate the volume and the direction of the flows, the maps and the shapefiles containing the results that are saved in a *geojson*, *PNG* and *SHP* format accordingly. Regarding the outputs saved for different years, the year set is contained in the filename. The same happens for modes of transportation, as each mode (car, bus, rail) is contained in the filename. 
 
 ## Code structure
 Description of the software structure of the component (figure/picture of the folder breakdown with some explanation)
