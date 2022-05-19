@@ -41,6 +41,8 @@ As shown in the [Sample inputs](https://github.com/MobyX-HARMONY/HARMONY-Platfor
 - observed / modelled trips matrices per mode
 - zoning system of each case study
 
+In particular, `population per zone` is used as an input in journey to retail and to hospitals and `population per zone` split by age is used in journey to schools to define the number of pupils in each educational level (primary, secondary / middle, high and university). `Employment per zone` and `household floorspace` (Athens and Turin) or `number of dwellings` (Oxfordshire) are used for the journey to work model. `Retail floorspace` and `schools floorspace` are used as attractors for journey to retail and school accordingly. `Hospital floorspace` (Oxfordshire) and `number of hospital beds` (Turin) are used as attractors for journey to hospital. `Cost matrices` are used for all sub-models and case studies. `Observed trips` (Oxfordshire) and `Modelled trips` (Turin) matrices are used in journey to work model, while in Athens case study accurate statistics were used, due to the lack of such inputs. The `zoning system` refers to the zone code and the name of zones for each case study.
+
 
 ## Outputs
 Link to dummy input data
