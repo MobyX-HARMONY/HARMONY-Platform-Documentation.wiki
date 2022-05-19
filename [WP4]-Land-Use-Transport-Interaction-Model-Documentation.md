@@ -57,12 +57,18 @@ The outputs of **LUTI** model can be divided according to each sub-model:
 -	housing accessibility (csv and PNG)
 -	jobs accessibility (csv and PNG)
 -	population change (csv and PNG)
+
+
 **Journey to retail**
 -	flows of people
 -	probabilities of flows
+
+
 **Journey to school**
 -	flows of pupils / students
 -	probabilities of flows
+
+
 **Journey to hospital**
 -	flows of patients
 -	probabilities of flows
