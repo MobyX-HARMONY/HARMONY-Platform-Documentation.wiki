@@ -30,8 +30,16 @@ How to do simple modification to the model (which files/folders to look at)
 E.g. how to change a default value that prescribes whether calibration will be done. 
 
 ## Inputs
-Link to dummy input data
-* [Sample_LUTI_Input](https://raw.githubusercontent.com/MobyX-HARMONY/HARMONY-Platform-Documentation/main/dummy_files/luti/inputs/sampleinput.csv)
+As shown in the [Sample inputs](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/tree/main/dummy_files/luti/inputs), the inputs required for the **LUTI** model are the following:
+- population per zone and age
+- employment per zone
+- household floorspace or number of dwellings
+- retail floorspace
+- school floorspace
+- number of hospital beds or hospital floorspace
+- cost matrices per transportation mode
+- observed / modelled trips matrices per mode
+
 
 ## Outputs
 Link to dummy input data
