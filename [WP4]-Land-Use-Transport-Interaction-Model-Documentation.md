@@ -45,8 +45,29 @@ In particular, `population per zone` is used as an input in journey to retail an
 
 
 ## Outputs
-Link to dummy input data
-* [Sample_LUTI_Output](https://raw.githubusercontent.com/MobyX-HARMONY/HARMONY-Platform-Documentation/main/dummy_files/luti/outputs/sampleoutput.csv)
+
+The outputs of **LUTI** model can be divided according to each sub-model:
+
+
+**Journey to Work**
+-	flows of commuters (csv and geojson)
+-	probabilities of flows
+-	predicted population
+-	predicted employment
+-	housing accessibility (csv and PNG)
+-	jobs accessibility (csv and PNG)
+-	population change (csv and PNG)
+**Journey to retail**
+-	flows of people
+-	probabilities of flows
+**Journey to school**
+-	flows of pupils / students
+-	probabilities of flows
+**Journey to hospital**
+-	flows of patients
+-	probabilities of flows
+
+A list of sample outputs is available in the [Sample_LUTI_Output](https://raw.githubusercontent.com/MobyX-HARMONY/HARMONY-Platform-Documentation/main/dummy_files/luti/outputs/sampleoutput.csv) section.
 
 
 ## Requirements/dependencies
