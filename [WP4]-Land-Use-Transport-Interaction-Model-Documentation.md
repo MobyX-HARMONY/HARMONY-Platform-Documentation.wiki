@@ -39,6 +39,7 @@ As shown in the [Sample inputs](https://github.com/MobyX-HARMONY/HARMONY-Platfor
 - number of hospital beds or hospital floorspace
 - cost matrices per transportation mode
 - observed / modelled trips matrices per mode
+- zoning system of each case study
 
 
 ## Outputs
