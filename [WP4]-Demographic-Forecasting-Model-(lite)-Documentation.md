@@ -35,6 +35,8 @@ Regarding the outputs saved for the single years, the year set is contained in t
 The code is made of two python files:
 - main.py
 - config.py
+
+
 Additionally, all the steps of the model (input checks, parameters used, equations, etc.) are stored in the `demo.log` file during each run.
 
 All the configurations, file paths and parameters are in the config file. A dictionary collects all this information, and is read by the main file.
