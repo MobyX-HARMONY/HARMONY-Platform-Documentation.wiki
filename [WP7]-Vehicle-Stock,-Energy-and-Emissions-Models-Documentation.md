@@ -37,7 +37,7 @@ Five code files are supplied. These are:
 - HARMONYstockmodel_functions.py: contains supporting routines to read in and process data and make additional calculations. 
 - FASTsim.py: An adapted version of the open-source FASTsim model to derive vehicle energy use from drive cycle data. 
 The broad structure of HARMONYFleetAndEmissions.py, including the main subroutines called at each point, is shown below.
-
+![Energy and emissions model code structure diagram](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/blob/a69ba99bc3f9a90cfd4278a0d4cc4f77c4509a30/dummy_files/eem/eem_code_structure.png)
 
 ## Extension points
 There are three ways to modify the energy and emissions model:
