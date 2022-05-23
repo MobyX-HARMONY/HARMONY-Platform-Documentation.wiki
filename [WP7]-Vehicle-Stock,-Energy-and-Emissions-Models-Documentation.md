@@ -27,7 +27,7 @@ For Turin, large network input files may cause the model to run slowly. In this 
 ## Expected output
 Two output files are generated per model run and are written to the folder ‘outputs’. These are named based on the region, user-specified use case name and fleet assumption described above. For example, a model run for Turin with the use case name ‘USECASE’ and fleet assumption 1 would generate the following files:
 - Fleet_Turin_USECASE1.csv: projected vehicle fleets in the model year by technology and size class (e.g. ‘small diesel car’), and the fraction of these vehicles meeting different EURO emissions standards.
-- Emissions_Turin_USECASE1.csv: projected fuel use and emissions at a link level by broad vehicle type (e.g. tailpipe NOx from cars on a given road segment). For Turin, input data is provided for peak and off-peak hours and so output also is segregated by peak and non-peak hour. For Oxfordshire, outputs covering the whole simulation time period are used. Utilisation-weighted fractions of movements per link by EURO standard are also included. 
+- Emissions_Turin_USECASE1.csv: projected fuel use and emissions at a link level by broad vehicle type (e.g. tailpipe NOx from cars on a given road segment). For Turin, input data is provided for peak and off-peak hours and so output also is segregated by peak and non-peak hour. For Oxfordshire, outputs covering the whole simulation time period are produced. Utilisation-weighted fractions of movements per link by EURO standard are also included. 
 
 ## Code structure
 Five code files are supplied. These are:
