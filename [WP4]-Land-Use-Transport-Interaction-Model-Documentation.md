@@ -40,6 +40,9 @@ Secondly, the model is calibrated using the data from the base year of the journ
 
 Lastly, the outputs are saved in the paths defined in the config.py. Additionally, some of the results are visualised from the maps.py that produces PNG maps showing population change, housing and jobs accessibility change and the density of flows per each mode of transport.
 
+The workflow of the code is also described in the following flowchart:
+
+![Methodology](https://user-images.githubusercontent.com/72497198/169815298-6bf52cc6-b26a-4212-8794-a6ac1310d457.png)
 
 ## Extension points
 How to do simple modification to the model (which files/folders to look at)
