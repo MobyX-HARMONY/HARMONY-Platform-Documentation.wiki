@@ -49,7 +49,7 @@ There are three ways to modify the energy and emissions model:
 ## Inputs
 Example input files are also available on the HARMONY MS GitHub repository (branch ‘eem’, folder ‘inputs’).
 - Sample base year vehicle stock input data ([Oxfordshire_stock_2019.csv](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/blob/a69ba99bc3f9a90cfd4278a0d4cc4f77c4509a30/dummy_files/eem/Oxfordshire_stock_2019.csv))
-- Sample regional input parameter data (Params_Oxfordshire.csv)
+- Sample regional input parameter data ([Params_Oxfordshire.csv](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/blob/a69ba99bc3f9a90cfd4278a0d4cc4f77c4509a30/dummy_files/eem/Params_Oxfordshire.csv))
 - Sample total fleet size projection input data  (Fleet_size_ratio_from_HHChoice_Oxfordshire.csv)
 - Sample input movement data for Turin (FLOW_VOL_on_links_BASE_YEAR_sample.csv; format only, not full dataset)
 - Sample movement lookup data for Oxfordshire (MIVEHTRAJECTORY_format.csv; format only, not full dataset)
