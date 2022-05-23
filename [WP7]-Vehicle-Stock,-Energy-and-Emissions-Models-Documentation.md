@@ -57,7 +57,7 @@ Example input files are also available on the HARMONY MS GitHub repository (bran
 
 ## Outputs
 Example output files are also available on the HARMONY MS GitHub repository (branch ‘eem’, folder ‘outputs’).
-- Sample fleet output data (Fleet_Turin_usecase_01_13.csv)
+- Sample fleet output data ([Fleet_Turin_testfuturefleetbase1.csv](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/blob/46a3af17aed4248c71de04e23ac22feddf0231bf/dummy_files/eem/Fleet_Turin_testfuturefleetbase1.csv))
 - Sample emissions output data (Emissions_Turin_usecase_sample_01_13.csv; format only, not full dataset)
 
 ## Requirements/dependencies
