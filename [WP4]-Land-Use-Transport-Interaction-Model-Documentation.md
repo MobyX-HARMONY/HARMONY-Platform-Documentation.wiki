@@ -21,9 +21,25 @@ The **LUTI** model is coded to run all the sub-models in the `main.py` file. Thi
 All the outputs of the model are defined in the `config.py` and saved in the output folder. The majority of the outputs are saved as comma separated values (csv) except the arrows that indicate the volume and the direction of the flows, the maps and the shapefiles containing the results that are saved in a *geojson*, *PNG* and *SHP* format accordingly. Regarding the outputs saved for different years, the year set is contained in the filename. The same happens for modes of transportation, as each mode (car, bus, rail) is contained in the filename. 
 
 ## Code structure
-Description of the software structure of the component (figure/picture of the folder breakdown with some explanation)
+The code is made of different python files, depending of the sub-models of each case study. The files that are compulsory for running the journey to work sub-model are:
+- main.py
+- config.py
+- quantlhmodel.py
+- maps.py
 
-![Methodology](https://user-images.githubusercontent.com/72497198/168850995-cdf8e204-b4dc-4f50-980d-1d1f3860a18e.jpeg)
+
+In order to run the retail, schools and hospitals sub-models, the files quantretailmodel.py, quantschoolsmodel.py and quanthospitalsmodel.py are also needed. 
+
+
+All the configurations, file paths and parameters are in the config file. A dictionary collects all this information, and is read by the main file.
+Firstly, the user needs to decide which case study wants to run. Then the main reads the input files and checks if the input files exists with the function “start_main”. Once the input data are read, the equations of each sub-model are formed in external python files (quantlhmodel.py, quantretailmodel.py, quantschoolsmodel.py and quanthospitalsmodel.py) and the calibration process starts. 
+
+
+Secondly, the model is calibrated using the data from the base year of the journey to work model and the equation is computed in the main. When the model is calibrated, a β parameter is produced that is used for running the future scenarios and the other sub-models.
+
+
+Lastly, the outputs are saved in the paths defined in the config.py. Additionally, some of the results are visualised from the maps.py that produces PNG maps showing population change, housing and jobs accessibility change and the density of flows per each mode of transport.
+
 
 ## Extension points
 How to do simple modification to the model (which files/folders to look at)
@@ -54,9 +70,9 @@ The outputs of **LUTI** model can be divided according to each sub-model:
 -	probabilities of flows
 -	predicted population
 -	predicted employment
--	housing accessibility (csv and PNG)
--	jobs accessibility (csv and PNG)
--	population change (csv and PNG)
+-	housing accessibility (csv, shp and PNG)
+-	jobs accessibility (csv, shp and PNG)
+-	population change (csv, shp and PNG)
 
 
 **Journey to retail**
