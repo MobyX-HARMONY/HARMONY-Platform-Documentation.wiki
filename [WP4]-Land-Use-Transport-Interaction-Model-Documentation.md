@@ -73,6 +73,10 @@ The outputs of **LUTI** model can be divided according to each sub-model:
 -	flows of patients
 -	probabilities of flows
 
+
+The csv files that contain flows and probabilities of flows are matrices that their first column is the code of origin zone and their first row is the code of destination zone. All the other csv files contain a column with the code of each zone and a column with the predicted value (e.g. population, job accessibility, etc.).
+
+
 A list of sample outputs is available in the [Sample_LUTI_Output](https://raw.githubusercontent.com/MobyX-HARMONY/HARMONY-Platform-Documentation/main/dummy_files/luti/outputs/sampleoutput.csv) section.
 
 
