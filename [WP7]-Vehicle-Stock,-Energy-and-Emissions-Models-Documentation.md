@@ -31,7 +31,7 @@ Two output files are generated per model run and are written to the folder ‘ou
 
 ## Code structure
 Five code files are supplied. These are:
-- Main.py: this reads in user config parameters from config.py and runs HARMONYFleetAndEmissions,py with these config parameters.
+- Main.py: this reads in user config parameters from config.py and runs HARMONYFleetAndEmissions.py with these config parameters.
 - Config.py: this contains config options as typically set by a user of the HARMONY MS through the MS interface.  
 - HARMONYFleetAndEmissions.py: contains the main routine calculating fleet composition and emissions.
 - HARMONYstockmodel_functions.py: contains supporting routines to read in and process data and make additional calculations. 
