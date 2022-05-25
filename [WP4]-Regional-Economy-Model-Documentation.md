@@ -23,6 +23,16 @@ The main objective of the **Regional Economy model (REM)** is to generate future
 
     The core equation of the model provides the estimation of jobs variation by economic sector over time. The task is split in two steps: first the preliminary jobs change is calculated considering national and regional factors, then the final estimation is performed adjusting the values according to the territorial interdependencies, i.e., representing if the input required by local activities of a given sector is provided by suppliers operating in the same region.
 
+    - **Data gathering and parameters**
+
+        The model structure described above is rather simple and with a limited number of equations. Nevertheless, the complexity of the model is related to the estimation of the parameters, performed where possible on the econometric approach. As an alternative, literature data have been used to integrate the set of parameters.
+
+    - **Calibration**
+
+        The calibration of the REM is performed in order to adapt the model to the specific characteristics of the region under analysis. The model is calibrated within the period 2012 – 2018, based on observed data. The variable used to calibrate the parameters is the number of jobs per economic sector in the whole area of analysis. The zone distribution results directly from an exogenous input, and it is therefore not considered in the calibration phase. 
+        The Regional Economy model contains two types of parameters to be calibrated, for the adaptation to the regional context: multiplicative and additive parameters. The multiplicative parameters complement those estimated with an econometric approach. For each economic sector, a multiplicative parameter is associated to each national and regional factor that feed the model. With these parameters it is possible to adapt the model reactions, smoothing or enhancing the value of the parameters estimated with the econometric approach. To complement the calibration, also the additive parameter related to sectoral trends is used. This is typically needed when the jobs follow a constant increasing or decreasing trend, that cannot be explained by the macro-economic trends used as main input in the model equations. 
+        To find the best set of multiplicative parameters, the Minimum Square Error method is used. The comparison is made between the jobs by sector computed by the model, and the observed data, typically collected from national statistics database.
+
 
 
 ## How to run
