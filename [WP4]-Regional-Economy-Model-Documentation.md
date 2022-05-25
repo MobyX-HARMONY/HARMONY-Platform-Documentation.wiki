@@ -2,10 +2,11 @@
 
 ## Introduction
 The main objective of the **Regional Economy model (REM)** is to generate future employment by economic sector (including services, health, and educational activities), and therefore its influence on the demand for physical travel. The model is conceived to provide the other components of the **HARMONY modelling suite** with the trend of future employment to support the analysis of transport and territorial scenarios. In this sense, the Regional Economy model doesn’t have the ambition to represent a theoretically and empirically founded tool designed to explain and forecast the dynamics of sectoral employment on a regional scale.
+
 - **Interaction with other models of the HARMONY MS**
 
-    The Regional Economy model is one of the first components of the logical flow chart within the strategic simulator, providing information on the amount of jobs by economic sectors to the other sub-models, i.e. the Land-Use Transport-Interaction model, the Synthetic population model and the Spatial interaction  freight sub-models. 
-    Nevertheless, in turn, the Regional Economy model takes projections related to population from the Demographic Forecasting model and, in principle, can use transport cost and motorisation rate projections as input from the Activity based Passenger demand model (at Tactical level) and the Long-term Household and Individual Choices - in case the simulation of the Use-cases affects in a relevant way the trend of these variables (in comparison to the reference solution and/or scenario exogenous assumptions). Therefore, an iterative process might be needed to reach a sort of convergence.
+    The Regional Economy model is one of the first components of the logical flow chart within the strategic simulator, providing information on the amount of jobs by economic sectors to the other sub-models, i.e. the [Land-Use Transport-Interaction model](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/wiki/%5BWP4%5D-Land-Use-Transport-Interaction-Model-Documentation), the [Synthetic population model](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/wiki/%5BWP4%5D-Synthetic-Population-Model-Documentation) and the [Spatial interaction  freight sub-models](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/wiki/%5BWP4%5D-Freight-Simulator-Documentation). 
+    Nevertheless, in turn, the Regional Economy model takes projections related to population from the Demographic Forecasting model ([lite](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/wiki/%5BWP4%5D-Demographic-Forecasting-Model-(lite)-Documentation) or [SPENCER](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/wiki/%5BWP4%5D-Demographic-Forecasting-Model-(SPENSER)-Documentation)) and, in principle, can use transport cost and motorisation rate projections as input from the Activity based Passenger demand model (at Tactical level) and the Long-term Household and Individual Choices - in case the simulation of the Use-cases affects in a relevant way the trend of these variables (in comparison to the reference solution and/or scenario exogenous assumptions). Therefore, an iterative process might be needed to reach a sort of convergence.
 
 - **Link to theoretical background and analysis in HARMONY deliverable**
 
@@ -17,11 +18,12 @@ The main objective of the **Regional Economy model (REM)** is to generate future
 
     The Regional Economy Model estimates the trend of employment by economic sector on the basis of both national and regional components. The national context represents internal features (organisational, economic) and international competitiveness (capacity to integrate in the global labour division).
     These aspects, influencing the national economy trend (as well as the interdependence with other regions), are taken as fully exogenous and not modelled in the REM. The variables providing the national economy trend are the national GDP and the corresponding trend of sectoral employment (highlighted in red in Figure 1).
-    The regional component represents the capacity of the region to develop faster or slower than the national economy based on several local factors, e.g. transport investments, tourism, income, etc (highlighted in grey in Figure 1). The Regional growth depends on both the national and the differential growth components, taking into account also inter-sectoral interaction. 
+    The regional component represents the capacity of the region to develop faster or slower than the national economy based on several local factors, e.g. transport investments, tourism, income, etc. The Regional growth depends on both the national and the differential growth components, taking into account also inter-sectoral interaction. 
     As a final step, an exogenous distribution of jobs by sector by zone is applied to provide the output at zone level.
     The model includes a segmentation in terms of economic sectors, which is defined as an aggregation of Eurostat NACE_r2 2-digit code classification. 
 
     The core equation of the model provides the estimation of jobs variation by economic sector over time. The task is split in two steps: first the preliminary jobs change is calculated considering national and regional factors, then the final estimation is performed adjusting the values according to the territorial interdependencies, i.e., representing if the input required by local activities of a given sector is provided by suppliers operating in the same region.
+![Immagine1](https://user-images.githubusercontent.com/90897603/170303891-f53cdf36-733a-4135-8710-58b812c62842.png)
 
     - **Data gathering and parameters**
 
@@ -33,10 +35,14 @@ The main objective of the **Regional Economy model (REM)** is to generate future
         The Regional Economy model contains two types of parameters to be calibrated, for the adaptation to the regional context: multiplicative and additive parameters. The multiplicative parameters complement those estimated with an econometric approach. For each economic sector, a multiplicative parameter is associated to each national and regional factor that feed the model. With these parameters it is possible to adapt the model reactions, smoothing or enhancing the value of the parameters estimated with the econometric approach. To complement the calibration, also the additive parameter related to sectoral trends is used. This is typically needed when the jobs follow a constant increasing or decreasing trend, that cannot be explained by the macro-economic trends used as main input in the model equations. 
         To find the best set of multiplicative parameters, the Minimum Square Error method is used. The comparison is made between the jobs by sector computed by the model, and the observed data, typically collected from national statistics database.
 
-
-
 ## How to run
-What is the start script?
+In order to run the model, no options are required. All the configuration options are read from the `config` file, like all the other models of the **HARMONY MS**.
+[.....]
+
+
+# TODO
+
+
 
 ## Expected output
 E.g.: If the model successfully runs, one should see X files generated in Y folder
