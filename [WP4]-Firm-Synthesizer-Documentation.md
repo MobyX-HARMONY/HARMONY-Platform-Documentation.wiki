@@ -1,4 +1,4 @@
-# Freight Simulator Documentation
+# Firm Synthesizer Documentation
 
 ## Introduction
 General introduction of the software component/model.
