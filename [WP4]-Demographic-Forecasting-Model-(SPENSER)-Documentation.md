@@ -37,13 +37,20 @@ How to do simple modification to the model (which files/folders to look at)
 E.g. how to change a default value that prescribes whether calibration will be done. 
 
 ## Inputs
-Link to dummy input data
-* [Sample_DFM_Input](https://raw.githubusercontent.com/MobyX-HARMONY/HARMONY-Platform-Documentation/main/dummy_files/dfm/inputs/sampleinput.csv)
+
+As shown in the [Sample inputs](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/tree/main/dummy_files/dfm/inputs), the inputs required for **SPENSER** are:
+- Oxfordshire Local Authorities (LAs)
+- Reference year
+- Projection year
+- Resolution
+- Nomis API key
+
+More specifically, `Oxfordshire local authorities` refers to the model's zonning system, while `reference` and `projection year` refers to the base year that the model is based and to the future years for which the model will produce population projections. Accordingly, `resolution` iputs refer to the geographic resolution and can be one of: LA, MSOA11, LSOA11 or OA11 respectively. `Nomis API key` is a key number to retrieve NOMIS data from the web that contain UKPopulation, Household Microsynthesis and Microsimulation information.
 
 ## Outputs
 
 As output, **SPENSER** produces the following files:
-- Synthetic population results and meta data
+- Total population by year
 - Population projections
 - Households' projections
 - Population - Household assignment projections
