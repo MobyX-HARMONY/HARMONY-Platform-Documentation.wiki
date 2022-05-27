@@ -36,8 +36,13 @@ The main objective of the **Regional Economy model (REM)** is to generate future
         To find the best set of multiplicative parameters, the Minimum Square Error method is used. The comparison is made between the jobs by sector computed by the model, and the observed data, typically collected from national statistics database.
 
 ## How to run
-In order to run the model, no options are required. All the configuration options are read from the `config` file, like all the other models of the **HARMONY MS**.
-[.....]
+In order to run the model, no options are required. All the configuration options are read from the `config` file, like all the other models of the **HARMONY MS**. Through the **HARMONY MS**, one can set two years to export as separate output files. This could be useful to have an immediate comparison between the base year and the last modelled year, for example. Note that if one or both of these years are out of the time interval, the model will simply ignore it.
+
+Instead, in case a user has access to the source code, he can enable and disable some parameters:
+- `log mode`: if enabled, a log file is saved, with all the information about the model run (input, output, parameters, warnings, etc.). Default is `True`
+- `calibration mode`: if enabled, the code calibrates the multiplicative parameters. By default is set to `False`, due to the calibration is not fully implemented, and it still need a supervision.
+- `check calibration on total`: if calibration mode is enabled, with this additional parameter the code checks the Mean Square Error of the total jobs, too. On the contrary, the MSE is checked only on the single economy sector. 
+- calibration parameters (`beta coefficients values`, `sectors to calibrate`, `beta coefficients to calibrate`)
 
 
 # TODO
