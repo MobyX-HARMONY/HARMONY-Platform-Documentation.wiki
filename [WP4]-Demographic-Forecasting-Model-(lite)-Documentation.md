@@ -33,8 +33,8 @@ Regarding the outputs saved for the single years, the year set is contained in t
 
 ## Code structure
 The code is made of two python files:
-- main.py
-- config.py
+- `main.py`
+- `config.py`
 
 
 Additionally, all the steps of the model (input checks, parameters used, equations, etc.) are stored in the `demo.log` file during each run.
