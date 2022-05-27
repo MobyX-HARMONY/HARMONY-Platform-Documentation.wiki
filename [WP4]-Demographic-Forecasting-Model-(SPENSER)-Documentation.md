@@ -41,8 +41,16 @@ Link to dummy input data
 * [Sample_DFM_Input](https://raw.githubusercontent.com/MobyX-HARMONY/HARMONY-Platform-Documentation/main/dummy_files/dfm/inputs/sampleinput.csv)
 
 ## Outputs
-Link to dummy input data
-* [Sample_DFM_Output](https://raw.githubusercontent.com/MobyX-HARMONY/HARMONY-Platform-Documentation/main/dummy_files/dfm/outputs/sampleoutput.csv)
+
+As output, **SPENSER** produces the following files:
+- Synthetic population results and meta data
+- Population projections
+- Households' projections
+- Population - Household assignment projections
+
+
+
+*A list of sample outputs is available in the [Sample_DFM_Output](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/tree/main/dummy_files/dfm/outputs) section.*
 
 
 ## Requirements/dependencies
