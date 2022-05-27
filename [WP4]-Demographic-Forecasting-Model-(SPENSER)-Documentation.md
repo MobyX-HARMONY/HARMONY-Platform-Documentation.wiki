@@ -49,8 +49,7 @@ As output, **SPENSER** produces the following files:
 - Population - Household assignment projections
 
 
-
-*A list of sample outputs is available in the [Sample_DFM_Output](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/tree/main/dummy_files/dfm/outputs) section.*
+A list of sample outputs is available in the [Sample_DFM_Output](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/tree/main/dummy_files/dfm/outputs) section.
 
 
 ## Requirements/dependencies
