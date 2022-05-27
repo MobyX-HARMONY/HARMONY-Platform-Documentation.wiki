@@ -1,17 +1,23 @@
 # Demographic Forecasting Model (SPENSER) Documentation
 
-## Introduction
+## **Introduction**
 - Scope
 
 The Demographic Forecasting Model (SPENSER) aims to answer the demand for a precise forecast of how and where the population will grow. SPENSER consists of a framework of models that produce population projections (people and households) at high level of spatial resolution in order to support policy making and planning processes.
 In most cases, decennial censuses have been used to gather and calculate data with such a high spatial resolution for a specific population. Despite its high degree of detail and quality, the census data collection procedure is sometimes long and expensive, and the findings are often out of date when they are released. Furthermore, census data represents a snapshot of the population at the time of collection and does not give information on population growth over time. National Statistical Agencies, on the other hand, generate continuous population forecasting data at large scale aggregates on a regular basis. However, these population projections at the national, regional, and sub-regional levels do not give the degree of information required for successful infrastructure planning and evaluation. To overcome these limitations SPENSER model was created and applied in case study of Oxfordshire.
 
-- Formulation
+- **Formulation**
 
 SPENSER model uses detailed geographic census data on population and households. The model is formulated in order to retrieve census information and generate consistent input data, as well as synthetic populations of households and people and project them into the future through a microsimulation and the assignment of each person to a household, and finally produce a series of output datasets and their meta data.
 
-- Interaction with other models of the HARMONY MS
-- link to theoretical background and analysis in HARMONY deliverable
+- **Interaction with other models of the HARMONY MS**
+
+The **Demographic Forecasting Model (SPENSER)** together with DFM lite is the first element of the model framework. Thus, the input data are directly collected from exogenous courses (e.g. UK census API, National Statistics, etc.). On the contrary, the outputs computed by the **DFM SPENSER** feed several models:
+    - [Land Use Transport Interaction Model](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/wiki/%5BWP4%5D-Land-Use-Transport-Interaction-Model-Documentation) (Oxfordshire case study)
+    - [Regional Economy Model](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/wiki/%5BWP4%5D-Regional-Economy-Model-Documentation) (Oxfordshire case study)
+
+    In particular, once population and households are computed, addition outputs are extracted to feed the other MS models. Both for **REM** and **LUTI** models, the total population by year is calculated adding up all the categories. In addition to the whole dataset, the same results are saved both for the base year, and for the projection years, as separate outputs.
+- **link to theoretical background and analysis in HARMONY deliverable**
 
 ## How to run
 What is the start script?
