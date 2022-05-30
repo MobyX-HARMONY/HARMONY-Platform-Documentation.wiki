@@ -55,7 +55,20 @@ Finally, the regional income is saved in `csv` format, too. In the model, this v
 
 
 ## Code structure
-Description of the software structure of the component (figure/picture of the folder breakdown with some explanation)
+The code is made of two python files:
+- `main.py`
+- `config.py`
+
+
+Additionally, all the steps of the model (input checks, parameters used, equations, etc.) are stored in the `rem.log` file during each run.
+
+All the configurations, file paths and parameters are in the `config` file. A dictionary collects all this information, and is read by the `main` file.
+First, the model performs all the checks needed on the inputs, parameters and outputs. Then, the input files are read and stored in `pandas` data frames. [Pandas](https://pandas.pydata.org/) is a python library used for data analysis. Since the REM works with element-wise multiplications on big data frames, `pandas` is the appropriate library to use.
+
+Using `pandas`, each equation is coded as a join operation between data frames. All the equation are performed in the function `rem`. During the normal run of the model, the function is used only once, but if one is using the code to calibrate the parameters, the function is used in the calibration loop.
+
+When all the equations are computed, the code saves the outputs and closes the `log` file. Last, a `run info folder` is created, with all the inputs used, all the outputs computed, and the log file of the run.
+
 
 ## Extension points
 How to do simple modification to the model (which files/folders to look at)
@@ -71,4 +84,4 @@ Link to dummy input data
 
 
 ## Requirements/dependencies
-Where are the requirements listed? if in requirements.py, just say this.
+All the python packages required to run the **DFM lite** are listed in the `requirements.txt` file. The list contains both the names of the packages, and the version used.
