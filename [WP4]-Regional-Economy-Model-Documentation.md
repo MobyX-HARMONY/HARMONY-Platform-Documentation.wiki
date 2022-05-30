@@ -45,13 +45,7 @@ Instead, in case a user has access to the source code, he can enable and disable
 - calibration parameters (`beta coefficients values`, `sectors to calibrate`, `beta coefficients to calibrate`)
 
 ## Expected output
-The **Regional Economy Model** is designed to compute the jobs in a specific time range, and for a pre-defined set of zones. Thus, the main output is the comma separated file `YearlyJobs`. Here, the number of jobs is reported per each economic sector and per each modelled year. For a more comfortable analysis, in the last row is directly reported the total amount of jobs, per each year. The same file is saved also in `xlsx` format.
-The user can also set a list of years to export as single files. This way, one can obtain a file like the previously described, but with only the column of the year specified.
-
-Due to the **REM** works with the zone distribution, a second file (`YearlyJobsZones`) is produced. Here each value of the matrix represents the number of jobs for the economic sector, the zone and the modelled year.
-A third elaboration of the jobs computed is the `yearlyJobsZoneAggregated`: here the jobs are presented by zone and year, without the economic sector segmentation.
-
-Finally, the regional income is saved in `csv` format, too. In the model, this variable is actually computed and used for other equations, but the value could be interesting for regional analysis.
+All the outputs are saved in the output folder, in a subfolder named as the study area. So, if one is working on Oxfordshire data, the output will be saved in the `/output/oxfordshire` folder. All the outputs are saved as comma separated values (csv) except the YearlyJobs, that is also saved in `xslx` format. Regarding the outputs saved for the single years, the year set is contained in the filename. So, if one specify as input that the single years should be 2019 and 2030, he will obtain YearlyJobs_2019.csv and YearlyJobs_2030.csv, as additional population outputs.
 
 
 ## Code structure
@@ -87,14 +81,21 @@ The **Regional Economic Model** needs a list of exogenous inputs:
 - `TrendsPar` (Multiplicative factor in the equations for each economic sector)
 - `zoneDistribution` (Share of the total jobs in the sub-zones)
 - `Income` (Income of the whole area at base year)
+- `YearlyJobsGroundTruth` ([Only for calibration] The validation data used to calibrate the model)
 
-A set of sample inputs are available [here](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/tree/main/dummy_files/rem/inputs).
+A set of sample inputs is available [here](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/tree/main/dummy_files/rem/inputs).
 
 
 ## Outputs
-Link to dummy input data
-* [Sample_REM_Output](https://raw.githubusercontent.com/MobyX-HARMONY/HARMONY-Platform-Documentation/main/dummy_files/rem/outputs/sampleoutput.csv)
+The **Regional Economy Model** is designed to compute the jobs in a specific time range, and for a pre-defined set of zones. Thus, the main output is the comma separated file `YearlyJobs`. Here, the number of jobs is reported per each economic sector and per each modelled year. For a more comfortable analysis, in the last row is directly reported the total amount of jobs, per each year. The same file is saved also in `xlsx` format.
+The user can also set a list of years to export as single files. This way, one can obtain a file like the previously described, but with only the column of the year specified.
 
+Due to the **REM** works with the zone distribution, a second file (`YearlyJobsZones`) is produced. Here each value of the matrix represents the number of jobs for the economic sector, the zone and the modelled year.
+A third elaboration of the jobs computed is the `yearlyJobsZoneAggregated`: here the jobs are presented by zone and year, without the economic sector segmentation.
+
+Finally, the regional income is saved in `csv` format, too. In the model, this variable is actually computed and used for other equations, but the value could be interesting for regional analysis.
+
+A set of sample outputs is available [here](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/tree/main/dummy_files/rem/outputs). 
 
 ## Requirements/dependencies
 All the python packages required to run the **DFM lite** are listed in the `requirements.txt` file. The list contains both the names of the packages, and the version used.
