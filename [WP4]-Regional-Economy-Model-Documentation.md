@@ -44,13 +44,15 @@ Instead, in case a user has access to the source code, he can enable and disable
 - `check calibration on total`: if calibration mode is enabled, with this additional parameter the code checks the Mean Square Error of the total jobs, too. On the contrary, the MSE is checked only on the single economy sector. 
 - calibration parameters (`beta coefficients values`, `sectors to calibrate`, `beta coefficients to calibrate`)
 
-
-# TODO
-
-
-
 ## Expected output
-E.g.: If the model successfully runs, one should see X files generated in Y folder
+The **Regional Economy Model** is designed to compute the jobs in a specific time range, and for a pre-defined set of zones. Thus, the main output is the comma separated file `YearlyJobs`. Here, the number of jobs is reported per each economic sector and per each modelled year. For a more comfortable analysis, in the last row is directly reported the total amount of jobs, per each year. The same file is saved also in `xlsx` format.
+The user can also set a list of years to export as single files. This way, one can obtain a file like the previously described, but with only the column of the year specified.
+
+Due to the **REM** works with the zone distribution, a second file (`YearlyJobsZones`) is produced. Here each value of the matrix represents the number of jobs for the economic sector, the zone and the modelled year.
+A third elaboration of the jobs computed is the `yearlyJobsZoneAggregated`: here the jobs are presented by zone and year, without the economic sector segmentation.
+
+Finally, the regional income is saved in `csv` format, too. In the model, this variable is actually computed and used for other equations, but the value could be interesting for regional analysis.
+
 
 ## Code structure
 Description of the software structure of the component (figure/picture of the folder breakdown with some explanation)
