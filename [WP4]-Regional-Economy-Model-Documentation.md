@@ -76,8 +76,20 @@ The most comfortable and fast way to change something is to modify the input fil
 
 
 ## Inputs
-Link to dummy input data
-* [Sample_REM_Input](https://raw.githubusercontent.com/MobyX-HARMONY/HARMONY-Platform-Documentation/main/dummy_files/rem/inputs/sampleinput.csv)
+The **Regional Economic Model** needs a list of exogenous inputs:
+- `BaseJobs` (The number of jobs per economic sector at base year, on the whole study area)
+- `betaCoeff` (The coefficients for the beta parameter [`TrendsPar`] in the model equations)
+- `MacroEc` (The macro economic trends for the modelled years)
+- `MicroEc` (The micro economic trends for the modelled years)
+- `TotPopByYear` (Population on the whole area. This is an output of the Demographic ([SPENCER](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/wiki/%5BWP4%5D-Demographic-Forecasting-Model-(SPENSER)-Documentation) or [LITE](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/wiki/%5BWP4%5D-Demographic-Forecasting-Model-(lite)-Documentation)) model)
+- `TechCoeff` (Inter-sector interaction coefficient)
+- `TrendsCnst` (Constant factor in the equations for each economic sector)
+- `TrendsPar` (Multiplicative factor in the equations for each economic sector)
+- `zoneDistribution` (Share of the total jobs in the sub-zones)
+- `Income` (Income of the whole area at base year)
+
+A set of sample inputs are available [here](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/tree/main/dummy_files/rem/inputs).
+
 
 ## Outputs
 Link to dummy input data
