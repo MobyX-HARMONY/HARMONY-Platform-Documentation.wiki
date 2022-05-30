@@ -28,7 +28,7 @@ The **DFM lite** is coded to run in two configuration: `full` and `population on
 Either way, one can set two single years to export, e.g.: base year and projection years. Also, as explained in the [Code structure](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/wiki/%5BWP4%5D-Demographic-Forecasting-Model-(lite)-Documentation#code-structure) section, the model is able to check the coherence between population and households output. To do this, a threshold is set in the `config` file, thus it is possible to change this threshold to check major or minor differences.
 
 ## Expected output
-All the output previously described are saved in the output folder, in a subfolder named as the study area. So, if one is working on Oxfordshire data, the output will be saved in the `/output/oxfordshire` folder. All the outputs are saved as comma separated values (csv) except the total population built for the **REM** model, that is saved in the *json* format.
+All the outputs previously described are saved in the output folder, in a subfolder named as the study area. So, if one is working on Oxfordshire data, the output will be saved in the `/output/oxfordshire` folder. All the outputs are saved as comma separated values (csv) except the total population built for the **REM** model, that is saved in the *json* format.
 Regarding the outputs saved for the single years, the year set is contained in the filename. So, if one specify as input that the single years should be 2019 and 2030, he will obtain PopDistr_2019.csv and PopDistr_2030.csv, as additional population outputs.
 
 ## Code structure
