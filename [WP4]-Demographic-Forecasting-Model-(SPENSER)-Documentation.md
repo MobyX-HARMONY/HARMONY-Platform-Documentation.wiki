@@ -24,7 +24,7 @@ SPENSER model uses detailed geographic census data on population and households.
 
 For more details regarding theoretical background and analysis of **DFM SPENSER**, see Deliverable 4.2 (link is missing).
 ## How to run
-What is the start script?
+In order to run the model, no options are required. All the configuration options are read from the `config` file, like all the other models of the **HARMONY MS**.
 
 ## Expected output
 E.g.: If the model successfully runs, one should see X files generated in Y folder
