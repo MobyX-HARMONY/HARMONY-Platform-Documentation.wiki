@@ -19,7 +19,7 @@ SPENSER model uses detailed geographic census data on population and households.
 
 
 
-    In particular, once population and households are computed, additional outputs are extracted to feed the other MS models. Both for **REM**, **LUTI** and **SP* models, the total population per year, sex, age, ethnicity and ONS code for geographical area is calculated. Moreover, the synthetic households results are used as an input from Synthetic Population model.
+    In particular, once population and households are computed, additional outputs are extracted to feed the other MS models. Both for **REM**, **LUTI** and **SP** models, the total population per year, sex, age, ethnicity and ONS code for geographical area is calculated. Moreover, the synthetic households results are used as an input from Synthetic Population model.
 
 
 - **link to theoretical background and analysis in HARMONY deliverable**
