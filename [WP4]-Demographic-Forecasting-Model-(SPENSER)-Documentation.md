@@ -37,8 +37,15 @@ All the outputs of the model are defined in the `config.py` and saved in the out
 Description of the software structure of the component (figure/picture of the folder breakdown with some explanation)
 
 ## Extension points
-How to do simple modification to the model (which files/folders to look at)
-E.g. how to change a default value that prescribes whether calibration will be done. 
+Although SPENSER is a specialized model that is only eligible for UK case studies, there are two points in which the model can be extended. 
+
+
+National population projections (NPP) are the responsibility of ONS who provide the data for each country within the UK, including 15 variants covering a number of possible future scenarios. The current data is based on 2018 population estimates. The table below outlines the availability of different (experimental) projection scenarios for England and UK. By default, the model utilises the “principle” projection, i.e., “ppp”, but if the user navigates to microsimulation section of the python code and changes the “projection” cell with the one of the codes below, different scenarios can be experimented.
+
+![spenser](https://user-images.githubusercontent.com/72497198/171744412-2067bea6-becf-4840-9d24-a5d11436936c.PNG)
+
+The other extension refers to census data. When the most updated data from 2021 census is released, the user has the potential to navigate again to microsimulation section of the python code and change the "census_ref_year" cell from 2011 to 2021.
+
 
 ## Inputs
 
@@ -53,7 +60,7 @@ More specifically, `Oxfordshire local authorities` refers to the model's zonning
 
 ## Outputs
 
-As output, **SPENSER** produces the following files:
+As outputs, **SPENSER** produces the following files:
 - Total population by year
 - Population projections
 - Households' projections
