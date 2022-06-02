@@ -61,11 +61,12 @@ More specifically, `Oxfordshire local authorities` refers to the model's zonning
 ## Outputs
 
 As outputs, **SPENSER** produces the following files:
-- Total population by year
+- Total population by year (metadata)
 - Population projections
 - Households' projections
 - Population - Household assignment projections
 
+Population - Household assignment projections are two different files: the first one contains the people assignment to households an the second one the the households assignment to people.
 
 A list of sample outputs is available in the [Sample_DFM_Output](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/tree/main/dummy_files/dfm/outputs) section.
 
