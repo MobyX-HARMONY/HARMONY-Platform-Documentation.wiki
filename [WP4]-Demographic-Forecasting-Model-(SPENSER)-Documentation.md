@@ -37,7 +37,7 @@ All the outputs of the model are defined in the `config.py` and saved in the out
 Description of the software structure of the component (figure/picture of the folder breakdown with some explanation)
 
 ## Extension points
-Although SPENSER is a specialized model that is only eligible for UK case studies, there are two points in which the model can be extended. 
+Although **SPENSER** is a specialized model that is only eligible for UK case studies, there are two points in which the model can be extended. 
 
 
 National population projections (NPP) are the responsibility of ONS who provide the data for each country within the UK, including 15 variants covering a number of possible future scenarios. The current data is based on 2018 population estimates. The table below outlines the availability of different (experimental) projection scenarios for England and UK. By default, the model utilises the “principle” projection, i.e., “ppp”, but if the user navigates to microsimulation section of the python code and changes the “projection” cell with the one of the codes below, different scenarios can be experimented.
