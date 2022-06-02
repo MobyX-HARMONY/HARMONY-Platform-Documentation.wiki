@@ -28,6 +28,8 @@ For more details regarding theoretical background and analysis of **DFM SPENSER*
 ## How to run
 In order to run the model, no options are required. All the configuration options are read from the `config` file, like all the other models of the **HARMONY MS**.
 
+To produce outputs from **SPENSER** model, the user only needs to run the `main.py` file. Inside the main the user has to insert his/her personal NOMIS API key in order to store census data. The code of `household microsynthesis`, `microsimulation`, `Humanleague` and `UKPopulation` packages is called in the main, so the user doesn’t need to run other files. More detailed information is described in the Code structure section.
+
 ## Expected output
 E.g.: If the model successfully runs, one should see X files generated in Y folder
 
