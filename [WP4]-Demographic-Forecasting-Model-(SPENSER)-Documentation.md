@@ -38,6 +38,8 @@ The code is made of two python files:
 - `main.py`
 - `config.py`
 
+![SPENSER_code](https://user-images.githubusercontent.com/72497198/171844764-da2310d0-5921-4a74-a60c-65285a451f7b.jpeg)
+
 ## Extension points
 Although **SPENSER** is a specialized model that is only eligible for UK case studies, there are two points in which the model can be extended. 
 
