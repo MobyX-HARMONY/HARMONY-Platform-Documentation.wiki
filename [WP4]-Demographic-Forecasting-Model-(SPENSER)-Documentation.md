@@ -34,7 +34,9 @@ To produce outputs from **SPENSER** model, the user only needs to run the `main.
 All the outputs of the model are defined in the `config.py` and saved in the output folder. All the outputs are saved as comma separated values (csv) except the metadata produced by the model in order to explain the synthetic population data, which is in *json* format.
 
 ## Code structure
-Description of the software structure of the component (figure/picture of the folder breakdown with some explanation)
+The code is made of two python files:
+- `main.py`
+- `config.py`
 
 ## Extension points
 Although **SPENSER** is a specialized model that is only eligible for UK case studies, there are two points in which the model can be extended. 
