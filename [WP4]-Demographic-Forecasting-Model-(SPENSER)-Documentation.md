@@ -38,6 +38,10 @@ The code is made of two python files:
 - `main.py`
 - `config.py`
 
+All the configurations, file paths and parameters are in the config file. A dictionary collects all this information, and is read by the main file. Then the user should register with [nomisweb](https://www.nomisweb.co.uk) to retrieve an API key. Once registered, the user will find the API key on [this page](https://www.nomisweb.co.uk/myaccount/webservice.asp). The user should copy and paste this key to `STEP 1 - NOMIS API KEY` section.
+
+
+
 ![SPENSER_code](https://user-images.githubusercontent.com/72497198/171844764-da2310d0-5921-4a74-a60c-65285a451f7b.jpeg)
 
 ## Extension points
