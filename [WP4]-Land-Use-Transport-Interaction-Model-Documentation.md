@@ -22,10 +22,10 @@ All the outputs of the model are defined in the `config.py` and saved in the out
 
 ## Code structure
 The code is made of different python files, depending of the sub-models of each case study. The files that are compulsory for running the journey to work sub-model are:
-- main.py
-- config.py
-- quantlhmodel.py
-- maps.py
+- `main.py`
+- `config.py`
+- `quantlhmodel.py`
+- `maps.py`
 
 
 In order to run the retail, schools and hospitals sub-models, the files quantretailmodel.py, quantschoolsmodel.py and quanthospitalsmodel.py are also needed. 
