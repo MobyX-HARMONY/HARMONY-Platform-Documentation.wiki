@@ -1,4 +1,4 @@
-# Component Documentation Template
+# Vehicle Stock, Energy and Emissions Models Documentation
 
 ## Introduction
 The Vehicle Stock and Energy and Emissions Models simulate vehicle fleets and emissions from passenger cars, buses and PTWs for a given future year and set of vehicle movements, in the case that emissions information is not already available elsewhere in the HARMONY model suite. These models are postprocessing models, which take the final outputs of different HARMONY network and household choice models and use them to generate additional output metrics. Although the energy and emissions models are generalisable to multiple regions, data collection and testing has been carried out for Oxfordshire and Turin only.
