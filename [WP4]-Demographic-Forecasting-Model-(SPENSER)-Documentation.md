@@ -75,7 +75,7 @@ More specifically, `Oxfordshire local authorities` refers to the model's zonning
 ## Outputs
 
 As outputs, **SPENSER** produces the following files:
-- Total population by year (metadata)
+- Total population by year (json format)
 - Population projections
 - Households' projections
 - Population - Household assignment projections
