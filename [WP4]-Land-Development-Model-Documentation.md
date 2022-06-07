@@ -35,7 +35,9 @@
 ## Code structure
 <br/>The following flow chart introduces separate steps to run the LDM model step by step. Firstly, we imported spatial variables, positive attractors, negative attractors and constraints and given weights. Secondly, to answer whether this land can be used for land development, we multiply all constraint data. If the result is 0, it means that this land cannot be developed, and if the result is 1, it means that this piece of land can be developed, then we can use our model to calculate land suitability and land desirability index.
 
-![flowchart](https://user-images.githubusercontent.com/72493892/172455902-b7ba7c35-3e80-4c20-85c5-3427c095b92d.png)
+
+<br/>![flowchart](https://user-images.githubusercontent.com/72493892/172455902-b7ba7c35-3e80-4c20-85c5-3427c095b92d.png)
+
 
 <br/>Through our model, we can get land suitability and land desirability. Land suitability and land desirability are two different concept but connected tightly. Compared to land desirability, land suitability is a ideal result. It indicate the suitability of land for urban development, which only considers the natural features and possible constraints for land development. For land desirability, it not only consider  natural features and constraints for land development but also consider socioeconomic factors of the land such as population density, accessibility. Therefore, Land desirability is more realistic, considering the natural and socioeconomic factors of the current land.
 
