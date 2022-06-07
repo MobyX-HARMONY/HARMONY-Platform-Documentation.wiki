@@ -133,6 +133,7 @@ Share of housing costs in relation to income | 1
 Share of transportation costs in income | 2
 Delta | 3
 
+Where `Delta` is a parameter (between 0 and 1) that takes into account the fact that a change in area prices is not fully transmitted to housing costs.
 
 ## Outputs
 The **Regional Economy Model** is designed to compute the jobs in a specific time range, and for a pre-defined set of zones. Thus, the main output is the comma separated file `YearlyJobs`. Here, the number of jobs is reported per each economic sector and per each modelled year. For a more comfortable analysis, in the last row is directly reported the total amount of jobs, per each year. The same file is saved also in `xlsx` format.
