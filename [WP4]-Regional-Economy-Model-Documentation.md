@@ -85,6 +85,54 @@ The **Regional Economic Model** needs a list of exogenous inputs:
 
 A set of sample inputs is available [here](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/tree/main/dummy_files/rem/inputs).
 
+The economic sectors can be described both with a list of indexes or with labels. For convenience, in the code only the indexes are used. Here the mapping between indexes and labels is reported:
+
+Economic Sector (EcSec) | Code
+--- | --- 
+Agriculture | 1
+Heavy industry | 2
+Low tech industry | 3
+High tech industry | 4
+Activity services | 5
+Utilities | 6
+Construction | 7
+Retail | 8
+Education | 9
+Wholesale | 10
+Transport and logistics | 11
+Hotel | 12
+Restaurant | 13
+Communication | 14
+Information technology | 15
+Finance and law | 16
+Real estate | 17
+Engineering and architecture | 18
+Scientific services | 19
+Tourism | 20
+Public sector | 21
+Health | 22
+Culture and leisure | 23
+Household services | 24
+
+The same mapping concept is implemented for the macro and micro-economic and trends:
+
+MacroEc Trend | Code
+--- | ---
+National GDP | 1
+Public investments | 2
+Tourism | 3
+Population | 4
+Residential cost | 5
+Base income | 6
+Trcost | 7
+E-commerce | 8
+
+MicroEC Trend | Code
+--- | ---
+Share of housing costs in relation to income | 1
+Share of transportation costs in income | 2
+Delta | 3
+
 
 ## Outputs
 The **Regional Economy Model** is designed to compute the jobs in a specific time range, and for a pre-defined set of zones. Thus, the main output is the comma separated file `YearlyJobs`. Here, the number of jobs is reported per each economic sector and per each modelled year. For a more comfortable analysis, in the last row is directly reported the total amount of jobs, per each year. The same file is saved also in `xlsx` format.
