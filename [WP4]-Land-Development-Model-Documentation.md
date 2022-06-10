@@ -10,10 +10,10 @@
 
 ![dataflow](https://user-images.githubusercontent.com/72493892/172454683-0369540d-f431-4ecf-90f8-1ae311252593.png)
 
-<br/>In the future, we aim to couple the LDM model and LUTI model to do the future research such as demographic projection.
-
 ## Formulation
-<br/>The LDM model is a simple composite structure. To get the land desirability index, first we use constraint layers to see which area can be developed for urban development. Then within this developable area, we assume selected factors affect the land suitability, and the weight reflect the magnitude of the impact.  In our first version model, we assume an ideal situation, that is, GIS layers have the same effect on it, so the weight of each factor is equal. Finally, we compute the product of each layer and the weight, so we can get the land suitability and desirability index.
+<br/> In this model, it is assumed that land development is a function of a series of factors that pertain to different degrees of land suitability and land desirability. Considering current planning policies and laws, several land factors were chosen as variables to calculate land desirability. They can represent physical features and/or socio/economic factors: physical features, for instance, can include slope data, surface water, green areas, national reserves, etc., while socio/economic factors can include job accessibility, house accessibility, proximity to green spaces, population density etc.
+In the LDM model, all variables were divided into 3 types: constraints, positive attractors, and negative attractors. Constraints are Boolean variables where residential development is either allowed or forbidden; accordingly, their values can either be 1 or 0. Surface water, flood risk areas, historical heritage areas, conservation sites, green belts, parks and gardens, areas of outstanding natural beauty, national parks, highways etc. are all examples of constraints. Positive attractors have higher values where the attractiveness (or suitability) of the area is higher. Examples of positive attractors are: job accessibility, proximity to green areas etc. Negative attractors have lower values where the land is more desirable (or suitable) for development. Examples of negative attractors are: terrain slope and proximity to brownfields/industrial sites.
+
 
 ## How to run
 
