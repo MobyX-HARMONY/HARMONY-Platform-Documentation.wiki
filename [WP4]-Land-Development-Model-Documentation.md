@@ -6,11 +6,9 @@
 
 ## Interaction with other models of the HARMONY MS
 
-<br/>The following data flow diagram shows the interaction between the different strategic models of the HARMONY MS. As we can seen from the diagram, LUTI model is one of our data sources. We collect the job accessibility and house accessibility data from the outputs of LUTI model.
-
+<br/>The following data flow diagram shows the interaction between the LUTI model and the LDM.
 
 ![dataflow](https://user-images.githubusercontent.com/72493892/172454683-0369540d-f431-4ecf-90f8-1ae311252593.png)
-
 
 <br/>In the future, we aim to couple the LDM model and LUTI model to do the future research such as demographic projection.
 
