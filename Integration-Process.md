@@ -106,8 +106,6 @@ of the original branch) under the `protos` folder.
 
 1. Update the `check_for_start_messages` method in `kafka_message_receiver.py` to include the `ProtobufDeserializer` corresponding to the new `proto` file. 
 
-1. Update the list of `supported_modelIds` in `config.py` to add the modelid corresponding to the new `proto` file. 
-
 1. Add a new method `send_start_X` in `kafka_message_sender.py` where `X` is the name of the modelId of the new component.
 Commit the push the changes in this Github project! 
 
