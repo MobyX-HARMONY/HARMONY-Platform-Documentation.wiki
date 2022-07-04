@@ -12,4 +12,4 @@ This page is the starting point for the documentation of the HARMONY Platform.
 
 [Component Documentation](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/wiki/Component-Documentation)
 
-[How to add a new component] (https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/wiki/How-to-add-a-new-component)
+[How to add a new component](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/wiki/How-to-add-a-new-component)
