@@ -13,7 +13,7 @@ c) How to access the platform as a non admin user
 d) Data base configuration (e.g., explain how to connect the platform with the database of the platform. To do so one or two places need to be changed 
 in the platform) 
 
-3. User Functionalities (End-user) 
+# 3. User Functionalities (End-user) 
  
 a) End-to-end scenario – **Francesco**  
      (e.g., Guide the user from uploading a component specification to viewing results in Dashboard. Only for a specific project and its default 
@@ -45,7 +45,7 @@ ix) Create scenario
 c) Dashboard - ****Giannis****
      D2.3 
 
-4. Extending the MS - **Ilias** 
+# 4. Extending the MS - **Ilias** 
 
 a) Modifying an existing modelling component 
 
@@ -58,7 +58,7 @@ b) Developing and integrating a new modelling component
 
 c) Extending the dashboard KPIs - Pending (Ilias) 
 
-5. FAQs and troubleshooting – **Everyone + Konstantinos** 
+# 5. FAQs and troubleshooting – **Everyone + Konstantinos** 
    (e.g., Any extra questions/troubleshooting that is not covered above.  
    Once we have all the above, everybody should go through the manual, and modelers who have demo accounts (platform MS) to see if anything is missing 
    from the manual.  
