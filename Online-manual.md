@@ -11,7 +11,7 @@ b) Creating users and access rights (once you install it you create users – ad
 c) How to access the platform as a non admin user 
 
 d) Data base configuration (e.g., explain how to connect the platform with the database of the platform. To do so one or two places need to be changed 
-    in the platform) 
+in the platform) 
 
 3. User Functionalities (End-user) 
  
