@@ -1,4 +1,4 @@
-Manual Outline 
+Manual Outline (FYI- for a more clear overview please take a look at the pdf document on sharepoint: https://bit.ly/MSmanual)
 
 1. Introduction **(ENIDE)** 
 
