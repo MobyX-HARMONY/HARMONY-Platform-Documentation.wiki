@@ -18,15 +18,15 @@ Manual Outline
   b) Main screens - **Giannis** 
      (e.g., Go through the different capabilities of the interface. Show the different options and buttons and explain what can be done, screenshots or 
       video tutorial).  
-       * Home page 
-       * View components 
-       * Create component 
-       * View templates 
-       * Create template 
-       * View projects 
-       * Create project 
-       * View scenarios 
-       * Create scenario 
+       i) Home page 
+       ii) View components 
+       iii) Create component 
+       iv) View templates 
+       v) Create template 
+       vi) View projects 
+       vii) Create project 
+       viii) View scenarios 
+       ix) Create scenario 
 
  c) Dashboard - **Giannis **
      D2.3 
@@ -34,8 +34,8 @@ Manual Outline
 4. Extending the MS - **Ilias** 
 
    a) Modifying an existing modelling component 
-      * Modifying the code - Pending (Ilias) 
-      * Modifying the interface - Pending (Ilias) 
+       i) Modifying the code - Pending (Ilias) 
+      ii) Modifying the interface - Pending (Ilias) 
 
    b) Developing and integrating a new modelling component 
       https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/wiki/Integration%20Process  
