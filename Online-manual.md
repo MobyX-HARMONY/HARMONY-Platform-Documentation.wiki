@@ -28,7 +28,7 @@ Manual Outline
        viii) View scenarios 
        ix) Create scenario 
 
- c) Dashboard - **Giannis **
+ c) Dashboard - ****Giannis****
      D2.3 
 
 4. Extending the MS - **Ilias** 
