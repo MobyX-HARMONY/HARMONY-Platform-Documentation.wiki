@@ -1,8 +1,8 @@
 Manual Outline (FYI- for a more clear overview please take a look at the pdf document on sharepoint: https://bit.ly/MSmanual)
 
-# Introduction **(ENIDE)** 
+# 1. Introduction **(ENIDE)** 
 
-2. Installation and configuration ****(Ilias)****
+# 2. Installation and configuration ****(Ilias)****
 
 a) Technical requirements for installation of the platform (e.g., How to install the software)
 
