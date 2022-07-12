@@ -2,7 +2,7 @@ Manual Outline
 
 1. Introduction **(ENIDE)** 
 
-2 Installation and configuration **(Ilias) **
+2. Installation and configuration **(Ilias) **
 
   a) Technical requirements for installation of the platform (e.g., How to install the software) 
   b) Creating users and access rights (once you install it you create users – admin)  
