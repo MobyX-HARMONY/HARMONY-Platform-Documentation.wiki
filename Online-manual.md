@@ -17,7 +17,8 @@ in the platform)
  
 ## a) End-to-end scenario – **Francesco**  
      (e.g., Guide the user from uploading a component specification to viewing results in Dashboard. Only for a specific project and its default 
-      scenario.)  
+      scenario.)
+
 
 ## b) Main screens - **Giannis** 
      (e.g., Go through the different capabilities of the interface. Show the different options and buttons and explain what can be done, screenshots or 
