@@ -46,7 +46,9 @@ Until now, only equations have been described. Instead, from now on - by uploadi
 Once all the input files of all the modelling components of the template are correctly uploaded, one can click on **_Create_** button, and come back to the Project tab.
 
 > TIP: the _clone_ functionality
+>
 > Since the procedure described above it is time-consuming, it is possible to re-use some steps of the work already done. For example, if one would like to create a template slightly different from another one that already exists on the HARMONY MS, he can just navigate the tab **_Templates_**, choose the template to clone and click on **_Clone_**. This will lead to another template creation page, with all the features of the previous template, but editable. 
+>
 > In the same way, it is possible to create different projects, cloning an already created project, and changing only a few input files.
 
 
