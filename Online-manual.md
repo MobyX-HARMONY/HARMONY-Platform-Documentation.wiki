@@ -67,7 +67,7 @@ By clicking on a scenario name, it is possible to analyze it, through the projec
 In addition, other functionalities have been implemented:
 - by clicking on _Configuration_, it is possible to see the visual representation of the Project, with all the inputs, outputs, and linkages. 
 - here, it is possible to see how an input or an output is structured, or to directly download it. To do it, one should click on the input or output desired, and click on the symbol of the download or of the view. 
-- by dragging and dropping a KPI already shown, it is possible to rearragne the visualization. 
+- by dragging and dropping a KPI already shown, it is possible to rearrange the visualization. 
 
 The same things can be done with more than one scenario. If one clicks on the name of the Project, on the left side, a white page will be shown. Here, it is possible to choose which scenario compare, and with which KPI.
 
