@@ -18,7 +18,7 @@ in the platform)
 ## a) End-to-end scenario – **Francesco**  
      (e.g., Guide the user from uploading a component specification to viewing results in Dashboard. Only for a specific project and its default 
       scenario.)
-
+The fundamental parts of the HARMONY MS are the **Modelling Components**, i.e. a stand-alone model. Combining two or more components, it is possible to create a **Template**, that is still a model, but composed by one one or more stand-alone models. Once the template is created, one can upload the input files, creating a **Project**. By default, the first set of input files will create the Default Scenario. It is also possible, within the same project, to create different **Scenarios**
 
 ## b) Main screens - **Giannis** 
      (e.g., Go through the different capabilities of the interface. Show the different options and buttons and explain what can be done, screenshots or 
