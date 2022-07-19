@@ -20,15 +20,25 @@ in the platform)
       scenario.)
 The fundamental parts of the **HARMONY MS** are the **Modelling Components**, i.e. a stand-alone model. Combining two or more components, it is possible to create a **Template**, that is still a model, but composed by one one or more stand-alone models. Once the template is created, one can upload the input files, creating a **Project**. By default, the first set of input files will create the Default Scenario. It is also possible, within the same project, to create different **Scenarios**. Then, it is possible to navigate among the project KPIs, and compare two or more **scenarios** through the HARMONY **MS Dashboard**.
 
-### i) Create a Modelling Components
-As mentioned above, a **Modelling Component** is a stand-alone model, thus it needs inputs and it produces outputs. To create the Modelling Componets, one have to specify which are the inputs and which are the outputs.
-There are two ways to do it:
-- **Using a specification file.** The **HARMONY MS** is able to read all the Modelling Components specifications from a `json` file. The developers created the specification files for all the HARMONY models. Therefore, moving to the tab **"Components"** of the **HARMONY MS**, one can click on the button **"Upload Component"** and select the correct `json` file. It is a common practice to name this kind of files as `components.json`.
+All the files used in this paragraph can be found [here](https://www.dropbox.com/home/HARMONY%20models).
 
-- **Manually specifying inputs and outputs.**
+### i) Create a Modelling Components
+As mentioned above, a **Modelling Component** is a stand-alone model, thus it needs inputs and it produces outputs. To create the Modelling Components, one have to specify which are the inputs and which are the outputs.
+There are two ways to do it:
+- **Using a specification file.** The **HARMONY MS** is able to read all the Modelling Components specifications from a `json` file. The developers created the specification files for all the HARMONY models. Therefore, moving to the tab **"Components"** of the **HARMONY MS**, one can click on the button `Upload Component` and select the correct `json` file. It is a common practice to name this kind of files as `components.json`.
+
+- **Manually specifying inputs and outputs.** Again in the tab **"Components"**, one can choose to use the button `Create Component`. This button leads to the **"Create Component"** page, in which it is possible to add name, description and model ID of the Modelling Component that is under creation. The user also needs to specify which are the inputs and which are the outputs of the Modelling Component.
+
+In both cases, in the **"Components"** tab, beside the component name, it is possible to view the component page by clicking on the button `view`. The aim of the component page is to show the component structure, as a list of files and in a visual representation.
 
 ### ii) Build a Template
+Once one or more Modelling Components have been created, it is possible to combine each other to create a **Template**. The aim of this phase is to specify the linkages between the models, e.g. the _Demographic Forecasting Model_ feeds the _Regional Economy Model_ with the `Total Population by Year`.
+Again, there are two ways to do it:
+- **Using a specification file.** Another `json` file can be used to describe the **Template** in the **HARMONY MS**. The developers created the specification files also for a list of templates, in order to avoid errors and to speed up the procedure. Thus, moving to the tab **"Templates"** and clicking on the button `Upload Template`, one can simply pick the correct file and upload it on the **HARMONY MS**. 
 
+- **Manually specifying the linkages between the Modelling Components.** On the other hand, by clicking on the button `Create Template`, one can manually add the Modelling Components to use, and link each other through the inputs and outputs. It is required to specify a name of the **Template**, a description and a Template ID. Then, one can specify how many Modelling Components would like to use in the Template. The linkages are specified through the `generated inputs`. Therefore, if we consider the DFM (Demographic Forecasting Model) that feeds the REM (Regional Economy Model), when the REM is described, it is necessary to add a `generated input`, which is the `Total Population by Year`, and specify that the DFM is the feeder model. 
+
+In both cases, in the **"Templates"** tab, beside the template name, it is possible to click on `view` to check which are the inputs, which are the outputs, and see the visual representation of the Template.
 
 ### iii) Use input files and templates to create a Project
 
