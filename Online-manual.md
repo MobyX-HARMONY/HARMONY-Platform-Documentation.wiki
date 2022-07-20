@@ -20,7 +20,7 @@ in the platform)
       scenario.)
 The building blocks of the **HARMONY MS** are the **Modelling Components**, i.e. the stand-alone models. Selecting one modelling component or combining two or more, it is possible to create a **Template** i.e., a modelling application composed by one or more stand-alone models. Once the template is created, a specific **Project** can be defined by uploading the required input files. By default, the first set of input files is used automatically by the platform to create the Default Scenario. Within the same project, it is possible to create different **Scenarios** uploading different input files or defining different parameters. Finally, it is possible to navigate among the project KPIs, to analyse the impacts and compare the results of two or more **scenarios** through the HARMONY **MS Dashboard**.
 
-All the files used in this paragraph can be found [here](https://www.dropbox.com/home/HARMONY%20models).
+All the files used in this paragraph can be found [here](https://www.dropbox.com/home/HARMONY%20models/specifications).
 
 ### i) Create a Modelling Component
 As mentioned above, a **Modelling Component** is a stand-alone model, thus it needs inputs and it produces outputs. To create the Modelling Components, one have to specify which are the inputs and which are the outputs.
