@@ -37,11 +37,11 @@ There are two ways to do it:
 - **Using a specification file.** The **HARMONY MS** is able to upload  the **Template** specifications reading from a `json` file. The developers have already created the specification files for a list of templates implemented in the HARMONY project, in order to avoid errors and to speed up the procedure. Thus, moving to the tab **_Templates_** and clicking on the button **_Upload Template_**, one can select the `json`  file of the related template and upload it in the **HARMONY MS**.  
 
 - **Manually specifying the structure of the template.** On the other hand, by clicking on the button **_Create Template_**, one can manually add the Modelling Component(s) to use, and specify the linkages between each other through the input and output variables (and files). First of all, it is required to specify the name of the **Template**, the description and the Template ID. Then, one can specify the Modelling Component(s) to be included in the Template: it could be a single Modelling Component or two or more. In case of more than one component, the linkages are specified through the **_generated inputs_** tab. As an example, if we consider a template with the DFM (Demographic Forecasting Model) that feeds the REM (Regional Economy Model), when the REM is being added to the **Template**, the following steps are needed:
-- to add a **_generated input_**, by clicking on the button `add(+)` beside the label _generated input_
-- to specify which is the feeder Modelling Component (DFM in this example)
-- to specify the name of the output variable of the first modelling component (`PopYearTot`)
-- to specify the name of the input variable for the current modelling component, which is the `Total Population by Year` in this example (as defined in the REM)
-- to specify that the DFM is the feeder model. 
+    - to add a **_generated input_**, by clicking on the button `add(+)` beside the label _generated input_
+    - to specify which is the feeder Modelling Component (DFM in this example) 
+    - to specify the name of the output variable of the first modelling component (`PopYearTot`)
+    - to specify the name of the input variable for the current modelling component, which is the `Total Population by Year` in this example (as defined in the REM)
+    - to specify that the DFM is the feeder model. 
 
 In both cases, in the **_Templates_** tab, beside the template name, it is possible to click on **_view_** to check the template structure, i.e., the Modelling components included, with their inputs, outputs and linkages, and see the visual representation of the Template. With respect to the latest, in addition to the visual representation of the single modelling component, also the linkages between the models used for the Template are represented.
 
