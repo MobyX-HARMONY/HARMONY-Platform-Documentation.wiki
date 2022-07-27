@@ -20,7 +20,7 @@ in the platform)
       scenario.)
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/90897603/181217114-cca5c2dc-343a-4fcb-85f6-bae8a484db5d.png" alt="homepage" width="700"/>
+<img src="https://user-images.githubusercontent.com/90897603/181217114-cca5c2dc-343a-4fcb-85f6-bae8a484db5d.png" alt="00_Homepage" width="700"/>
 </p>
 <p align = "center">
 Fig.1 - HARMONY MS Homepage
@@ -35,7 +35,7 @@ All the files used in this paragraph can be found [here](https://www.dropbox.com
 As mentioned above, a **Modelling Component** is a stand-alone model, developed exogenously with respect to the HARMONY MS and requiring a set of inputs in order to produce outputs indicators. To include a Modelling Component in the MS, one has to upload it and specify which are the inputs and which are the outputs files.
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/90897603/181219264-8fbcafc1-ad77-4a7a-9b58-cc8fea4ae30e.png" alt="homepage" width="700"/>
+<img src="https://user-images.githubusercontent.com/90897603/181219264-8fbcafc1-ad77-4a7a-9b58-cc8fea4ae30e.png" alt="01_components" width="700"/>
 </p>
 <p align = "center">
 Fig.2 - Modelling Components Upload and Create options
@@ -47,7 +47,7 @@ There are two ways to do it:
 - **Manually specifying inputs and outputs files.** In the tab **_Components_**, one can choose to use the button **_Create Component_**. This button leads to the **_Create Component_** page, in which it is possible to add name, description and model ID of the Modelling Component that is under creation. The user also needs to specify the inputs and outputs files of the Modelling Component.
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/90897603/181220878-ba13684e-d70b-457d-9cef-5aa3594f3a68.png" alt="homepage" width="400"/>
+<img src="https://user-images.githubusercontent.com/90897603/181220878-ba13684e-d70b-457d-9cef-5aa3594f3a68.png" alt="02_create_component" width="400"/>
 </p>
 <p align = "center">
 Fig.3 - Fields to be filled in when creating the component
@@ -56,7 +56,7 @@ Fig.3 - Fields to be filled in when creating the component
 In both cases, in the **_Components_** tab, beside the component name, it is possible to view the component' description page by clicking on the button **_view_**. The aim of the component page is to show the component structure in terms of input and output, both as a list of files and in a schematic visual representation.
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/90897603/181221602-6cdafdba-1c42-4001-9997-69abd7853348.png" alt="homepage" width="700"/>
+<img src="https://user-images.githubusercontent.com/90897603/181221602-6cdafdba-1c42-4001-9997-69abd7853348.png" alt="03_visual repr" width="700"/>
 </p>
 <p align = "center">
 Fig.4 - Visual representation of a Modelling Component (Inputs highlighted in red, Outputs highlighted in green)
@@ -66,7 +66,7 @@ Fig.4 - Visual representation of a Modelling Component (Inputs highlighted in re
 Once one or more Modelling Components are available in the MS, it is possible to combine them to create a **Modelling Template**. In case of a single component, the template is simply replicating its structure. Otherwise, the aim of this process is to specify the linkages between the modelling components, e.g. the _Demographic Forecasting Model_ feeding the _Regional Economy Model_ with the variable `Total Population by Year` which is calculated in a specific output file and read in a specific input file.
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/90897603/181222928-2c512879-c3c6-4a1e-9b40-683a0f54c538.png" alt="homepage" width="700"/>
+<img src="https://user-images.githubusercontent.com/90897603/181222928-2c512879-c3c6-4a1e-9b40-683a0f54c538.png" alt="04_templates" width="700"/>
 </p>
 <p align = "center">
 Fig.5 - Templates Upload and Create options
@@ -85,21 +85,21 @@ There are two ways to do it:
     - to specify that the DFM is the feeder model. 
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/90897603/181224402-db9b8c1f-e722-47a6-899c-4d18193f606a.png" alt="homepage" width="700"/>
+<img src="https://user-images.githubusercontent.com/90897603/181224402-db9b8c1f-e722-47a6-899c-4d18193f606a.png" alt="05_create_template" width="700"/>
 </p>
 <p align = "center">
 Fig.6 - Creating a Template usign the "Create Template function"
 </p>
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/90897603/181224640-f7b6e1ea-37e4-4dbd-9a18-47c83fb5a851.png" alt="homepage" width="700"/>
+<img src="https://user-images.githubusercontent.com/90897603/181224640-f7b6e1ea-37e4-4dbd-9a18-47c83fb5a851.png" alt="06_create_template_generated_inputs" width="700"/>
 </p>
 <p align = "center">
 Fig.7 - Adding Generated Inputs to a Modelling Component fed by another one
 </p>
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/90897603/181225094-4e250bb3-7b02-4673-8e7d-1dfe4c177c69.png" alt="homepage" width="700"/>
+<img src="https://user-images.githubusercontent.com/90897603/181225094-4e250bb3-7b02-4673-8e7d-1dfe4c177c69.png" alt="07_visual_repr_template" width="700"/>
 </p>
 <p align = "center">
 Fig.8 - Visual representation of a Template, with the Modelling Components and their linkages
