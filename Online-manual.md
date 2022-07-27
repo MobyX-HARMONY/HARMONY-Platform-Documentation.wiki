@@ -18,17 +18,40 @@ in the platform)
 ## a) End-to-end scenario – **Francesco**  
      (e.g., Guide the user from uploading a component specification to viewing results in Dashboard. Only for a specific project and its default 
       scenario.)
-![Homepage](https://user-images.githubusercontent.com/90897603/181216255-a71fca26-dcaf-4fa3-b807-82891cd828c2.png)
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/90897603/181217114-cca5c2dc-343a-4fcb-85f6-bae8a484db5d.png" alt="homepage" width="700"/>
+</p>
+<p align = "center">
+Fig.1 - HARMONY MS Homepage
+</p>
+
+
 The building blocks of the **HARMONY MS** are the **Modelling Components**, i.e. the stand-alone models. Selecting one modelling component or combining two or more, it is possible to create a **Template** i.e., a modelling application composed by one or more stand-alone models. Once the template is created, a specific **Project** can be defined by uploading the required input files. By default, the first set of input files is used automatically by the platform to create the Default Scenario. Within the same project, it is possible to create different **Scenarios** uploading different input files or defining different parameters. Finally, it is possible to navigate among the project KPIs, to analyse the impacts and compare the results of two or more **scenarios** through the HARMONY **MS Dashboard**.
 
 All the files used in this paragraph can be found [here](https://www.dropbox.com/home/HARMONY%20models/specifications).
 
 ### i) Include a Modelling Component in the MS
 As mentioned above, a **Modelling Component** is a stand-alone model, developed exogenously with respect to the HARMONY MS and requiring a set of inputs in order to produce outputs indicators. To include a Modelling Component in the MS, one has to upload it and specify which are the inputs and which are the outputs files.
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/90897603/181219264-8fbcafc1-ad77-4a7a-9b58-cc8fea4ae30e.png" alt="homepage" width="700"/>
+</p>
+<p align = "center">
+Fig.2 - Modelling Components Upload and Create options
+</p>
+
 There are two ways to do it:
 - **Using a specification file.** The **HARMONY MS** is able to upload the Modelling Components specifications reading from a `json` file. The developers have already created the specification files for the models developed in the HARMONY project. Therefore, moving to the tab **_Components_** of the **HARMONY MS**, one can click on the button **_Upload Component_** and select the related `json` file. It is a common practice to name these files as `modelname_components.json`.
 
-- **Manually specifying inputs and outputs files.** In the tab **_Components_**, one can choose to use the button **_Create Component_**. This button leads to the **_Create Component_** page, in which it is possible to add name, description and model ID of the Modelling Component that is under creation / upload. The user also needs to specify the inputs and outputs files of the Modelling Component.
+- **Manually specifying inputs and outputs files.** In the tab **_Components_**, one can choose to use the button **_Create Component_**. This button leads to the **_Create Component_** page, in which it is possible to add name, description and model ID of the Modelling Component that is under creation. The user also needs to specify the inputs and outputs files of the Modelling Component.
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/90897603/181220878-ba13684e-d70b-457d-9cef-5aa3594f3a68.png" alt="homepage" width="400"/>
+</p>
+<p align = "center">
+Fig.3 - Fields to be filled in when creating the component
+</p>
 
 In both cases, in the **_Components_** tab, beside the component name, it is possible to view the component' description page by clicking on the button **_view_**. The aim of the component page is to show the component structure in terms of input and output, both as a list of files and in a schematic visual representation.
 
@@ -37,12 +60,14 @@ Once one or more Modelling Components are available in the MS, it is possible to
 There are two ways to do it:
 - **Using a specification file.** The **HARMONY MS** is able to upload  the **Template** specifications reading from a `json` file. The developers have already created the specification files for a list of templates implemented in the HARMONY project, in order to avoid errors and to speed up the procedure. Thus, moving to the tab **_Templates_** and clicking on the button **_Upload Template_**, one can select the `json`  file of the related template and upload it in the **HARMONY MS**.  
 
-- **Manually specifying the structure of the template.** On the other hand, by clicking on the button **_Create Template_**, one can manually add the Modelling Component(s) to use, and specify the linkages between each other through the input and output variables (and files). First of all, it is required to specify the name of the **Template**, the description and the Template ID. Then, one can specify the Modelling Component(s) to be included in the Template: it could be a single Modelling Component or two or more. In case of more than one component, the linkages are specified through the **_generated inputs_** tab. As an example, if we consider a template with the DFM (Demographic Forecasting Model) that feeds the REM (Regional Economy Model), when the REM is being added to the **Template**, the following steps are needed:
-    - to add a **_generated input_**, by clicking on the button `add(+)` beside the label _generated input_
-    - to specify which is the feeder Modelling Component (DFM in this example) 
-    - to specify the name of the output variable of the first modelling component (`PopYearTot`)
-    - to specify the name of the input variable for the current modelling component, which is the `Total Population by Year` in this example (as defined in the REM)
-    - to specify that the DFM is the feeder model. 
+- **Manually specifying the structure of the template.** On the other hand, by clicking on the button **_Create Template_**, one can manually add the Modelling Component(s) to use, and specify the linkages between each other through the input and output variables (and files). First of all, it is required to specify the name of the **Template**, the description and the Template ID. Then, one can specify the Modelling Component(s) to be included in the Template: it could be a single Modelling Component or two or more. This is defined by specifying the number of tasks and using the`add(+)` button to include the related Modelling components. As an example, if we consider a template with the DFM (Demographic Forecasting Model) that feeds the REM (Regional Economy Model), when the REM is being added to the **Template**, the following steps are needed: 
+- click on the `add(+)` button to specify the order of the Modelling components: i.e., Task 1 is the DFM model (by selecting from the menu) and the next step is represented by Task (Modelling component) 2. 
+- click again on the `add(+)` button, to specify that Task 2 is the REM model (by selecting from the menu)
+- within the same window, add a **_generated input_**, by clicking on the button `add(+)` beside the label _generated input_
+- to specify which is the feeder Modelling Component, i.e. the generator task (task 1, which is the DFM in this example) from the menu
+- to specify the name of the output variable of the first modelling component (`PopYearTot`)
+- to specify the name of the input variable (receiving input) for the current modelling component, which is the `Total Population by Year` in this example (as defined in the REM)
+- to specify that the DFM is the feeder model. 
 
 In both cases, in the **_Templates_** tab, beside the template name, it is possible to click on **_view_** to check the template structure, i.e., the Modelling components included, with their inputs, outputs and linkages, and see the visual representation of the Template. With respect to the latest, in addition to the visual representation of the single modelling component, also the linkages between the models used for the Template are represented.
 
