@@ -55,19 +55,56 @@ Fig.3 - Fields to be filled in when creating the component
 
 In both cases, in the **_Components_** tab, beside the component name, it is possible to view the component' description page by clicking on the button **_view_**. The aim of the component page is to show the component structure in terms of input and output, both as a list of files and in a schematic visual representation.
 
+<p align="center">
+<img src="https://user-images.githubusercontent.com/90897603/181221602-6cdafdba-1c42-4001-9997-69abd7853348.png" alt="homepage" width="700"/>
+</p>
+<p align = "center">
+Fig.4 - Visual representation of a Modelling Component (Inputs highlighted in red, Outputs highlighted in green)
+</p>
+
 ### ii) Build a Modelling Template
 Once one or more Modelling Components are available in the MS, it is possible to combine them to create a **Modelling Template**. In case of a single component, the template is simply replicating its structure. Otherwise, the aim of this process is to specify the linkages between the modelling components, e.g. the _Demographic Forecasting Model_ feeding the _Regional Economy Model_ with the variable `Total Population by Year` which is calculated in a specific output file and read in a specific input file.
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/90897603/181222928-2c512879-c3c6-4a1e-9b40-683a0f54c538.png" alt="homepage" width="700"/>
+</p>
+<p align = "center">
+Fig.5 - Templates Upload and Create options
+</p>
+
 There are two ways to do it:
 - **Using a specification file.** The **HARMONY MS** is able to upload  the **Template** specifications reading from a `json` file. The developers have already created the specification files for a list of templates implemented in the HARMONY project, in order to avoid errors and to speed up the procedure. Thus, moving to the tab **_Templates_** and clicking on the button **_Upload Template_**, one can select the `json`  file of the related template and upload it in the **HARMONY MS**.  
 
-- **Manually specifying the structure of the template.** On the other hand, by clicking on the button **_Create Template_**, one can manually add the Modelling Component(s) to use, and specify the linkages between each other through the input and output variables (and files). First of all, it is required to specify the name of the **Template**, the description and the Template ID. Then, one can specify the Modelling Component(s) to be included in the Template: it could be a single Modelling Component or two or more. This is defined by specifying the number of tasks and using the`add(+)` button to include the related Modelling components. As an example, if we consider a template with the DFM (Demographic Forecasting Model) that feeds the REM (Regional Economy Model), when the REM is being added to the **Template**, the following steps are needed: 
-- click on the `add(+)` button to specify the order of the Modelling components: i.e., Task 1 is the DFM model (by selecting from the menu) and the next step is represented by Task (Modelling component) 2. 
-- click again on the `add(+)` button, to specify that Task 2 is the REM model (by selecting from the menu)
-- within the same window, add a **_generated input_**, by clicking on the button `add(+)` beside the label _generated input_
-- to specify which is the feeder Modelling Component, i.e. the generator task (task 1, which is the DFM in this example) from the menu
-- to specify the name of the output variable of the first modelling component (`PopYearTot`)
-- to specify the name of the input variable (receiving input) for the current modelling component, which is the `Total Population by Year` in this example (as defined in the REM)
-- to specify that the DFM is the feeder model. 
+- **Manually specifying the structure of the template.** On the other hand, by clicking on the button **_Create Template_**, one can manually add the Modelling Component(s) to use, and specify the linkages between each other through the input and output variables (and files). First of all, it is required to specify the name of the **Template**, the description and the Template ID. Then, one can specify the Modelling Component(s) to be included in the Template: it could be a single Modelling Component or two or more. This is defined by specifying the number of tasks and using the `add(+)` button to include the related Modelling components. As an example, if we consider a template with the DFM (Demographic Forecasting Model) that feeds the REM (Regional Economy Model), when the REM is being added to the **Template**, the following steps are needed: 
+    - click on the `add(+)` button to specify the order of the Modelling components: i.e., Task 1 is the DFM model (by selecting from the menu) and the next step is represented by Task (Modelling component) 2. 
+    - click again on the `add(+)` button, to specify that Task 2 is the REM model (by selecting from the menu)
+    - within the same window, add a **_generated input_**, by clicking on the button `add(+)` beside the label _generated input_
+    - to specify which is the feeder Modelling Component, i.e. the generator task (task 1, which is the DFM in this example) from the menu
+    - to specify the name of the output variable of the first modelling component (`PopYearTot`)
+    - to specify the name of the input variable (receiving input) for the current modelling component, which is the `Total Population by Year` in this example (as defined in the REM)
+    - to specify that the DFM is the feeder model. 
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/90897603/181224402-db9b8c1f-e722-47a6-899c-4d18193f606a.png" alt="homepage" width="700"/>
+</p>
+<p align = "center">
+Fig.6 - Creating a Template usign the "Create Template function"
+</p>
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/90897603/181224640-f7b6e1ea-37e4-4dbd-9a18-47c83fb5a851.png" alt="homepage" width="700"/>
+</p>
+<p align = "center">
+Fig.7 - Adding Generated Inputs to a Modelling Component fed by another one
+</p>
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/90897603/181225094-4e250bb3-7b02-4673-8e7d-1dfe4c177c69.png" alt="homepage" width="700"/>
+</p>
+<p align = "center">
+Fig.8 - Visual representation of a Template, with the Modelling Components and their linkages
+</p>
+
 
 In both cases, in the **_Templates_** tab, beside the template name, it is possible to click on **_view_** to check the template structure, i.e., the Modelling components included, with their inputs, outputs and linkages, and see the visual representation of the Template. With respect to the latest, in addition to the visual representation of the single modelling component, also the linkages between the models used for the Template are represented.
 
