@@ -149,7 +149,7 @@ Fig.11 - Uploading files when creating the Projects.
 > In the same way, it is possible to create different projects, cloning an already existing project, and changing only a few input files.
 
 ### iv) Run the model 
-Moving to the tab **_Scenarios_** of the HARMONY MS, the _default scenario_ automatically generated with the creation of the Project is available. Here, by clicking on `Start`, the HARMONY MS will run the modellin project with the features and input files already specified for the related context. A percentage bar is real-time updated, to show the progress of the model run. Once 100% is reached, it is possible to click on **_View_** and access to the **HARMONY MS Dashboard** to explore the results (See [Section vi](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/wiki/Online-manual#vi-compare-different-scenarios-in-the-harmony-ms-dashboard)).
+Moving to the tab **_Scenarios_** of the HARMONY MS, the _default scenario_ automatically generated with the creation of the Project is available. Here, by clicking on `Start`, the HARMONY MS will run the modelling project with the features and input files already specified for the related context. A percentage bar is real-time updated, to show the progress of the model run. Once 100% is reached, it is possible to click on **_View_** and access to the **HARMONY MS Dashboard** to explore the results (See [Section vi](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/wiki/Online-manual#vi-compare-different-scenarios-in-the-harmony-ms-dashboard)).
 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/90897603/181227967-0852d5c9-6d43-40f9-83a5-8e9eea71ce26.png" alt="11_scenarios" width="700"/>
@@ -159,11 +159,12 @@ Fig.12 - Scenarios created and run for the Project specified in the top right co
 </p>
 
 ### v) Create different Scenarios
-One of the main goals of the HARMONY MS is to compare different scenarios, through an easy and customizable dashboard. To do it, it is necessary to create different scenarios. Thus, with the same Modelling Components, Template and Project, one can navigate again to the **_Project_** tab and click on the **_Add Scenario_** button. The same procedure of input files upload in needed here, and it will produce an additional scenario, that is visible in the **_Scenarios_** tab. Again, it is possible to run the scenario in the HARMONY MS and check the progress of the run with the progress bar.
+One of the main goals of the HARMONY MS is to compare different scenarios, through an easy and customizable dashboard. Thus, with the same Modelling Components, Template and Project, one can simulate different scenarios by navigating to the **_Project_** tab and clicking on the **_Add Scenario_** button. Following the same procedure described above for uploading the input files, an additional scenario will be created and made visible in the **_Scenarios_** tab. By clicking on `Start`, it is possible to run the scenario in the HARMONY MS and check the progress.
 
 ### vi) Compare different Scenarios in the HARMONY MS Dashboard
 Once at least a Scenario has been run, it is possible to click on **_View_** and go to the **HARMONY MS Dashboard**. Here, on the left it is specified the project to which the scenario belongs. Below, there is the list of all the scenarios created and run, belonging to this project. 
-By clicking on a scenario name, it is possible to analyse it, through the project KPIs. One can delete a KPI from the visualization or add a KPI choosing from the list at the top of the page.
+By clicking on a scenario name, it is possible to analyse its results, through the selected project KPIs. 
+One can delete a KPI from the visualization or add a KPI choosing from the list at the top of the page.
 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/90897603/181229554-e0652bcc-5020-4cb5-80ba-9c43eabbdad7.png" alt="12_Dash_comparison" width="700"/>
@@ -172,9 +173,9 @@ By clicking on a scenario name, it is possible to analyse it, through the projec
 Fig.13 - Comparing a KPI in the HARMONY MS Dashboard.
 </p>
 
-In addition, other functionalities have been implemented:
-- by clicking on _Configuration_, it is possible to see the visual representation of the Project, with all the inputs, outputs, and linkages. 
-- here, it is possible to see how an input or an output is structured, or to directly download it. To do it, one should click on the input or output desired, and click on the symbol of the download or of the view. 
+In addition, the following functionalities have been implemented:
+- by clicking on _Configuration_, it is possible to see the visual representation of the Project, with all the inputs, outputs, and linkages (in case of more than one modelling component). 
+- here, it is possible to see how an input or an output is structured, or to directly download it. To do it, one should click on the specific input or output, and click on the symbol to download or view it. 
 - by dragging and dropping a KPI already shown, it is possible to rearrange the visualization. 
 
 The same things can be done with more than one scenario. If one clicks on the name of the Project, on the left side, a white page will be shown. Here, it is possible to choose which scenario compare, and with which KPI.
