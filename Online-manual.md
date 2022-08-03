@@ -159,7 +159,7 @@ Fig.12 - Scenarios created and run for the Project specified in the top right co
 </p>
 
 ### v) Create different Scenarios
-One of the main goals of the HARMONY MS is to compare different scenarios, through an easy and customizable dashboard. Thus, with the same Modelling Components, Template and Project, one can simulate different scenarios by navigating to the **_Project_** tab and clicking on the **_Add Scenario_** button. Following the same procedure described above for uploading the input files, an additional scenario will be created and made visible in the **_Scenarios_** tab. By clicking on `Start`, it is possible to run the scenario in the HARMONY MS and check the progress.
+One of the main goals of the HARMONY MS is to compare different scenarios, through an easy and customizable dashboard. Thus, with the same Modelling Components, Template and Project, one can simulate different scenarios by navigating to the **_Project_** tab and clicking on the **_Add Scenario_** button. Following the same procedure described above for uploading the input files, an additional scenario will be created and made visible in the **_Scenarios_** tab. By clicking on `Start`, it is possible to run the scenario in the HARMONY MS and check the progress until 100% is reached.
 
 ### vi) Compare different Scenarios in the HARMONY MS Dashboard
 Once at least a Scenario has been run, it is possible to click on **_View_** and go to the **HARMONY MS Dashboard**. Here, on the left it is specified the project to which the scenario belongs. Below, there is the list of all the scenarios created and run, belonging to this project. 
