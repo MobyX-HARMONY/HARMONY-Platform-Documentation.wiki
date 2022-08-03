@@ -32,7 +32,7 @@ The building blocks of the **HARMONY MS** are the **Modelling Components**, i.e.
 A practical example is described in the paragraphs below; all the files mentioned can be found [here](https://www.dropbox.com/home/HARMONY%20models/specifications).
 
 ### i) Include a Modelling Component in the MS
-As mentioned above, a **Modelling Component** is a stand-alone model, developed exogenously with respect to the HARMONY MS and requiring a set of inputs in order to produce outputs indicators. To include a Modelling Component in the MS, one has to upload it and specify which are the inputs and which are the outputs files.
+As mentioned above, a **Modelling Component** is a stand-alone model, developed exogenously with respect to the HARMONY MS and requiring a set of inputs in order to run and produce outputs indicators. To include a Modelling Component in the MS, one has to upload it and specify which are the inputs and which are the outputs files.
 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/90897603/181219264-8fbcafc1-ad77-4a7a-9b58-cc8fea4ae30e.png" alt="01_components" width="700"/>
