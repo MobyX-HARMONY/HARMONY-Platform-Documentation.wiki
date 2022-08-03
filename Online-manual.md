@@ -129,8 +129,8 @@ The inputs needed are listed under the label _File key and description_: if an i
 Fig.10 - Creating a Project
 </p>
 
-The **HARMONY MS** is able to automatically recognize the input files, if the names are matching those described in the component specifications. Otherwise, one can simply click on the input files that is not recognized, and select manually the corresponding input file of the modelling component. 
-Once all the input files of all the modelling components of the template are correctly uploaded, one can click on **_Create_** button, and come back to the Project tab.
+The **HARMONY MS** is able to automatically recognize the input files, if the names are matching those described in the component specifications. Otherwise, one can simply click on the input file not recognized, and select manually the corresponding input file of the modelling component in the related folder. 
+Once all the input files of all the modelling components of the template are correctly uploaded, one can click on **_Create_** button, and come back to the Project tab. For each project, a default scenario is automatically generated.
 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/90897603/181227081-66bea783-a8e0-44dc-b773-95f7adb3a2ea.png" alt="10_uploading_files" width="400"/>
@@ -149,7 +149,7 @@ Fig.11 - Uploading files when creating the Projects.
 > In the same way, it is possible to create different projects, cloning an already existing project, and changing only a few input files.
 
 ### iv) Run the model 
-Now, in the tab **_Scenarios_** of the HARMONY MS, it is possible to find the default scenario newly created. Here, by clicking on `Start`, the HARMONY MS will run the model with all the features and input files already specified. A percentage bar is real-time updated, to show the progress of the model run. Once the 100% is reached, it is possible to click on **_View_** and access to the **HARMONY MS Dashboard** (See [Section vi](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/wiki/Online-manual#vi-compare-different-scenarios-in-the-harmony-ms-dashboard)).
+Moving to the tab **_Scenarios_** of the HARMONY MS, the _default scenario_ automatically generated with the creation of the Project is available. Here, by clicking on `Start`, the HARMONY MS will run the modellin project with the features and input files already specified for the related context. A percentage bar is real-time updated, to show the progress of the model run. Once 100% is reached, it is possible to click on **_View_** and access to the **HARMONY MS Dashboard** to explore the results (See [Section vi](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/wiki/Online-manual#vi-compare-different-scenarios-in-the-harmony-ms-dashboard)).
 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/90897603/181227967-0852d5c9-6d43-40f9-83a5-8e9eea71ce26.png" alt="11_scenarios" width="700"/>
