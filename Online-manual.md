@@ -98,7 +98,7 @@ Fig.6 - Creating a Template usign the "Create Template function"
 Fig.7 - Adding Generated Inputs to a Modelling Component fed by another one
 </p>
 
-In both cases, in the **_Templates_** tab, beside the template name, it is possible to click on **_view_** to check the template structure, i.e., the Modelling components included, with their inputs, outputs and linkages, and see the visual representation of the Template. With respect to the latest, in addition to the visual representation of the single modelling component, also the linkages between the models used for the Template are represented.
+In both cases, in the **_Templates_** tab, beside the template name, it is possible to click on **_view_** to check the template structure, i.e., the Modelling components included, with their inputs, outputs and linkages, and see the visual representation of the Template. With respect to the latest, in addition to the visual representation of the single modelling component, also the linkages between the models used for the Template are represented with purple arrow(s).
 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/90897603/181225094-4e250bb3-7b02-4673-8e7d-1dfe4c177c69.png" alt="07_visual_repr_template" width="700"/>
