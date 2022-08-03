@@ -79,10 +79,10 @@ There are two ways to do it:
     - click on the `add(+)` button to specify the order of the Modelling components: i.e., Task 1 is the DFM model (by selecting from the menu) and the next step is represented by Task (Modelling component) 2. 
     - click again on the `add(+)` button, to specify that Task 2 is the REM model (by selecting from the menu)
     - within the same window, add a **_generated input_**, by clicking on the button `add(+)` beside the label _generated input_
-    - to specify which is the feeder Modelling Component, i.e. the generator task (task 1, which is the DFM in this example) from the menu
-    - to specify the name of the output variable of the first modelling component (`PopYearTot`)
-    - to specify the name of the input variable (receiving input) for the current modelling component, which is the `Total Population by Year` in this example (as defined in the REM)
-    - to specify that the DFM is the feeder model. 
+          - to specify which is the feeder Modelling Component, i.e. the generator task (task 1, which is the DFM in this example) from the menu
+          - to specify the name of the output variable of the first modelling component (`PopYearTot`)
+          - to specify the name of the input variable (receiving input) for the current modelling component, which is the `Total Population by Year` in this example (as defined in the REM)
+          - to specify that the DFM is the feeder model. 
 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/90897603/181224402-db9b8c1f-e722-47a6-899c-4d18193f606a.png" alt="05_create_template" width="700"/>
