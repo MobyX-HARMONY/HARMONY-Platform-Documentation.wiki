@@ -198,7 +198,7 @@ By dragging and dropping a KPI already shown, it is possible to rearrange the vi
 <img src="https://user-images.githubusercontent.com/104624274/182834760-1dc7a889-3059-41a6-9044-ab9079ab506e.png" alt="configuration" width="700"/>
 </p>
 <p align = "center">
-Fig.17 - selecting a KPI in the HARMONY MS Dashboard.
+Fig.17 - Selecting a KPI in the HARMONY MS Dashboard.
 </p>
 
 In addition, the following functionality is available under the _Configuration_ section, on top:
