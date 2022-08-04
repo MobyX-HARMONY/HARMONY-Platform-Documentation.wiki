@@ -215,7 +215,7 @@ Fig.18 - View or download input and output files in the HARMONY MS Dashboard.
 When more than one scenario is simulated, it is possible to compare them through the **HARMONY MS Dashboard**.
 By clicking on the name of the Project on the left side, on top of the page it is possible to choose:
 - from the first menu the _Scenarios_ to be compared, 
-- from the second menu the _KPI_ to be used for comparison.
+- from the second menu the _KPI_ to be used for comparison, clicking on the button `ADD KPI` as explained above.
 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/90897603/181229554-e0652bcc-5020-4cb5-80ba-9c43eabbdad7.png" alt="12_Dash_comparison" width="700"/>
