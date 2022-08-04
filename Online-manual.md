@@ -14,7 +14,7 @@ Manual Outline (FYI- for a more clear overview please take a look at the pdf doc
 
 # 3. User Functionalities (End-user) 
  
-## a) End-to-end scenario – **Francesco**  
+## a) End-to-end scenario 
 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/90897603/181217114-cca5c2dc-343a-4fcb-85f6-bae8a484db5d.png" alt="00_Homepage" width="700"/>
