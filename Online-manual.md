@@ -193,7 +193,8 @@ Fig.16 - Different Scenarios can be created for the same Project.
 ### vi) Compare different Scenarios in the HARMONY MS Dashboard
 Once at least a Scenario has been run, it is possible to click on **_View_** and open the **HARMONY MS Dashboard**. Here, on the left on top the Project to which the scenario belongs is specified. Below, the list of all scenarios belonging to this project (created and run), is shown. 
 By clicking on a scenario, it is possible to visualyze its results, through the selected project KPIs. 
-The list of KPI is available from a menuat the top of the page: it is possibile to add or delete a KPI from the visualization by choosing it and clicking on the button _ADD KPI_ or _DELETE_.
+The list of KPI is available from a menuat the top of the page: it is possibile to add or delete a KPI from the visualization by choosing it and clicking on the button `ADD KPI` or `DELETE`.
+By dragging and dropping a KPI already shown, it is possible to rearrange the visualization.
 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/90897603/181229554-e0652bcc-5020-4cb5-80ba-9c43eabbdad7.png" alt="12_Dash_comparison" width="700"/>
@@ -202,12 +203,13 @@ The list of KPI is available from a menuat the top of the page: it is possibile 
 Fig.17 - Comparing a KPI in the HARMONY MS Dashboard.
 </p>
 
-In addition, the following functionalities have been implemented:
-- by clicking on _Configuration_, it is possible to see the visual representation of the Project, with all the inputs, outputs, and linkages (in case of more than one modelling component). 
-- here, it is possible to see how an input or an output is structured, or to directly download it. To do it, one should click on the specific input or output, and click on the symbol to download or view it. 
-- by dragging and dropping a KPI already shown, it is possible to rearrange the visualization. 
+In addition, the following functionality is available under the _Configuration_ section, on top:
+- by expanding the _Configuration_ menu, it is possible to see the visual representation of the Template, with all the inputs, outputs, and linkages (in case of more than one modelling component). 
+- by clicking on each input / output, it is possible to see how it is structured, or directly download it. To do it, one should  click on the symbol to download or view it. 
 
-The same things can be done with more than one scenario. If one clicks on the name of the Project, on the left side, a white page will be shown. Here, it is possible to choose which scenario compare, and with which KPI.
+
+
+When more than one scenario is simulated, it is possible to compare them through the HARMONY MS Dashboard If one clicks on the name of the Project, on the left side, a white page will be shown. Here, it is possible to choose which scenario compare, and with which KPI.
 
 ## b) Main screens - **Giannis** 
      (e.g., Go through the different capabilities of the interface. Show the different options and buttons and explain what can be done, screenshots or 
