@@ -27,7 +27,7 @@ Fig.1 - HARMONY MS Homepage
 The building blocks of the **HARMONY MS** are the **Modelling Components**, i.e. the stand-alone models. Selecting one modelling component or combining two or more, it is possible to create a **Template** i.e., a modelling application composed by one or more stand-alone models. Once the template is created, a specific **Project** can be defined by uploading the required input files. By default, the first set of input files is used automatically by the platform to create the Default Scenario. Within the same project, it is possible to create different **Scenarios** uploading different input files or defining different parameters. Finally, it is possible to navigate among the project KPIs, to analyze the impacts and compare the results of two or more **scenarios** through the HARMONY **MS Dashboard**.
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/90897603/182820587-7b73a68f-3f92-4e6f-8aa0-4ffcd3d23946.png" alt="00C_mainFlow_new" width="700"/>
+<img src="https://user-images.githubusercontent.com/90897603/182825642-95c99fe9-a653-4cdb-95a6-59319a140ca2.png" alt="00C_mainFlow_new" width="700"/>
 </p>
 <p align = "center">
 Fig.2 - HARMONY MS Structure
@@ -197,7 +197,7 @@ The list of KPI is available from a menuat the top of the page: it is possibile 
 By dragging and dropping a KPI already shown, it is possible to rearrange the visualization.
 
 <p align="center">
-
+<img src="https://user-images.githubusercontent.com/90897603/182826143-fcaa1d84-c746-4e6d-a62e-9fbf381f6159.png" alt="17_" width="700"/>
 </p>
 <p align = "center">
 Fig.17 - selecting a KPI in the HARMONY MS Dashboard.
@@ -208,7 +208,7 @@ In addition, the following functionality is available under the _Configuration_ 
 - by clicking on each input / output, it is possible to see how it is structured, or directly download it. To do it, one should  click on the symbol to download or view it. 
 
 <p align="center">
-
+<img src="https://user-images.githubusercontent.com/90897603/182826320-0c942b8e-fcc0-4c27-84c9-4acd1541e2df.png" alt="18_" width="700"/>
 </p>
 <p align = "center">
 Fig.18 - View or download input and output files in the HARMONY MS Dashboard.
