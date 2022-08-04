@@ -195,7 +195,7 @@ The list of KPI is available from a menu at the top of the page: it is possibile
 By dragging and dropping a KPI already shown, it is possible to rearrange the visualization.
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/104624274/182834232-6b42aa75-920c-4d66-832b-e1444d2de73f.png" alt="configuration" width="700"/>
+<img src="https://user-images.githubusercontent.com/104624274/182834760-1dc7a889-3059-41a6-9044-ab9079ab506e.png" alt="configuration" width="700"/>
 </p>
 <p align = "center">
 Fig.17 - selecting a KPI in the HARMONY MS Dashboard.
