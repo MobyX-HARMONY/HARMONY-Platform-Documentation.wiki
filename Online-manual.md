@@ -70,6 +70,14 @@ Fig.5 - Visual representation of a Modelling Component (Inputs highlighted in re
 </p>
 
 ### ii) Build a Modelling Template
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/90897603/182787505-766c2b0f-126e-4d3f-ba98-8063131aa463.png" alt="04B_template_scheme" width="700"/>
+</p>
+<p align = "center">
+Fig.6 - Template created as combination of one or more Modelling Components
+</p>
+
 Once one or more Modelling Components are available in the MS, it is possible to combine them to create a **Modelling Template**. In case of a single component, the template is simply replicating its structure. Otherwise, the aim of this process is to specify the linkages between two or more modelling components, e.g. the _Demographic Forecasting Model_ feeding the _Regional Economy Model_ with the variable `Total Population by Year` which is calculated in a specific output file and read in a specific input file.
 
 <p align="center">
