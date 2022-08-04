@@ -197,7 +197,7 @@ The list of KPI is available from a menuat the top of the page: it is possibile 
 By dragging and dropping a KPI already shown, it is possible to rearrange the visualization.
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/90897603/182826143-fcaa1d84-c746-4e6d-a62e-9fbf381f6159.png" alt="17_" width="700"/>
+<img src="https://user-images.githubusercontent.com/90897603/182826320-0c942b8e-fcc0-4c27-84c9-4acd1541e2df.png" alt="17_" width="700"/>
 </p>
 <p align = "center">
 Fig.17 - selecting a KPI in the HARMONY MS Dashboard.
@@ -208,7 +208,7 @@ In addition, the following functionality is available under the _Configuration_ 
 - by clicking on each input / output, it is possible to see how it is structured, or directly download it. To do it, one should  click on the symbol to download or view it. 
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/90897603/182826320-0c942b8e-fcc0-4c27-84c9-4acd1541e2df.png" alt="18_" width="700"/>
+<img src="https://user-images.githubusercontent.com/90897603/182826143-fcaa1d84-c746-4e6d-a62e-9fbf381f6159.png" alt="18_" width="700"/>
 </p>
 <p align = "center">
 Fig.18 - View or download input and output files in the HARMONY MS Dashboard.
