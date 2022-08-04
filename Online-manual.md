@@ -206,7 +206,7 @@ In addition, the following functionality is available under the _Configuration_ 
 - by clicking on each input / output, it is possible to see how it is structured, or directly download it. To do it, one should  click on the symbol to download or view it. 
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/90897603/182826143-fcaa1d84-c746-4e6d-a62e-9fbf381f6159.png" alt="18_" width="700"/>
+<img src="https://user-images.githubusercontent.com/90897603/182828505-087b0ca9-3496-40ab-8306-7c55a7b00ec8.png" alt="configuration" width="700"/>
 </p>
 <p align = "center">
 Fig.18 - View or download input and output files in the HARMONY MS Dashboard.
