@@ -16,8 +16,6 @@ in the platform)
 # 3. User Functionalities (End-user) 
  
 ## a) End-to-end scenario – **Francesco**  
-     (e.g., Guide the user from uploading a component specification to viewing results in Dashboard. Only for a specific project and its default 
-      scenario.)
 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/90897603/181217114-cca5c2dc-343a-4fcb-85f6-bae8a484db5d.png" alt="00_Homepage" width="700"/>
@@ -26,8 +24,17 @@ in the platform)
 Fig.1 - HARMONY MS Homepage
 </p>
 
+The building blocks of the **HARMONY MS** are the **Modelling Components**, i.e. the stand-alone models. Selecting one modelling component or combining two or more, it is possible to create a **Template** i.e., a modelling application composed by one or more stand-alone models. Once the template is created, a specific **Project** can be defined by uploading the required input files. By default, the first set of input files is used automatically by the platform to create the Default Scenario. Within the same project, it is possible to create different **Scenarios** uploading different input files or defining different parameters. Finally, it is possible to navigate among the project KPIs, to analyze the impacts and compare the results of two or more **scenarios** through the HARMONY **MS Dashboard**.
 
-The building blocks of the **HARMONY MS** are the **Modelling Components**, i.e. the stand-alone models. Selecting one modelling component or combining two or more, it is possible to create a **Template** i.e., a modelling application composed by one or more stand-alone models. Once the template is created, a specific **Project** can be defined by uploading the required input files. By default, the first set of input files is used automatically by the platform to create the Default Scenario. Within the same project, it is possible to create different **Scenarios** uploading different input files or defining different parameters. Finally, it is possible to navigate among the project KPIs, to analyse the impacts and compare the results of two or more **scenarios** through the HARMONY **MS Dashboard**.
+In the figure below, an example of modelling components used is presented. Starting from the left side of the diagram, examples of real **Modelling Components** are shown (LUTI Model, Regional Economy Model, Demographic Forecasting Model, and Agent-Based Model). Once the **Developer** has created the components, also the **Modeler** can combine them to create different **Templates**. In the example below, two Templates have been created: on one hand the combination of DFM, REM and LUTI, on the other hand the combination of DFM, REM and ABM. It is important to note that the same Modelling Components can be used in different Templates. 
+At this stage, the **Planner** can also be involved in the HARMONY MS, to create one or more projects with the Templates already created. To create a Project, input data are needed. Uploading the input data on the HARMONY MS, the Default Scenario will be automatically created. With the Project and the Default Scenario created, it is possible to add different Scenarios for the same project. This way, one can compare them through the **HARMONY MS Dashboard**.
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/90897603/182783653-8f27bbea-349a-4e49-abb1-054d4cd0f7bf.png" alt="00B_mainFlow" width="700"/>
+</p>
+<p align = "center">
+Fig.2 - HARMONY MS Structure
+</p>
 
 A practical example is described in the paragraphs below; all the files mentioned can be found [here](https://www.dropbox.com/home/HARMONY%20models/specifications).
 
@@ -38,7 +45,7 @@ As mentioned above, a **Modelling Component** is a stand-alone model, developed 
 <img src="https://user-images.githubusercontent.com/90897603/181219264-8fbcafc1-ad77-4a7a-9b58-cc8fea4ae30e.png" alt="01_components" width="700"/>
 </p>
 <p align = "center">
-Fig.2 - Modelling Components Upload and Create options
+Fig.3 - Modelling Components Upload and Create options
 </p>
 
 There are two ways to do it:
@@ -50,7 +57,7 @@ There are two ways to do it:
 <img src="https://user-images.githubusercontent.com/90897603/181220878-ba13684e-d70b-457d-9cef-5aa3594f3a68.png" alt="02_create_component" width="400"/>
 </p>
 <p align = "center">
-Fig.3 - Fields to be filled in when creating the component
+Fig.4 - Fields to be filled in when creating the component
 </p>
 
 In both cases, in the **_Components_** tab, beside the component name, it is possible to view the component' description page by clicking on the button **_view_**. The aim of the component page is to show the component structure in terms of input and output, both as a list of files and in a schematic visual representation.
@@ -59,7 +66,7 @@ In both cases, in the **_Components_** tab, beside the component name, it is pos
 <img src="https://user-images.githubusercontent.com/90897603/181221602-6cdafdba-1c42-4001-9997-69abd7853348.png" alt="03_visual repr" width="700"/>
 </p>
 <p align = "center">
-Fig.4 - Visual representation of a Modelling Component (Inputs highlighted in red, Outputs highlighted in green)
+Fig.5 - Visual representation of a Modelling Component (Inputs highlighted in red, Outputs highlighted in green)
 </p>
 
 ### ii) Build a Modelling Template
@@ -69,7 +76,7 @@ Once one or more Modelling Components are available in the MS, it is possible to
 <img src="https://user-images.githubusercontent.com/90897603/181222928-2c512879-c3c6-4a1e-9b40-683a0f54c538.png" alt="04_templates" width="700"/>
 </p>
 <p align = "center">
-Fig.5 - Templates Upload and Create options
+Fig.6 - Templates Upload and Create options
 </p>
 
 There are two ways to do it:
@@ -88,14 +95,14 @@ There are two ways to do it:
 <img src="https://user-images.githubusercontent.com/90897603/181224402-db9b8c1f-e722-47a6-899c-4d18193f606a.png" alt="05_create_template" width="700"/>
 </p>
 <p align = "center">
-Fig.6 - Creating a Template usign the "Create Template function"
+Fig.7 - Creating a Template usign the "Create Template function"
 </p>
 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/90897603/181224640-f7b6e1ea-37e4-4dbd-9a18-47c83fb5a851.png" alt="06_create_template_generated_inputs" width="700"/>
 </p>
 <p align = "center">
-Fig.7 - Adding Generated Inputs to a Modelling Component fed by another one
+Fig.8 - Adding Generated Inputs to a Modelling Component fed by another one
 </p>
 
 In both cases, in the **_Templates_** tab, beside the template name, it is possible to click on **_view_** to check the template structure, i.e., the Modelling components included, with their inputs, outputs and linkages, and see the visual representation of the Template. With respect to the latest, in addition to the visual representation of the single modelling component, also the linkages between the models used for the Template are represented with purple arrow(s).
@@ -104,7 +111,7 @@ In both cases, in the **_Templates_** tab, beside the template name, it is possi
 <img src="https://user-images.githubusercontent.com/90897603/181225094-4e250bb3-7b02-4673-8e7d-1dfe4c177c69.png" alt="07_visual_repr_template" width="700"/>
 </p>
 <p align = "center">
-Fig.8 - Visual representation of a Template, with the Modelling Components and their linkages
+Fig.9 - Visual representation of a Template, with the Modelling Components and their linkages
 </p>
 
 
@@ -114,7 +121,7 @@ Fig.8 - Visual representation of a Template, with the Modelling Components and t
 <img src="https://user-images.githubusercontent.com/90897603/181226094-8310ffb3-f8f2-4334-8f87-321cf6f19414.png" alt="08_projects" width="700"/>
 </p>
 <p align = "center">
-Fig.9 - Select a Template to create a Project with it
+Fig.10 - Select a Template to create a Project with it
 </p>
 
 Once the modelling **template** has been created, it can be used to upload the input files representing the metropolitan area of interest and initialize the related **Project**. By uploading input files related to a specific context, the Modelling Components and the Templates are applied to the case studies within the **Project**. With this step, not only developers and modellers can use the HARMONY MS, but also planners can play with it. 
@@ -126,7 +133,7 @@ The inputs needed are listed under the label _File key and description_: if an i
 <img src="https://user-images.githubusercontent.com/90897603/181227066-6d3f78bf-c505-4d75-9047-ecbe995e3c2a.png" alt="09_create_project" width="700"/>
 </p>
 <p align = "center">
-Fig.10 - Creating a Project
+Fig.11 - Creating a Project
 </p>
 
 The **HARMONY MS** is able to automatically recognize the input files, if the names are matching those described in the component specifications. Otherwise, one can simply click on the input file not recognized, and select manually the corresponding input file of the modelling component in the related folder. 
@@ -136,7 +143,7 @@ Once all the input files of all the modelling components of the template are cor
 <img src="https://user-images.githubusercontent.com/90897603/181227081-66bea783-a8e0-44dc-b773-95f7adb3a2ea.png" alt="10_uploading_files" width="400"/>
 </p>
 <p align = "center">
-Fig.11 - Uploading files when creating the Projects. 
+Fig.12 - Uploading files when creating the Projects. 
 </p>
 
 
@@ -155,7 +162,7 @@ Moving to the tab **_Scenarios_** of the HARMONY MS, the _default scenario_ auto
 <img src="https://user-images.githubusercontent.com/90897603/181227967-0852d5c9-6d43-40f9-83a5-8e9eea71ce26.png" alt="11_scenarios" width="700"/>
 </p>
 <p align = "center">
-Fig.12 - Scenarios created and run for the Project specified in the top right corner. On the right the options for each scenario.
+Fig.13 - Scenarios created and run for the Project specified in the top right corner. On the right the options for each scenario.
 </p>
 
 ### v) Create different Scenarios
@@ -163,14 +170,14 @@ One of the main goals of the HARMONY MS is to compare different scenarios, throu
 
 ### vi) Compare different Scenarios in the HARMONY MS Dashboard
 Once at least a Scenario has been run, it is possible to click on **_View_** and go to the **HARMONY MS Dashboard**. Here, on the left it is specified the project to which the scenario belongs. Below, there is the list of all the scenarios created and run, belonging to this project. 
-By clicking on a scenario name, it is possible to analyse its results, through the selected project KPIs. 
+By clicking on a scenario name, it is possible to analyze its results, through the selected project KPIs. 
 One can delete a KPI from the visualization or add a KPI choosing from the list at the top of the page.
 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/90897603/181229554-e0652bcc-5020-4cb5-80ba-9c43eabbdad7.png" alt="12_Dash_comparison" width="700"/>
 </p>
 <p align = "center">
-Fig.13 - Comparing a KPI in the HARMONY MS Dashboard.
+Fig.14 - Comparing a KPI in the HARMONY MS Dashboard.
 </p>
 
 In addition, the following functionalities have been implemented:
