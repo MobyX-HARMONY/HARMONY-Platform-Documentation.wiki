@@ -25,6 +25,7 @@ Fig.1 - HARMONY MS Homepage
 </p>
 
 The building blocks of the **HARMONY MS** are the **Modelling Components**, i.e. the stand-alone models. Selecting one modelling component or combining two or more, it is possible to create a **Template** i.e., a modelling application composed by one or more stand-alone models. Once the template is created, a specific **Project** can be defined by uploading the required input files. By default, the first set of input files is used automatically by the platform to create the Default Scenario. Within the same project, it is possible to create different **Scenarios** uploading different input files or defining different parameters. Finally, it is possible to navigate among the project KPIs, to analyze the impacts and compare the results of two or more **scenarios** through the HARMONY **MS Dashboard**.
+In the figure below, a graphical representation of the HARMONY MS structure is shown.
 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/90897603/182825642-95c99fe9-a653-4cdb-95a6-59319a140ca2.png" alt="00C_mainFlow_new" width="700"/>
@@ -32,9 +33,6 @@ The building blocks of the **HARMONY MS** are the **Modelling Components**, i.e.
 <p align = "center">
 Fig.2 - HARMONY MS Structure
 </p>
-
-In the figure above, an example of modelling components used is presented. Starting from the left side of the diagram, examples of real **Modelling Components** are shown (LUTI Model, Regional Economy Model, Demographic Forecasting Model, and Agent-Based Model). Once the **Developer** has created the components, also the **Modeler** can combine them to create different **Templates**. In the example below, two Templates have been created: on one hand the combination of DFM, REM and LUTI, on the other hand the combination of DFM, REM and ABM. It is important to note that the same Modelling Components can be used in different Templates. 
-At this stage, the **Planner** can also be involved in the HARMONY MS, to create one or more projects with the Templates already created. To create a Project, input data are needed. Uploading the input data on the HARMONY MS, the Default Scenario will be automatically created. With the Project and the Default Scenario created, it is possible to add different Scenarios for the same project. This way, one can compare them through the **HARMONY MS Dashboard**.
 
 A practical example is described in the paragraphs below; all the files mentioned can be found [here](https://www.dropbox.com/home/HARMONY%20models/specifications).
 
