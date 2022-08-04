@@ -191,11 +191,11 @@ Fig.16 - Different Scenarios can be created for the same Project.
 ### vi) Compare different Scenarios in the HARMONY MS Dashboard
 Once at least a Scenario has been run, it is possible to click on **_View_** and open the **HARMONY MS Dashboard**. Here, on the left on top the Project to which the scenario belongs is specified. Below, the list of all scenarios belonging to this project (created and run), is shown. 
 By clicking on a scenario, it is possible to visualyze its results, through the selected project KPIs. 
-The list of KPI is available from a menuat the top of the page: it is possibile to add or delete a KPI from the visualization by choosing it and clicking on the button `ADD KPI` or `DELETE`.
+The list of KPI is available from a menu at the top of the page: it is possibile to add or delete a KPI from the visualization by choosing it and clicking on the button `ADD KPI` or `DELETE`.
 By dragging and dropping a KPI already shown, it is possible to rearrange the visualization.
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/90897603/182826320-0c942b8e-fcc0-4c27-84c9-4acd1541e2df.png" alt="17_" width="700"/>
+![17_new](https://user-images.githubusercontent.com/104624274/182834232-6b42aa75-920c-4d66-832b-e1444d2de73f.png)
 </p>
 <p align = "center">
 Fig.17 - selecting a KPI in the HARMONY MS Dashboard.
