@@ -171,7 +171,7 @@ Fig.14 - Uploading files when creating the Projects.
 > In the same way, it is possible to create different projects, cloning an already existing project, and changing only a few input files.
 
 ### iv) Run the model 
-Moving to the tab **_Scenarios_** of the HARMONY MS, the _default scenario_ automatically generated with the creation of the Project is available. Here, by clicking on `Start`, the HARMONY MS will run the modelling project with the features and input files already specified for the related context. A percentage bar is real-time updated, to show the progress of the model run. Once 100% is reached, it is possible to click on **_View_** and access to the **HARMONY MS Dashboard** to explore the results (See [Section vi](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/wiki/Online-manual#vi-compare-different-scenarios-in-the-harmony-ms-dashboard)).
+Moving to the tab **_Scenarios_** of the HARMONY MS, the _default scenario_ automatically generated with the creation of the Project is available. Here, by clicking on `Start`, the HARMONY MS will run the modelling project with the features and input files already specified for the related context. A percentage diagram is real-time updated, to show the progress of the model run. Once 100% is reached, it is possible to click on **_View_** and access to the **HARMONY MS Dashboard** to explore the results (See [Section vi](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/wiki/Online-manual#vi-compare-different-scenarios-in-the-harmony-ms-dashboard)).
 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/90897603/181227967-0852d5c9-6d43-40f9-83a5-8e9eea71ce26.png" alt="11_scenarios" width="700"/>
@@ -187,12 +187,12 @@ One of the main goals of the HARMONY MS is to compare different scenarios, throu
 <img src="https://user-images.githubusercontent.com/90897603/182788823-2069f892-cf5e-4c62-96f9-b8f2e5f8a0d5.png" alt="11B_scenarios_scheme" width="700"/>
 </p>
 <p align = "center">
-Fig.16 - Different Scenario can be created starting from a Project.
+Fig.16 - Different Scenarios can be created for the same Project.
 </p>
 
 ### vi) Compare different Scenarios in the HARMONY MS Dashboard
-Once at least a Scenario has been run, it is possible to click on **_View_** and go to the **HARMONY MS Dashboard**. Here, on the left it is specified the project to which the scenario belongs. Below, there is the list of all the scenarios created and run, belonging to this project. 
-By clicking on a scenario name, it is possible to analyze its results, through the selected project KPIs. 
+Once at least a Scenario has been run, it is possible to click on **_View_** and open the **HARMONY MS Dashboard**. Here, on the left on top the Project to which the scenario belongs is specified. Below, the list of all scenarios belonging to this project (created and run), is shown. 
+By clicking on a scenario, it is possible to visualyze its results, through the selected project KPIs. 
 One can delete a KPI from the visualization or add a KPI choosing from the list at the top of the page.
 
 <p align="center">
