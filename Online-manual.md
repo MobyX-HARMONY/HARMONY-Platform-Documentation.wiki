@@ -203,7 +203,7 @@ Fig.17 - selecting a KPI in the HARMONY MS Dashboard.
 
 In addition, the following functionality is available under the _Configuration_ section, on top:
 - by expanding the _Configuration_ menu, it is possible to see the visual representation of the **Template**, with all the inputs, outputs, and linkages (in case of more than one modelling component). 
-- by clicking on each input / output, it is possible to see how it is structured, or directly download it. To do it, one should  click on the symbol to 'download' or 'view' it. 
+- by clicking on each input / output, it is possible to see how it is structured, or directly download it. To do it, one should  click on the symbol to `download` or `view` it. 
 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/90897603/182828505-087b0ca9-3496-40ab-8306-7c55a7b00ec8.png" alt="configuration" width="700"/>
