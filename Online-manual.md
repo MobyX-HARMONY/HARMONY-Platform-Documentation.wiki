@@ -138,7 +138,7 @@ Once the modelling **template** has been created, it can be used to upload the i
 <img src="https://user-images.githubusercontent.com/90897603/182788316-c004879a-bc51-4108-b8c1-fb04f4de55a1.png" alt="08B_project_sheme" width="700"/>
 </p>
 <p align = "center">
-Fig.12 - From a Template, different Scenarios can be created
+Fig.12 - From a Template, different Projects can be created
 </p>
 
 To create a Project, one can navigate to the **_Projects_** tab, choose the Template to use, and click on **_Create Project_**.  In the _Create Project_ tab, it is possible to move from a modelling component to another one, uploading the required input files. 
