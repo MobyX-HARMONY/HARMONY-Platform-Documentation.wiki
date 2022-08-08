@@ -41,7 +41,7 @@ Once all the input files of all the modelling components of the template are cor
 This way, an additional scenario will be created and made visible in the **_Scenarios_** tab. By clicking on `Start`, it is possible to run the scenario in the HARMONY MS and check the progress until 100% is reached.
 
 ### Adding more components, templates, and projects
-#### Modelling Components
+#### I) Modelling Components
 As mentioned above, a **Modelling Component** is a stand-alone model, developed exogenously with respect to the HARMONY MS and requiring a set of inputs in order to run and produce outputs indicators. To include a Modelling Component in the MS, one has to upload it and specify which are the inputs and which are the outputs files.
 
 <p align="center">
@@ -72,7 +72,7 @@ In both cases, in the **_Components_** tab, beside the component name, it is pos
 Visual representation of a Modelling Component (Inputs highlighted in red, Outputs highlighted in green)
 </p>
 
-#### Project Templates
+#### II) Project Templates
 <p align="center">
 <img src="https://user-images.githubusercontent.com/90897603/182787505-766c2b0f-126e-4d3f-ba98-8063131aa463.png" alt="04B_template_scheme" width="700"/>
 </p>
@@ -124,7 +124,7 @@ In both cases, in the **_Templates_** tab, beside the template name, it is possi
 Visual representation of a Template, with the Modelling Components and their linkages
 </p>
 
-#### Projects
+#### III) Projects
 <p align="center">
 <img src="https://user-images.githubusercontent.com/90897603/181226094-8310ffb3-f8f2-4334-8f87-321cf6f19414.png" alt="08_projects" width="700"/>
 </p>
