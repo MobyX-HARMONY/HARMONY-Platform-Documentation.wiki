@@ -14,11 +14,11 @@ We are grateful for any feedback that you can provide at this stage!
 
 ### Viewing the results of a previous runs
 
-1. We have already created a project called "Regional Economy Model - Turin" with two scenarios - "Default" and "TODO". We have also run those scenarios. To view their results, click on the "View" button on the right hand side of any of the two scenarios. This will open the HARMONY MS Dashboard in a new tab:
+1. We have already created a project called "Regional Economy Model - Turin" with two scenarios - "Default" and "High Development Scenario - REM Turin". We have also run those scenarios. To view their results, click on the "View" button on the right hand side of any of the two scenarios. This will open the HARMONY MS Dashboard in a new tab:
 
 ![HMS Dashboard](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/blob/main/figures/HMS-dashboard-25-07-22.png)
 
-2. You can customize the Dashboard the way you see fit. For instance, you can remove all the KPIs that are shown by default (by clicking on the red bin icon on the bottom left of each KPI) and add new ones (by selecting them from the list). For instance, select TODO and observe that TODO.
+2. You can customize the Dashboard the way you see fit. For instance, you can remove all the KPIs that are shown by default (by clicking on the red bin icon on the bottom left of each KPI) and add new ones (by selecting them from the list). For instance, select the KPI named "Yearly Jobs Total" and observe that there is a decrease in the jobs due to Covid-19 impact, then an increase for the future years.
 
 3. Click on the "Configuration" button and observe the graphical overview of the model that was run (the Regional Economy Model - REM). This shows the inputs that REM expects (all files) and the outputs it produces (again all files):
 
@@ -28,7 +28,7 @@ We are grateful for any feedback that you can provide at this stage!
 
 ![Scenario comparison page](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/blob/main/figures/HMS-dashboard-comparative-25-07-22.png)
 
-4. Select the two scenarios on the first dropdown list and the KPI you want to compare them on via the second list. For instance, select TODO and observe that TODO.
+4. Select the two scenarios on the first dropdown list and the KPI you want to compare them on via the second list. For instance, select the Agricolture sector, and observe that in the High Development Scenario the increase for the future years is bigger than the one shown in the Default Scenario.
 
 ### Creating an alternative scenario for the existing project
 
