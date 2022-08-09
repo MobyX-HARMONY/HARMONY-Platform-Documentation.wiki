@@ -61,11 +61,11 @@ National population projections (NPP) are the responsibility of ONS who provide 
 The other extension refers to census data. When the most updated data from 2021 census is released, the user has the potential to navigate again to microsimulation section of the python code and change the "census_ref_year" cell from 2011 to 2021.
 
 For additional details on how to customise the application of the SPENSER model, refer to SPENSER's components official documentation. Here, a complete description of the processes taking place in the software to forecast future population, details on how populations of people and households are formed, on the assignment of individuals to households and validation techniques can be found:
-* UKCensusAPI
-* ukpopulation
-* household_microsynth
-* humanleague
-* microsimulation
+* [UKCensusAPI](https://github.com/virgesmith/UKCensusAPI)
+* [ukpopulation](https://github.com/nismod/ukpopulation)
+* [household_microsynth](https://github.com/nismod/household_microsynth)
+* [humanleague](https://github.com/virgesmith/humanleague)
+* [microsimulation](https://github.com/nismod/microsimulation)
 
 
 ## Inputs
