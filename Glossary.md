@@ -1,9 +1,14 @@
 This is a list of terms that are used in the HARMONY Modeling Suite (HMS). 
 
 ### User roles
-* __Component Developer__: Responsible for developing Modeling Components. 
+
+#### End User roles
 * __Transport Modeler__: Responsible for creating Project Templates. 
 * __Transport Planner__: Responsible for creating Projects and running Scenarios. 
+
+#### Supporting roles
+* __Component Developer__: Responsible for developing Modeling Components. 
+* __Maintainer__: Responsible for further developing and testing platform functionalities. 
 
 ### Concepts
 * __Modeling Component__: Represents the basic executable unit of the platform. It can be a simulator (e.g. Aimsun Next) or any software that performs a transportation-related function (e.g. Land Use/Transport Interaction model). Each component belongs to a transport simulation level (strategic, tactical, operational) and has a well-defined set of input and output parameters.
