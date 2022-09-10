@@ -15,7 +15,7 @@ An example of such a file can be found [here](https://github.com/MobyX-HARMONY/H
 
 4. All file paths used in the code should be defined as inputs in the above configuration file. No file paths should be present in the code in any other place other than that configuration file. 
 
-5. All input and output files should follow the `mixedCase` naming style (initial lowercase character, capital initial letter for any other word). 
+5. All input and output keys should follow the `mixedCase` naming style (initial lowercase character, capital initial letter for any other word). 
     * Note: When using acronyms, capitalize all the letters of the acronym. Thus e.g. `dataHTTP` is better than `dataHttp`.
 
 ### For all components written in Python:
