@@ -172,7 +172,7 @@ Fig.14 - Uploading files when creating the Projects.
 Moving to the tab **_Scenarios_** of the HARMONY MS, the _default scenario_ automatically generated with the creation of the Project is available. Here, by clicking on `Start`, the HARMONY MS will run the modelling project with the features and input files already specified for the related context. A percentage diagram is real-time updated, to show the progress of the model run. Once 100% is reached, it is possible to click on **_View_** and access to the **HARMONY MS Dashboard** to explore the results (See [Section vi](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/wiki/Online-manual#vi-compare-different-scenarios-in-the-harmony-ms-dashboard)).
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/90897603/181227967-0852d5c9-6d43-40f9-83a5-8e9eea71ce26.png" alt="11_scenarios" width="700"/>
+<img src="https://user-images.githubusercontent.com/90897603/190126545-e353d9fa-e54c-42de-8993-2f464e27dfac.png" alt="11_scenarios" width="700"/>
 </p>
 <p align = "center">
 Fig.15 - Scenarios created and run for the Project specified in the top right corner. On the right the options for each scenario.
