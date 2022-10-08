@@ -116,6 +116,8 @@ Commit the push the changes in this Github project!
 
 1. In the main HARMONY Platform project, file `manager/kafka_admin.py`, add the new topic name to the list of topics that are created upon startup of the server. 
 
+1. In the main HARMONY Platform project, check that all the inputs are in the list of allowed file extensions in `util/common.py`, method `allowed_file_extension`, and add new allowed extensions if needed. 
+
 1. Build the server without cache (to reload the interfaces): `sudo docker build --no-cache server`
 
 1. `TODO: Describe the process of integrating the visualization (dash) templates.` 
