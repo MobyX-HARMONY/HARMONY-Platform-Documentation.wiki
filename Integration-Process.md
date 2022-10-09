@@ -112,7 +112,6 @@ Commit the push the changes in this Github project!
 1. In the main HARMONY Platform project, file `manager/scenario_runner.py`: 
     * Add a new `KafkaMessageSender` for this model at the beginning of the file.
     * Update the method `start_scenario` to be able to start the component (by providing also the necessary inputs) that correponds to the experiment the user requested to run via the Web UI. 
-    * Update the method 'run_scenario' to add the model id to the list of known model ids. (TODO: check whether this check is actually needed...)
 
 1. In the main HARMONY Platform project, file `manager/kafka_admin.py`, add the new topic name to the list of topics that are created upon startup of the server. 
 
