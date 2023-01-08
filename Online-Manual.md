@@ -1,6 +1,6 @@
 <!-- Manual Outline (FYI- for a more clear overview please take a look at the pdf document on sharepoint: https://bit.ly/MSmanual) -->
 
-This is the Online Manual of the HARMONY Modeling Suite (**MS** for short). It explains what the main concepts of the platform are and how an end user can use the platform. It also includes an Appendix that describes how the platform can be installed and new users can be created (useful for the maintainers of the platform).
+This is the Online Manual of the HARMONY Modeling Suite (**MS** for short). It explains what the main concepts of the platform are and how an end user can use the platform. It also includes an Appendix that describes (i) how the platform can be extended with new components and (ii) how one can install the platform and create new users (useful for the maintainers of the platform).
 
 # 1. Terminology and Overview 
 
@@ -230,10 +230,9 @@ Fig.16 - Different Scenarios can be created for the same Project.
 
 ## E) Compare different Scenarios in the HARMONY MS Dashboard
 
-Once at least a Scenario has been run, it is possible to click on **_View_** and open the **HARMONY MS Dashboard**. Here, on the left on top the Project to which the scenario belongs is specified. Below, the list of all scenarios belonging to this project (created and run), is shown. 
-By clicking on a scenario, it is possible to visualyze its results, through the selected project KPIs.
-The list of KPI is available from a menu at the top of the page: it is possibile to add or delete a KPI from the visualization by choosing it and clicking on the button `ADD KPI` or `DELETE`.
-By dragging and dropping a KPI already shown, it is possible to rearrange the visualization.
+Once at least a Scenario has been run, it is possible to click on **_Results_** and open the **HARMONY MS Dashboard**. Here, on the left on top the Project to which the scenario belongs is specified. Below, the list of all scenarios belonging to this project (created and run), is shown. 
+By clicking on a scenario, it is possible to visualize its results, through the selected project KPIs.
+The list of KPIs is available from a menu at the top of the page: it is possibile to add a KPI to the dashboard by choosing it and clicking on the button `ADD KPI`.
 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/104624274/182834760-1dc7a889-3059-41a6-9044-ab9079ab506e.png" alt="configuration" width="700"/>
@@ -242,7 +241,25 @@ By dragging and dropping a KPI already shown, it is possible to rearrange the vi
 Fig.17 - Selecting a KPI in the HARMONY MS Dashboard.
 </p>
 
-In addition, the following functionality is available under the _Configuration_ section, on top:
+Once a KPI is added, using the buttons at the bottom of the KPI (Fig. X), it is possible to (going through the buttons from left to right):
+1. delete it.
+1. enlarge it (its width is set to the width of the dashboard - see Fig. X-right).
+1. shrink it (its width is set to one third of the width of the dashboard, so that three small sized KPIs can be shown next to each other - see Fig. X-left).
+1. download its data (in CSV format).
+1. select it (for a batch action - so far deletion is supported).
+
+Several KPIs can be deleted by first selecting them and then clicking on the red `DELETE` button (next to the `ADD KPI` button at the top).
+
+<p align="center">
+<img src="https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/blob/main/figures/kpis.png" alt="KPIs" width="450"/>
+<img src="https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/blob/main/figures/kpis-enlarged.png" alt="KPIs enlarged" width="450"/>
+</p>
+<p align = "center">
+Fig.X - Enlarging a KPI.
+</p>
+
+
+In addition, the following functionality is available by clicking at the `Configuration` button at the top:
 - by expanding the _Configuration_ menu, it is possible to see the visual representation of the **Template**, with all the inputs, outputs, and linkages (in case of more than one modelling component). 
 - by clicking on each input / output, it is possible to see how it is structured, or directly download it. To do it, one should  click on the symbol to `download` or `view` it. 
 
