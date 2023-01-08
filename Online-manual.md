@@ -4,7 +4,7 @@ This is the online User Manual of the HARMONY Modeling Suite (**MS** for short).
 
 # 1. Terminology and Overview 
 
-The MS targets two end users - Transport Modelers (**Modelers** for short) and Transport Planners (**Planners** for short). It also assumes two supporting roles, that of **Component Developers** and of platform **Maintainers**.  
+The MS targets two end users - Transport Modelers (**Modelers** for short) and Transport Planners (**Planners** for short). It also assumes two supporting roles, that of Component Developers (**Developers** for short) and of platform **Maintainers**.  
 
 There are five important concepts in the MS: 
 1. **Modeling Components**
@@ -24,7 +24,7 @@ In the figure below, a graphical representation of the HARMONY MS structure is s
 Fig.2 - HARMONY MS Structure
 </p>
 
-A more detailed definition of the above roles and Concepts is available in the [MS Glossary](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/wiki/Glossary). 
+A more detailed definition of the above roles and main concepts is available in the [MS Glossary](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/wiki/Glossary).
 
 # 2. Walkthrough of Main Functionalities 
  
@@ -51,10 +51,16 @@ When a user successfully logs in to the platform, they see the MS home page (Fig
 Fig. 2 - MS home page.
 </p>
 
-For instance, if the user clicks on the "Modeling Components" in the home page, they are redirected to the corresponding page, which may look like the one of Fig. 3 (depending on the components that are so far created or uploaded, different components would appear in the list). 
+For instance, if the user clicks on the "Modeling Components" in the home page, they are redirected to the corresponding page, which will look like the one of Fig. 3. Note that depending on the components that are so far created or uploaded, different components would appear in the list. However, each of the main screens (Modeling Components, Modeling Templates, Projects, Scenarios) has the following in common: 
+1. The **logo** of the MS appears at the top left of the screen - [1] in Fig. 3.
+1. The **active screen** is highlighted in blue background in the left side-menu - [2] in Fig. 3. 
+1. The **name** of the logged-in user appears at the bottom left - [3] in Fig. 3. 
+1. Links to the [MS Glossary](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/wiki/Glossary) and [MS Online User Manual](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/wiki/Online-manual) (the current site) appear directly below the user name at the bottom left - [4] in Fig. 3. 
+1. Copyright information appears at the bottom of the screen - [5] in Fig. 3.
+1. **Links** to the MS **About** page and its **Terms and Conditions** page appear at the bottom right, along with a **log out** button - [6] in Fig. 3. Clicking on the log out button terminates the current user session and brings the user to the MS login screen. 
 
 <p align="center">
-<img src="https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/blob/main/figures/HMS-components-page-example-08-01-23.png" alt="00_Homepage" width="700"/>
+<img src="https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/blob/main/figures/HMS-components-page-example-08-01-23-annotated.png" alt="Example of a Modeling Components page" width="700"/>
 </p>
 <p align = "center">
 Fig. 3 - Example of a Modeling Components page.
