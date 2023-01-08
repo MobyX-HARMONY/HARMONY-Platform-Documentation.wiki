@@ -53,11 +53,11 @@ Fig. 2 - MS home page.
 
 For instance, if the user clicks on the "Modeling Components" in the home page, they are redirected to the corresponding page, which will look like the one of Fig. 3. Note that depending on the components that are so far created or uploaded, different components would appear in the list. However, each of the main screens (Modeling Components, Modeling Templates, Projects, Scenarios) has the following in common: 
 1. The **logo** of the MS appears at the top left of the screen - [1] in Fig. 3.
-1. The **active screen** is highlighted in blue background in the left side-menu - [2] in Fig. 3. 
-1. The **name** of the logged-in user appears at the bottom left - [3] in Fig. 3. 
-1. Links to the [MS Glossary](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/wiki/Glossary) and [MS Online User Manual](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/wiki/Online-manual) (the current site) appear directly below the user name at the bottom left - [4] in Fig. 3. 
-1. Copyright information appears at the bottom of the screen - [5] in Fig. 3.
-1. **Links** to the MS **About** page and its **Terms and Conditions** page appear at the bottom right, along with a **log out** button - [6] in Fig. 3. Clicking on the log out button terminates the current user session and brings the user to the MS login screen. 
+1. The **active screen** is highlighted in blue background in the left side-menu - [2]. 
+1. The **name** of the logged-in user appears at the bottom left - [3]. 
+1. Links to the [MS **Glossary**](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/wiki/Glossary) and [MS **Online User Manual**](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/wiki/Online-manual) (the current site) appear directly below the user name at the bottom left - [4]. 
+1. **Copyright** information appears at the bottom of the screen - [5].
+1. **Links** to the MS **About** page and its **Terms and Conditions** page appear at the bottom right, along with a **log out** button - [6]. Clicking on the log out button terminates the current user session and brings the user to the MS login screen. 
 
 <p align="center">
 <img src="https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/blob/main/figures/HMS-components-page-example-08-01-23-annotated.png" alt="Example of a Modeling Components page" width="700"/>
@@ -67,7 +67,7 @@ Fig. 3 - Example of a Modeling Components page.
 </p>
 
 ## a) Include a Modelling Component in the MS
-As mentioned above, a **Modelling Component** is a stand-alone model, developed exogenously with respect to the HARMONY MS and requiring a set of inputs in order to run and produce outputs indicators. To include a Modelling Component in the MS, one has to upload it and specify which are the inputs and which are the outputs files.
+A **Modelling Component** is a stand-alone model, developed exogenously with respect to the HARMONY MS and requiring a set of inputs in order to run and produce outputs indicators. To include a Modelling Component in the MS, one has to upload it and specify which are the inputs and which are the outputs files.
 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/90897603/181219264-8fbcafc1-ad77-4a7a-9b58-cc8fea4ae30e.png" alt="01_components" width="700"/>
