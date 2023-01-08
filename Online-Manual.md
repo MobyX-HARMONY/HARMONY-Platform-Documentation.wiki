@@ -31,9 +31,7 @@ A more detailed definition of the above roles and main concepts is available in 
 A walkthrough of the main functionalities (and corresponding screens) of the MS is described in the sections below.
 If you want to try out the examples, the mentioned files can be found [here](https://www.dropbox.com/home/HARMONY%20models/specifications).
 
-## a) Login to the MS
-
-The first step as an end user (Modeler or Planner) is to login to the platform (Fig. 1). For this, the user needs to navigate to the URL of the platform and use the user name and password provided to them by the platform maintainers. The User Type option needs to be "User" (preselected) and not "Admin".  
+The first step as an end user (Modeler or Planner) is to **login** to the platform (Fig. 1). For this, the user needs to navigate to the URL of the platform and use the user name and password provided to them by the platform maintainers. The User Type option needs to be "User" (preselected) and not "Admin".  
 
 <p align="center">
 <img src="https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/blob/main/figures/HMS-login-08-01-23.png" alt="Login" width="700"/>
@@ -66,7 +64,19 @@ For instance, if the user clicks on the "Modeling Components" in the home page, 
 Fig. 3 - Example of a Modeling Components page.
 </p>
 
-## a) Include a Modelling Component in the MS
+The following sections b, c, d, e, and f explain in turn the main functionalities of the MS, which are:
+
+
+
+<ol type="a">
+  <li><a href="#A)-Include-a-Modelling-Component-in-the-MS">Include modeling components (done by Modelers)</a></li>
+  <li>Create modeling templates (done by Modelers)</li>
+  <li>Create projects (done by Modelers and Planners)</li>
+  <li>Run scenarios (done by Modelers and Planners)</li>
+  <li>View and compare scenario results (done by Modelers and Planners using the MS Dashboard)</li>
+</ol>
+
+## A) Include a Modelling Component in the MS
 A **Modelling Component** is a stand-alone model, developed exogenously with respect to the HARMONY MS and requiring a set of inputs in order to run and produce outputs indicators. To include a Modelling Component in the MS, one has to upload it and specify which are the inputs and which are the outputs files.
 
 <p align="center">
@@ -97,7 +107,7 @@ In both cases, in the **_Components_** tab, beside the component name, it is pos
 Fig.5 - Visual representation of a Modelling Component (Inputs highlighted in red, Outputs highlighted in green)
 </p>
 
-## b) Build a Modelling Template
+## B) Build a Modelling Template
 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/90897603/182787505-766c2b0f-126e-4d3f-ba98-8063131aa463.png" alt="04B_template_scheme" width="700"/>
@@ -151,7 +161,7 @@ Fig.10 - Visual representation of a Template, with the Modelling Components and 
 </p>
 
 
-## c) Use input files and templates to create a Project
+## C) Use input files and templates to create a Project
 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/90897603/181226094-8310ffb3-f8f2-4334-8f87-321cf6f19414.png" alt="08_projects" width="700"/>
@@ -198,7 +208,9 @@ Fig.14 - Uploading files when creating the Projects.
 >
 > In the same way, it is possible to create different projects, cloning an already existing project, and changing only a few input files.
 
-## d) Run the model 
+## D) Run scenarios
+
+### i) Run the default scenario
 Moving to the tab **_Scenarios_** of the HARMONY MS, the _default scenario_ automatically generated with the creation of the Project is available. Here, by clicking on `Start`, the HARMONY MS will run the modelling project with the features and input files already specified for the related context. A percentage diagram is real-time updated, to show the progress of the model run. Once 100% is reached, it is possible to click on **_View_** and access to the **HARMONY MS Dashboard** to explore the results (See [Section vi](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/wiki/Online-manual#vi-compare-different-scenarios-in-the-harmony-ms-dashboard)).
 
 <p align="center">
@@ -208,7 +220,7 @@ Moving to the tab **_Scenarios_** of the HARMONY MS, the _default scenario_ auto
 Fig.15 - Scenarios created and run for the Project specified in the top right corner. On the right the options for each scenario.
 </p>
 
-## e) Create different Scenarios
+### ii) Create different Scenarios
 One of the main goals of the HARMONY MS is to compare different scenarios, through an easy and customizable dashboard. Thus, with the same Modelling Components, Template and Project, one can simulate different scenarios by navigating to the **_Project_** tab and clicking on the **_Add Scenario_** button. Following the same procedure described above for uploading the input files, an additional scenario will be created and made visible in the **_Scenarios_** tab. By clicking on `Start`, it is possible to run the scenario in the HARMONY MS and check the progress until 100% is reached.
 
 <p align="center">
@@ -218,7 +230,7 @@ One of the main goals of the HARMONY MS is to compare different scenarios, throu
 Fig.16 - Different Scenarios can be created for the same Project.
 </p>
 
-## f) Compare different Scenarios in the HARMONY MS Dashboard
+## F) Compare different Scenarios in the HARMONY MS Dashboard
 Once at least a Scenario has been run, it is possible to click on **_View_** and open the **HARMONY MS Dashboard**. Here, on the left on top the Project to which the scenario belongs is specified. Below, the list of all scenarios belonging to this project (created and run), is shown. 
 By clicking on a scenario, it is possible to visualyze its results, through the selected project KPIs.
 The list of KPI is available from a menu at the top of the page: it is possibile to add or delete a KPI from the visualization by choosing it and clicking on the button `ADD KPI` or `DELETE`.
@@ -254,7 +266,7 @@ By clicking on the name of the Project on the left side, on top of the page it i
 Fig.19 - Comparing a KPI for different scenarios in the HARMONY MS Dashboard.
 </p>
 
-# 3. Dashboard 
+# 3. More on the Dashboard 
 The Dashboard main screen can be split into three different sections of functions. On the top of the screen, Section 1 presents the name of the scenario for which results are presented and a short description of the scenario. It also indicates via a point icon whether the scenario is complete or still running. 
 <img width="444" alt="Picture 1" src="https://user-images.githubusercontent.com/17545428/187221081-5a8ce52e-6f1d-41ac-9159-4d6cefc51fb8.png">
 ![image](https://user-images.githubusercontent.com/17545428/187221179-913e2b26-a6e2-471d-acbc-51ee784190f6.png)
