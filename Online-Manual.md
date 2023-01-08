@@ -1,6 +1,6 @@
 <!-- Manual Outline (FYI- for a more clear overview please take a look at the pdf document on sharepoint: https://bit.ly/MSmanual) -->
 
-This is the online User Manual of the HARMONY Modeling Suite (**MS** for short). It explains what the main concepts of the platform are and how an end user can use the platform. It also includes an Appendix that describes how the platform can be installed and new users can be created (useful for the maintainers of the platform).
+This is the Online Manual of the HARMONY Modeling Suite (**MS** for short). It explains what the main concepts of the platform are and how an end user can use the platform. It also includes an Appendix that describes how the platform can be installed and new users can be created (useful for the maintainers of the platform).
 
 # 1. Terminology and Overview 
 
@@ -55,7 +55,7 @@ For instance, if the user clicks on the "Modeling Components" in the home page, 
 1. The **logo** of the MS appears at the top left of the screen - [1] in Fig. 3.
 1. The **active screen** is highlighted in blue background in the left side-menu - [2]. 
 1. The **name** of the logged-in user appears at the bottom left - [3]. 
-1. Links to the [MS **Glossary**](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/wiki/Glossary) and [MS **Online User Manual**](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/wiki/Online-manual) (the current site) appear directly below the user name at the bottom left - [4]. 
+1. Links to the [MS **Glossary**](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/wiki/Glossary) and [MS **Online Manual**](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/wiki/Online-manual) (the current site) appear directly below the user name at the bottom left - [4]. 
 1. **Copyright** information appears at the bottom of the screen - [5].
 1. **Links** to the MS **About** page and its **Terms and Conditions** page appear at the bottom right, along with a **log out** button - [6]. Clicking on the log out button terminates the current user session and brings the user to the MS login screen. 
 
