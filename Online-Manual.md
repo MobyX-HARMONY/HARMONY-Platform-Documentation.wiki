@@ -384,15 +384,63 @@ The **next tasks** of the HMS Maintainer are summarized below:
 
 > As already mentioned, this integration process is also described in [this separate Wiki page](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/wiki/Integration%20Process). 
 
-# 4. Installation and configuration
+# 4. Installation and initial configuration of the MS
 
-## a) Technical requirements for installation of the platform (e.g., How to install the software)
+## A) System requirements
+Make sure following software/tools are installed in the target machine:
+1. Python 3.6
+2. Docker-compose
+3. Kafka-Zookeeper
+4. Mongodb
+5. Makefile
+6. Node (version 12), npm, nvm
 
-## b) Creating users and access rights (once you install it you create users – admin)  
+## B) Installation
 
-## c) How to access the platform as a non admin user 
+1. Please clone the Harmony platform from the following Link:
+https://github.com/MobyX-HARMONY/HARMONY-Platform.git
+1. To use the platform please open the terminal, go to `HARMONY-Platform/src`
+1. To start the platform issue: `make build` and then `make start`
+1. To stop the platform issue `make down`
+1. To see the logs, please open the browser, go to the following link `http://localhost/9999` and you should be able see all the containers and logs.
 
-## d) Data base configuration (e.g., explain how to connect the platform with the database of the platform. To do so one or two places need to be changed in the platform) 
+## C) Running the server
+  	
+To run the server, please make sure you have the correct credential file in json format. Open the terminal and please go inside server directory (`cd HARMONY-Platform/src/server`). 
+	
+Put the `credentials.json` file inside the server directory. Server will read this file,load the required configuration and should run properly.
+
+## D) Running the Database
+
+Since the MS database is password protected, it requires creating a database user upfront to run it properly. To run the database properly, please make sure you have the following file and put them inside the directory `HARMONY-Platform/src`. The files are:		
+1. `mongo-init.sh`
+2. `Init_harmony_mongodb.js`
+
+Inside the `src` directory please run the command `./mongo-init.sh`. This should run our database properly.
+
+## E) Running the client app
+
+To run the client app please go inside the client app directory and run the following commands
+```
+			cd HARMONY-Platform/src/client-app
+			npm install
+			ng serve
+```
+
+Please, open the browser and go to the link `http://localhost:4200/login`. If everything goes alright, the below screen should  appear and that ensures the app successfully installed.
+
+## F) Creating first user
+
+The platform allows us to create a user to use the platform. In order to create a user, please log in as Admin. The login credentials can be found  inside the `credentials.json` file.  
+
+A successful login as Admin will represent the following screen. Click the add user button which will show a user registration pop. Please fill up relevant information to create the user.
+
+<p align="center">
+<img src="https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/blob/main/figures/create-user.png" alt="Create user" width="700"/>
+</p>
+<p align = "center">
+Fig.X - Creating a new user.
+</p>
 
 
 <!--
