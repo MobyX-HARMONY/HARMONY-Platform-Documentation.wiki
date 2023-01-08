@@ -1,17 +1,19 @@
 <!-- Manual Outline (FYI- for a more clear overview please take a look at the pdf document on sharepoint: https://bit.ly/MSmanual) -->
 
-# 1. Introduction 
+This is the online User Manual of the HARMONY Modeling Suite -- MS for short. It explains what the main concepts of the platform are and how an end user can use the platform. It also includes an Appendix that describes how the platform can be installed and new users can be created - useful for platform maintainers.
 
+# 1. Terminology and Overview 
 
+The MS targets two end users - Transport Modelers (**Modelers** for short) and Transport Planners (**Planners** for short). It also assumes two supporting roles, that of **Component Developers** and of platform **Maintainers**.  
 
-<p align="center">
-<img src="https://user-images.githubusercontent.com/90897603/181217114-cca5c2dc-343a-4fcb-85f6-bae8a484db5d.png" alt="00_Homepage" width="700"/>
-</p>
-<p align = "center">
-Fig.1 - HARMONY MS Homepage
-</p>
+There are five important concepts in the MS: 
+1. **Modeling Components**
+1. **Modeling Templates**
+1. **Projects** 
+1. **Scenarios**
+1. **Dashboard**
 
-The building blocks of the **HARMONY MS** are the **Modelling Components**, i.e. the stand-alone models created by the **Developers**. Selecting one modelling component or combining two or more, both the **developers** and the **modellers** can create a **Template** i.e., a modelling application composed by one or more stand-alone models. Once the template is created, a specific **Project** can be defined by uploading the required input files. In this phase, also the **Planner** can use the HARMONY MS to create **projects** and **scenarios**. By default, the first set of input files is used automatically by the platform to create the Default Scenario. Within the same project, it is possible to create different **Scenarios** uploading different input files or defining different parameters. Finally, it is possible to navigate among the project KPIs, to analyze the impacts and compare the results of two or more **scenarios** through the HARMONY **MS Dashboard**.
+The building blocks of the **HARMONY MS** are the **Modelling Components**, i.e. the stand-alone models created by the **Developers**. Selecting one modelling component or combining two or more, the **modellers** can create a **Template** i.e., a modelling application composed by one or more stand-alone models. Once the template is created, a specific **Project** can be defined by uploading the required input files. In this phase, also the **Planner** can use the HARMONY MS to create **projects** and **scenarios**. By default, the first set of input files is used automatically by the platform to create the Default Scenario. Within the same project, it is possible to create different **Scenarios** uploading different input files or defining different parameters. Finally, it is possible to navigate among the project KPIs, to analyze the impacts and compare the results of two or more **scenarios** through the HARMONY MS **Dashboard**.
 
 In the figure below, a graphical representation of the HARMONY MS structure is shown.
 
@@ -22,11 +24,23 @@ In the figure below, a graphical representation of the HARMONY MS structure is s
 Fig.2 - HARMONY MS Structure
 </p>
 
-A practical example is described in the paragraphs below; the mentioned files can be found [here](https://www.dropbox.com/home/HARMONY%20models/specifications).
+A more detailed definition of the above roles and Concepts is available in the [MS Glossary](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/wiki/Glossary). 
 
 # 2. User Functionalities 
  
+A practical example is described in the paragraphs below; the mentioned files can be found [here](https://www.dropbox.com/home/HARMONY%20models/specifications).
+
 We describe here an end-to-end scenario that highlights the functionalities offered by the MS to its end users. 
+
+
+When a user logs in to the platform, 
+
+<p align="center">
+<img src="https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/blob/main/figures/HMS-home-08-01-23.png" alt="00_Homepage" width="700"/>
+</p>
+<p align = "center">
+Fig.1 - HARMONY MS Homepage
+</p>
 
 ## a) Include a Modelling Component in the MS
 As mentioned above, a **Modelling Component** is a stand-alone model, developed exogenously with respect to the HARMONY MS and requiring a set of inputs in order to run and produce outputs indicators. To include a Modelling Component in the MS, one has to upload it and specify which are the inputs and which are the outputs files.
