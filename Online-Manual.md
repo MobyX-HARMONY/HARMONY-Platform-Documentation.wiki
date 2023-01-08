@@ -289,20 +289,77 @@ By clicking on the name of the Project on the left side, on top of the page it i
 Fig.19 - Comparing a KPI for different scenarios in the HARMONY MS Dashboard.
 </p>
 
-
 # 4. Extending the MS 
 
-## a) Modifying an existing modelling component 
+The MS can be extended by developing and integrating new modeling components. 
+Such components can be written in any programming language as long as they communicate via Kafka and are deployed using Docker. 
+The integration of a modelling component to the HMS is rather complex process in which both Component Developers and MS Maintainers are involved. We describe each role’s tasks in turn.
 
-### i) Modifying the code - Pending (Ilias) 
+## A) Tasks of Component Developer
 
-### ii) Modifying the interface - Pending (Ilias) 
+The first task of the Component Developer is to provide the specification of the modelling component. This comprises:
+1. The name of the component.
+2. A short description of its functionality.
+3. Its ID used to uniquely identify the component in the code of the platform.
+4. A description of its inputs – the parameters that need to be set so that the modelling component can be executed.
+5. A description of its outputs – the files that are generated once a component is executed. 
 
-## b) Developing and integrating a new modelling component 
-      https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/wiki/Integration%20Process  
+The above are provided in a single, JSON-formatted file, called “component specification”. An example of such file can be found [here](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/blob/main/demo_component.json).
+ 
+When preparing such a specification, one needs to consider the following: 
+- The `name` of the component (line 2) is the name that will be shown in the user interface of the platform (e.g., in the overview of components of the “Modelling Components” page)
+- The `description` of the component (line 3) is the description that will be shown in the user interface of the platform (e.g., in the overview of components of the “Modelling Components” page)
+- The `modelId` of the component (line 4) is the ID of this modelling component. This is not shown at the user interface of the platform but is important for uniquely identifying components and Kafka topics as will be described later.
+- The specification of each input and output needs to include the keys `fieldType`, `key`, `label`, and `description`.
+- The `label` is the name of the parameter what will be shown in the user interface of the MS.
+- The `description` will be shown in the user interface of the MS as well (currently this is shown when a user puts the mouse over the name of a parameter in the “Create Project” and “Create Scenario” pages).
+- The `key` is used for uniquely identifying the parameter in the code of the platform.
+- The `fieldType` **of an input** can be `textbox`, `dropdown`, or `file`. `Textbox` corresponds to an input that is a value (a string or a number), `dropdown` corresponds to a choice between predefined options, and `file` corresponds to a file that needs to be provided as input.
+  - In case of `textbox`, then
+    - a `scalarType` needs to be specified which can be `string`, `int` or `float`.
+    - a `value` needs to be specified which will be shown in the user interface of the MS as the default value for this parameter.
+  - In case of `dropdown`, then 
+    - a dictionary with name `options` needs to be specified, to provide the options to choose from. Each option is specified by a key (what is shown in the user interface of the MS) and value (the representation of the option in the code of the platform).
+    - a `value` needs to be specified which will determine the default (initial) option when this dropdown is shown in the user interface.
+  - In case of `file`, no additional information needs to be provided. 
+- The `fieldType` **of an output** can only be `file`. 
+- The values of all keys need to follow the mixedCase naming style: initial lowercase character, capital initial letter for any other word.
 
-## c) Extending the dashboard KPIs - Pending (Ilias) 
+> Note: Such a JSON-formatted specification file can be uploaded directly by the user interface of the MS to create a new modelling component that modelers can use to create Modelling Templates.
 
+The next step of the Component Developer is to provide the source code of the modelling component. Within HARMONY, a private Github repository has been used to collect the source code of the different modelling components from the different HARMONY partners. A partner contributing a modelling component needs to create a new branch off the master branch of the repository, commit and push their code there, and notify the HMS maintainers, i.e., the team from MOBY responsible for the development and maintenance of the platform during the project. The source code of a modelling component needs to satisfy two important requirements: 
+
+1. Wherever the code reads an input file or write to an output file, the file paths are read by the runtime structure (e.g., in Python, this is a dictionary). This is a prerequisite for the following integration steps, where MS maintainers modify the source code so that this runtime structure is updated with the paths to the input and output files managed by the platform (and communicated to the modeling component via Kafka messages, as explained later). 
+2. All the dependencies (e.g., external libraries, modules) need to be resolved at runtime, so that the MS maintainers can successfully run the code. The way the code is run, as well as any steps to be done before running the code (e.g., downloading libraries, setting up local environment), need to be documented in a file called README.md that is shipped with the code. **The preferred way of packaging the code so that the dependencies can always be resolved is for Component Developers to provide a Docker container image**.
+
+> Note: An MS modelling component can be written in any programming language. However, most of the modelling components (more than 90%) are written in Python. To simplify and speedup the development in such a case, we have provided a template project in a private Github repository that a Component Developer can use as a starting point for structuring their components. 
+
+## B) Tasks of MS Maintainer
+
+Given a new modelling component that needs to be integrated to the platform, the MS Maintainer (a role that during the HARMONY project is undertaken by Moby) has the following tasks:
+1. Create the specification of the Kafka messages that will be exchanged between the platform and the modelling component.
+2. Ensure that the code of the modelling component (i) can receive the relevant Kafka messages, (ii) is packaged as a Docker container.
+3. Copy the code of the modelling components to the code base of the MS.
+4. Perform the necessary changes in the code base of the MS for the integration to be successful.
+
+The **first task** of the MS Maintainer is to create the specification of the Kafka messages that will be exchanged between the platform and the modelling component. The communication between the workflow engine of the platform backend and each modelling component is done via **Kafka**. Two types of messages exist in this interaction:
+
+1. `start` messages that are sent by the workflow to the modelling components. Once a modelling component receives such a message, it must start its execution. These messages are sent to a Kafka topic named after the ID of the modelling component (to which the code of the component subscribes to). 
+2. `progress_and_output` messages that are sent by the modelling components to the workflow. These contain a number representing the completion percentage of the execution of the component and, optionally, a dictionary of generated outputs. When a message with completion percentage of 100 is received by the workflow, the workflow assumes that the execution of that component is completed. These messages are sent to a Kafka topic with name `<component_id>` + `“_progress_output”`.
+
+As an example, we can take the [start message specification for the TFS component](https://github.com/MobyX-HARMONY/harmony_interface/blob/main/harmony_interface/protos/tfs/start_tfs.proto). The specification is written in a language called **Protocol Buffers**. At runtime, the **Schema Registry** of the HMS checks whether the messages exchanged in a Kafka topic conform to its specification. If they do not (e.g., an input is missing, or an input is in the wrong format), then an error is thrown. This helps the troubleshooting in the platform since communication errors can be seen and resolved early.
+
+Hence, the first task of the HMS Maintainer is effectively to map the JSON-based specification to the Protocol Buffers-based specification of start message for this component. In this mapping, it is important to note that: 
+- The name of an input or output in the Protocol Buffers-based specification corresponds to the key of the corresponding input of output in the JSON-based specification. 
+- Inputs with fieldType `textbox` and scalarType `string` are mapped to string inputs.
+- Inputs with fieldType `textbox` and scalarType `int` are mapped to int32 inputs.
+- Inputs with fieldType `textbox` and scalarType `float` are mapped to float inputs.
+- Inputs with fieldType `dropdown` are mapped to `string` inputs.
+- Inputs and outputs with fieldType `file` are mapped to `string` inputs. When it comes to a file input or output, only its path is sent over Kafka (as a string), not the actual file. This is an important decision taken in MS: files are not sent “over the wire” from the platform backend to the modelling components or vice versa. Instead, both the platform backend and all the modelling components have access to a common file system (which is implemented as a Docker Volume in the current version of the platform) and are able to write to it and read from it. This decision reduces the amount of data that need to be communicated between components – since it is much easier and faster to send the path of a file than the actual file (that can be of several MBs). On the downside, this decision means that the modelling components and the platform backend need to be either be deployed on the same machine (our current setup on AWS) or have access to the same network drive.
+
+We note also here that the specification of `progress_and_output` messages is shared among all modelling components – hence no action is needed on this end by the HMS Maintainers. Such specification can be found [here](https://github.com/MobyX-HARMONY/harmony_interface/blob/main/harmony_interface/protos/common/progress_outputs.proto).
+
+Such a message can contain one or more (repeated keyword in line 4) generated outputs. An output is comprised by a key (which needs to match one of the keys of the outputs in the start message) and a value, which is the path to the file that was generated by the modelling component. 
 # 5. FAQs and troubleshooting – **Everyone + Konstantinos** 
    (e.g., Any extra questions/troubleshooting that is not covered above.  
    Once we have all the above, everybody should go through the manual, and modelers who have demo accounts (platform MS) to see if anything is missing 
