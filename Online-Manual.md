@@ -241,21 +241,28 @@ The list of KPIs is available from a menu at the top of the page: it is possibil
 Fig.17 - Selecting a KPI in the HARMONY MS Dashboard.
 </p>
 
-Once a KPI is added, using the buttons at the bottom of the KPI (Fig. X), it is possible to (going through the buttons from left to right):
+Once a KPI is added, using the buttons at the bottom of the KPI (Fig. X1), it is possible to (going through the buttons from left to right):
 1. delete it.
-1. enlarge it (its width is set to the width of the dashboard - see Fig. X-right).
-1. shrink it (its width is set to one third of the width of the dashboard, so that three small sized KPIs can be shown next to each other - see Fig. X-left).
+1. enlarge it (its width is set to the width of the dashboard - see Fig. X2).
+1. shrink it (its width is set to one third of the width of the dashboard, so that three small sized KPIs can be shown next to each other - see Fig. X1).
 1. download its data (in CSV format).
 1. select it (for a batch action - so far deletion is supported).
 
 Several KPIs can be deleted by first selecting them and then clicking on the red `DELETE` button (next to the `ADD KPI` button at the top).
 
+
 <p align="center">
-<img src="https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/blob/main/figures/kpis.png" alt="KPIs" width="450"/>
-<img src="https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/blob/main/figures/kpis-enlarged.png" alt="KPIs enlarged" width="450"/>
+<img src="https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/blob/main/figures/kpis.png" alt="KPIs" width="700"/>
 </p>
 <p align = "center">
-Fig.X - Enlarging a KPI.
+Fig. X1 - Three KPIs in a row of the dashboard.
+</p>
+
+<p align="center">
+<img src="https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/blob/main/figures/kpis-enlarged.png" alt="KPIs enlarged" width="700"/>
+</p>
+<p align = "center">
+Fig. X2 - KPI 1 is enlarged (compare to Fig. X1).
 </p>
 
 
@@ -281,32 +288,6 @@ By clicking on the name of the Project on the left side, on top of the page it i
 <p align = "center">
 Fig.19 - Comparing a KPI for different scenarios in the HARMONY MS Dashboard.
 </p>
-
-# 3. More on the Dashboard 
-The Dashboard main screen can be split into three different sections of functions. On the top of the screen, Section 1 presents the name of the scenario for which results are presented and a short description of the scenario. It also indicates via a point icon whether the scenario is complete or still running. 
-<img width="444" alt="Picture 1" src="https://user-images.githubusercontent.com/17545428/187221081-5a8ce52e-6f1d-41ac-9159-4d6cefc51fb8.png">
-![image](https://user-images.githubusercontent.com/17545428/187221179-913e2b26-a6e2-471d-acbc-51ee784190f6.png)
-By clicking on the configuration button the user can see an interactive graph with the components and data sources utilized to run the scenario, as shown in Figure 3
-By clicking on the left-hand Section 2, the user may navigate through the different scenarios and view individual results. When clicking on the project page button the user is navigated to a page where they can customize the available scenarios to be shown in the dashboard and allocate specific KPIs for each scenario. 
-Section 3 contains the results of the scenario run, in the form of the pre-mapped KPIs, presented with different visualization modules. The user can interact with the KPIs in a various of intuitive ways:
-a)  Increase and decrease the size of a KPI  
- 
-<img width="496" alt="image" src="https://user-images.githubusercontent.com/17545428/187221597-569106d8-6cd4-4371-8b59-d1bc4a329b59.png">
-<img width="496" alt="image" src="https://user-images.githubusercontent.com/17545428/187221638-e1d151c9-f6a4-4dc7-8e21-04a535146792.png">
-
-Figure 5 Changing the size of a KPI
-b)  Delete the KPI, using the delete button
-c)  Download the KPI using the download button
-d)  Select multiple KPIs to perform comparative analyses
-e)  Drag and drop a KPI to change their order in the sequence  
-<img width="496" alt="image" src="https://user-images.githubusercontent.com/17545428/187221666-a82ee72f-60b2-4157-bad1-f6a6f5632995.png">f)  Add a KPI from an existing list of specified KPIs using the add KPI ribbon
-The user role of the planner may perform their comparative analyses by accessing the Project Page, inserting the two (or more) scenarios that they would like to compare and choose the KPIs for which the comparison will happen.
- 
-<img width="496" alt="image" src="https://user-images.githubusercontent.com/17545428/187221703-cb4ce2d5-418c-4dfd-af98-a5d37a04b128.png">
-
-It should be mentioned that the MS Dashboard has incorporated the dash-leaflet component in order to support the agile and interactive use of maps to visualize respective KPIs.
-
-<img width="496" alt="image" src="https://user-images.githubusercontent.com/17545428/187221777-064899e1-31af-4278-8670-ab54194ff1d9.png">
 
 
 # 4. Extending the MS 
@@ -339,3 +320,34 @@ It should be mentioned that the MS Dashboard has incorporated the dash-leaflet c
 ## c) How to access the platform as a non admin user 
 
 ## d) Data base configuration (e.g., explain how to connect the platform with the database of the platform. To do so one or two places need to be changed in the platform) 
+
+
+<!--
+
+# 3. More on the Dashboard 
+The Dashboard main screen can be split into three different sections of functions. On the top of the screen, Section 1 presents the name of the scenario for which results are presented and a short description of the scenario. It also indicates via a point icon whether the scenario is complete or still running. 
+<img width="444" alt="Picture 1" src="https://user-images.githubusercontent.com/17545428/187221081-5a8ce52e-6f1d-41ac-9159-4d6cefc51fb8.png">
+![image](https://user-images.githubusercontent.com/17545428/187221179-913e2b26-a6e2-471d-acbc-51ee784190f6.png)
+By clicking on the configuration button the user can see an interactive graph with the components and data sources utilized to run the scenario, as shown in Figure 3
+By clicking on the left-hand Section 2, the user may navigate through the different scenarios and view individual results. When clicking on the project page button the user is navigated to a page where they can customize the available scenarios to be shown in the dashboard and allocate specific KPIs for each scenario. 
+Section 3 contains the results of the scenario run, in the form of the pre-mapped KPIs, presented with different visualization modules. The user can interact with the KPIs in a various of intuitive ways:
+a)  Increase and decrease the size of a KPI  
+ 
+<img width="496" alt="image" src="https://user-images.githubusercontent.com/17545428/187221597-569106d8-6cd4-4371-8b59-d1bc4a329b59.png">
+<img width="496" alt="image" src="https://user-images.githubusercontent.com/17545428/187221638-e1d151c9-f6a4-4dc7-8e21-04a535146792.png">
+
+Figure 5 Changing the size of a KPI
+b)  Delete the KPI, using the delete button
+c)  Download the KPI using the download button
+d)  Select multiple KPIs to perform comparative analyses
+e)  Drag and drop a KPI to change their order in the sequence  
+<img width="496" alt="image" src="https://user-images.githubusercontent.com/17545428/187221666-a82ee72f-60b2-4157-bad1-f6a6f5632995.png">f)  Add a KPI from an existing list of specified KPIs using the add KPI ribbon
+The user role of the planner may perform their comparative analyses by accessing the Project Page, inserting the two (or more) scenarios that they would like to compare and choose the KPIs for which the comparison will happen.
+ 
+<img width="496" alt="image" src="https://user-images.githubusercontent.com/17545428/187221703-cb4ce2d5-418c-4dfd-af98-a5d37a04b128.png">
+
+It should be mentioned that the MS Dashboard has incorporated the dash-leaflet component in order to support the agile and interactive use of maps to visualize respective KPIs.
+
+<img width="496" alt="image" src="https://user-images.githubusercontent.com/17545428/187221777-064899e1-31af-4278-8670-ab54194ff1d9.png">
+
+-->
