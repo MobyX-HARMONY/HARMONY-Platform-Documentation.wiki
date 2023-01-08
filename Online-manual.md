@@ -2,19 +2,7 @@
 
 # 1. Introduction 
 
-# 2. Installation and configuration
 
-## a) Technical requirements for installation of the platform (e.g., How to install the software)
-
-## b) Creating users and access rights (once you install it you create users – admin)  
-
-## c) How to access the platform as a non admin user 
-
-## d) Data base configuration (e.g., explain how to connect the platform with the database of the platform. To do so one or two places need to be changed in the platform) 
-
-# 3. User Functionalities (End-user) 
- 
-## a) End-to-end scenario 
 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/90897603/181217114-cca5c2dc-343a-4fcb-85f6-bae8a484db5d.png" alt="00_Homepage" width="700"/>
@@ -36,7 +24,11 @@ Fig.2 - HARMONY MS Structure
 
 A practical example is described in the paragraphs below; the mentioned files can be found [here](https://www.dropbox.com/home/HARMONY%20models/specifications).
 
-### i) Include a Modelling Component in the MS
+# 2. User Functionalities 
+ 
+We describe here an end-to-end scenario that highlights the functionalities offered by the MS to its end users. 
+
+## a) Include a Modelling Component in the MS
 As mentioned above, a **Modelling Component** is a stand-alone model, developed exogenously with respect to the HARMONY MS and requiring a set of inputs in order to run and produce outputs indicators. To include a Modelling Component in the MS, one has to upload it and specify which are the inputs and which are the outputs files.
 
 <p align="center">
@@ -67,7 +59,7 @@ In both cases, in the **_Components_** tab, beside the component name, it is pos
 Fig.5 - Visual representation of a Modelling Component (Inputs highlighted in red, Outputs highlighted in green)
 </p>
 
-### ii) Build a Modelling Template
+## b) Build a Modelling Template
 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/90897603/182787505-766c2b0f-126e-4d3f-ba98-8063131aa463.png" alt="04B_template_scheme" width="700"/>
@@ -121,7 +113,7 @@ Fig.10 - Visual representation of a Template, with the Modelling Components and 
 </p>
 
 
-### iii) Use input files and templates to create a Project
+## c) Use input files and templates to create a Project
 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/90897603/181226094-8310ffb3-f8f2-4334-8f87-321cf6f19414.png" alt="08_projects" width="700"/>
@@ -168,7 +160,7 @@ Fig.14 - Uploading files when creating the Projects.
 >
 > In the same way, it is possible to create different projects, cloning an already existing project, and changing only a few input files.
 
-### iv) Run the model 
+## d) Run the model 
 Moving to the tab **_Scenarios_** of the HARMONY MS, the _default scenario_ automatically generated with the creation of the Project is available. Here, by clicking on `Start`, the HARMONY MS will run the modelling project with the features and input files already specified for the related context. A percentage diagram is real-time updated, to show the progress of the model run. Once 100% is reached, it is possible to click on **_View_** and access to the **HARMONY MS Dashboard** to explore the results (See [Section vi](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/wiki/Online-manual#vi-compare-different-scenarios-in-the-harmony-ms-dashboard)).
 
 <p align="center">
@@ -178,7 +170,7 @@ Moving to the tab **_Scenarios_** of the HARMONY MS, the _default scenario_ auto
 Fig.15 - Scenarios created and run for the Project specified in the top right corner. On the right the options for each scenario.
 </p>
 
-### v) Create different Scenarios
+## e) Create different Scenarios
 One of the main goals of the HARMONY MS is to compare different scenarios, through an easy and customizable dashboard. Thus, with the same Modelling Components, Template and Project, one can simulate different scenarios by navigating to the **_Project_** tab and clicking on the **_Add Scenario_** button. Following the same procedure described above for uploading the input files, an additional scenario will be created and made visible in the **_Scenarios_** tab. By clicking on `Start`, it is possible to run the scenario in the HARMONY MS and check the progress until 100% is reached.
 
 <p align="center">
@@ -188,7 +180,7 @@ One of the main goals of the HARMONY MS is to compare different scenarios, throu
 Fig.16 - Different Scenarios can be created for the same Project.
 </p>
 
-### vi) Compare different Scenarios in the HARMONY MS Dashboard
+## f) Compare different Scenarios in the HARMONY MS Dashboard
 Once at least a Scenario has been run, it is possible to click on **_View_** and open the **HARMONY MS Dashboard**. Here, on the left on top the Project to which the scenario belongs is specified. Below, the list of all scenarios belonging to this project (created and run), is shown. 
 By clicking on a scenario, it is possible to visualyze its results, through the selected project KPIs.
 The list of KPI is available from a menu at the top of the page: it is possibile to add or delete a KPI from the visualization by choosing it and clicking on the button `ADD KPI` or `DELETE`.
@@ -224,30 +216,7 @@ By clicking on the name of the Project on the left side, on top of the page it i
 Fig.19 - Comparing a KPI for different scenarios in the HARMONY MS Dashboard.
 </p>
 
-## b) Main screens - **Giannis** 
-     (e.g., Go through the different capabilities of the interface. Show the different options and buttons and explain what can be done, screenshots or 
-      video tutorial).  
-
-### i) Home page 
-
-### ii) View components 
-
-### iii) Create component 
-
-### iv) View templates 
-
-### v) Create template 
-
-### vi) View projects 
-
-### vii) Create project 
-
-### viii) View scenarios 
-
-### ix) Create scenario 
-
-
-## c) Dashboard - ****Giannis****
+# 3. Dashboard 
 The Dashboard main screen can be split into three different sections of functions. On the top of the screen, Section 1 presents the name of the scenario for which results are presented and a short description of the scenario. It also indicates via a point icon whether the scenario is complete or still running. 
 <img width="444" alt="Picture 1" src="https://user-images.githubusercontent.com/17545428/187221081-5a8ce52e-6f1d-41ac-9159-4d6cefc51fb8.png">
 ![image](https://user-images.githubusercontent.com/17545428/187221179-913e2b26-a6e2-471d-acbc-51ee784190f6.png)
@@ -274,7 +243,7 @@ It should be mentioned that the MS Dashboard has incorporated the dash-leaflet c
 <img width="496" alt="image" src="https://user-images.githubusercontent.com/17545428/187221777-064899e1-31af-4278-8670-ab54194ff1d9.png">
 
 
-# 4. Extending the MS - **Ilias** 
+# 4. Extending the MS 
 
 ## a) Modifying an existing modelling component 
 
@@ -293,3 +262,14 @@ It should be mentioned that the MS Dashboard has incorporated the dash-leaflet c
    from the manual.  
    Responsible for adding the input – Konstantinos.   
    All of us can add some questions and answer them). 
+
+
+# 2. Installation and configuration
+
+## a) Technical requirements for installation of the platform (e.g., How to install the software)
+
+## b) Creating users and access rights (once you install it you create users – admin)  
+
+## c) How to access the platform as a non admin user 
+
+## d) Data base configuration (e.g., explain how to connect the platform with the database of the platform. To do so one or two places need to be changed in the platform) 
