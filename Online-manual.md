@@ -1,6 +1,6 @@
 <!-- Manual Outline (FYI- for a more clear overview please take a look at the pdf document on sharepoint: https://bit.ly/MSmanual) -->
 
-This is the online User Manual of the HARMONY Modeling Suite -- MS for short. It explains what the main concepts of the platform are and how an end user can use the platform. It also includes an Appendix that describes how the platform can be installed and new users can be created - useful for platform maintainers.
+This is the online User Manual of the HARMONY Modeling Suite (**MS** for short). It explains what the main concepts of the platform are and how an end user can use the platform. It also includes an Appendix that describes how the platform can be installed and new users can be created (useful for the maintainers of the platform).
 
 # 1. Terminology and Overview 
 
@@ -26,20 +26,38 @@ Fig.2 - HARMONY MS Structure
 
 A more detailed definition of the above roles and Concepts is available in the [MS Glossary](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/wiki/Glossary). 
 
-# 2. User Functionalities 
+# 2. Walkthrough of Main Functionalities 
  
-A practical example is described in the paragraphs below; the mentioned files can be found [here](https://www.dropbox.com/home/HARMONY%20models/specifications).
+A walkthrough of the main functionalities (and corresponding screens) of the MS is described in the sections below.
+If you want to try out the examples, the mentioned files can be found [here](https://www.dropbox.com/home/HARMONY%20models/specifications).
 
-We describe here an end-to-end scenario that highlights the functionalities offered by the MS to its end users. 
+## a) Login to the MS
 
+The first step as an end user (Modeler or Planner) is to login to the platform (Fig. 1). For this, the user needs to navigate to the URL of the platform and use the user name and password provided to them by the platform maintainers. The User Type option needs to be "User" (preselected) and not "Admin".  
 
-When a user logs in to the platform, 
+<p align="center">
+<img src="https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/blob/main/figures/HMS-login-08-01-23.png" alt="Login" width="700"/>
+</p>
+<p align = "center">
+Fig. 1 - MS login page.
+</p>
+
+When a user successfully logs in to the platform, they see the MS home page (Fig. 2). This includes shortcuts to the four main screens of the MS: Modeling Components, Modeling Templates, Projects, Scenarios. They can be accessed by clicking on the corresponding name or small figure above the name. Clicking on the "Run Scenario" or "View Scenarios" button brings the user to the Scenarios page. 
 
 <p align="center">
 <img src="https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/blob/main/figures/HMS-home-08-01-23.png" alt="00_Homepage" width="700"/>
 </p>
 <p align = "center">
-Fig.1 - HARMONY MS Homepage
+Fig. 2 - MS home page.
+</p>
+
+For instance, if the user clicks on the "Modeling Components" in the home page, they are redirected to the corresponding page, which may look like the one of Fig. 3 (depending on the components that are so far created or uploaded, different components would appear in the list). 
+
+<p align="center">
+<img src="https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/blob/main/figures/HMS-components-page-example-08-01-23.png" alt="00_Homepage" width="700"/>
+</p>
+<p align = "center">
+Fig. 3 - Example of a Modeling Components page.
 </p>
 
 ## a) Include a Modelling Component in the MS
