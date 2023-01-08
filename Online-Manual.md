@@ -289,7 +289,7 @@ By clicking on the name of the Project on the left side, on top of the page it i
 Fig.19 - Comparing a KPI for different scenarios in the HARMONY MS Dashboard.
 </p>
 
-# 4. Extending the MS 
+# 3. Extending the MS 
 
 The MS can be extended by developing and integrating new modeling components. 
 Such components can be written in any programming language as long as they communicate via Kafka and are deployed using Docker. 
@@ -384,15 +384,7 @@ The **next tasks** of the HMS Maintainer are summarized below:
 
 > As already mentioned, this integration process is also described in [this separate Wiki page](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/wiki/Integration%20Process). 
 
-# 5. FAQs and troubleshooting – **Everyone + Konstantinos** 
-   (e.g., Any extra questions/troubleshooting that is not covered above.  
-   Once we have all the above, everybody should go through the manual, and modelers who have demo accounts (platform MS) to see if anything is missing 
-   from the manual.  
-   Responsible for adding the input – Konstantinos.   
-   All of us can add some questions and answer them). 
-
-
-# 2. Installation and configuration
+# 4. Installation and configuration
 
 ## a) Technical requirements for installation of the platform (e.g., How to install the software)
 
@@ -405,7 +397,24 @@ The **next tasks** of the HMS Maintainer are summarized below:
 
 <!--
 
-# 3. More on the Dashboard 
+# X. Installation and configuration
+
+## a) Technical requirements for installation of the platform (e.g., How to install the software)
+
+## b) Creating users and access rights (once you install it you create users – admin)  
+
+## c) How to access the platform as a non admin user 
+
+## d) Data base configuration (e.g., explain how to connect the platform with the database of the platform. To do so one or two places need to be changed in the platform) 
+
+# X. FAQs and troubleshooting – **Everyone + Konstantinos** 
+   (e.g., Any extra questions/troubleshooting that is not covered above.  
+   Once we have all the above, everybody should go through the manual, and modelers who have demo accounts (platform MS) to see if anything is missing 
+   from the manual.  
+   Responsible for adding the input – Konstantinos.   
+   All of us can add some questions and answer them). 
+
+# X. More on the Dashboard 
 The Dashboard main screen can be split into three different sections of functions. On the top of the screen, Section 1 presents the name of the scenario for which results are presented and a short description of the scenario. It also indicates via a point icon whether the scenario is complete or still running. 
 <img width="444" alt="Picture 1" src="https://user-images.githubusercontent.com/17545428/187221081-5a8ce52e-6f1d-41ac-9159-4d6cefc51fb8.png">
 ![image](https://user-images.githubusercontent.com/17545428/187221179-913e2b26-a6e2-471d-acbc-51ee784190f6.png)
