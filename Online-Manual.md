@@ -252,14 +252,14 @@ Several KPIs can be deleted by first selecting them and then clicking on the red
 
 
 <p align="center">
-<img src="https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/blob/main/figures/kpis.png" alt="KPIs" width="700"/>
+<img src="https://raw.githubusercontent.com/MobyX-HARMONY/HARMONY-Platform-Documentation/main/figures/kpis.png" alt="KPIs" width="700"/>
 </p>
 <p align = "center">
 Fig.20 - Three KPIs in a row of the dashboard.
 </p>
 
 <p align="center">
-<img src="https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/blob/main/figures/kpis-enlarged.png" alt="KPIs enlarged" width="700"/>
+<img src="https://raw.githubusercontent.com/MobyX-HARMONY/HARMONY-Platform-Documentation/main/figures/kpis-enlarged.png" alt="KPIs enlarged" width="700"/>
 </p>
 <p align = "center">
 Fig.21 - KPI 1 is enlarged (compare to Fig. 20).
@@ -436,7 +436,7 @@ The platform allows us to create a user to use the platform. In order to create 
 A successful login as Admin will represent the following screen. Click the add user button which will show a user registration pop. Please fill up relevant information to create the user.
 
 <p align="center">
-<img src="https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/blob/main/figures/create-user.png" alt="Create user" width="700"/>
+<img src="https://raw.githubusercontent.com/MobyX-HARMONY/HARMONY-Platform-Documentation/main/figures/create-user.png" alt="Create user" width="700"/>
 </p>
 <p align = "center">
 Fig.24 - Creating a new user.
