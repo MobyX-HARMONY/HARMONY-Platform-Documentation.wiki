@@ -1,5 +1,3 @@
-<!-- Manual Outline (FYI- for a more clear overview please take a look at the pdf document on sharepoint: https://bit.ly/MSmanual) -->
-
 This is the Online Manual of the HARMONY Modeling Suite (**MS** for short). It explains what the main concepts of the platform are and how an end user can use the platform. It also includes an Appendix that describes (i) how the platform can be extended with new components and (ii) how one can install the platform and create new users (useful for the maintainers of the platform).
 
 # 1. Terminology and Overview 
@@ -444,6 +442,9 @@ Fig.24 - Creating a new user.
 
 
 <!--
+
+Manual Outline (FYI- for a more clear overview please take a look at the pdf document on sharepoint: https://bit.ly/MSmanual)
+------------------------------------------------------------------------------------
 
 # X. Installation and configuration
 
