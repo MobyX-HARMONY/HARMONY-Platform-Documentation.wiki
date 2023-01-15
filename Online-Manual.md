@@ -21,7 +21,7 @@ In the figure below, a graphical representation of the HARMONY MS structure is s
 <img src="https://user-images.githubusercontent.com/90897603/182825642-95c99fe9-a653-4cdb-95a6-59319a140ca2.png" alt="00C_mainFlow_new" width="700"/>
 </p>
 <p align = "center">
-Fig.2 - HARMONY MS Structure
+Fig.1 - HARMONY MS Structure
 </p>
 
 A more detailed definition of the above roles and main concepts is available in the [MS Glossary](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/wiki/Glossary).
@@ -31,26 +31,26 @@ A more detailed definition of the above roles and main concepts is available in 
 A walkthrough of the main functionalities (and corresponding screens) of the MS is described in the sections below.
 If you want to try out the examples, the mentioned files can be found [here](https://www.dropbox.com/home/HARMONY%20models/specifications).
 
-The first step as an end user (Modeler or Planner) is to **login** to the platform (Fig. 1). For this, the user needs to navigate to the URL of the platform and use the user name and password provided to them by the platform maintainers. The User Type option needs to be "User" (preselected) and not "Admin".  
+The first step as an end user (Modeler or Planner) is to **login** to the platform (Fig. 2). For this, the user needs to navigate to the URL of the platform and use the user name and password provided to them by the platform maintainers. The User Type option needs to be "User" (preselected) and not "Admin".  
 
 <p align="center">
-<img src="https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/blob/main/figures/HMS-login-08-01-23.png" alt="Login" width="700"/>
+<img src="https://raw.githubusercontent.com/MobyX-HARMONY/HARMONY-Platform-Documentation/main/figures/HMS-login-08-01-23.png" alt="Login" width="700"/>
 </p>
 <p align = "center">
-Fig. 1 - MS login page.
+Fig.2 - MS login page.
 </p>
 
-When a user successfully logs in to the platform, they see the MS home page (Fig. 2). This includes shortcuts to the four main screens of the MS: Modeling Components, Modeling Templates, Projects, Scenarios. They can be accessed by clicking on the corresponding name or small figure above the name. Clicking on the "Run Scenario" or "View Scenarios" button brings the user to the Scenarios page. 
+When a user successfully logs in to the platform, they see the MS home page (Fig. 3). This includes shortcuts to the four main screens of the MS: Modeling Components, Modeling Templates, Projects, Scenarios. They can be accessed by clicking on the corresponding name or small figure above the name. Clicking on the "Run Scenario" or "View Scenarios" button brings the user to the Scenarios page. 
 
 <p align="center">
-<img src="https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/blob/main/figures/HMS-home-08-01-23.png" alt="00_Homepage" width="700"/>
+<img src="https://raw.githubusercontent.com/MobyX-HARMONY/HARMONY-Platform-Documentation/main/figures/HMS-home-08-01-23.png" alt="00_Homepage" width="700"/>
 </p>
 <p align = "center">
-Fig. 2 - MS home page.
+Fig.3 - MS home page.
 </p>
 
-For instance, if the user clicks on the "Modeling Components" in the home page, they are redirected to the corresponding page, which will look like the one of Fig. 3. Note that depending on the components that are so far created or uploaded, different components would appear in the list. However, each of the main screens (Modeling Components, Modeling Templates, Projects, Scenarios) has the following in common: 
-1. The **logo** of the MS appears at the top left of the screen - [1] in Fig. 3.
+For instance, if the user clicks on the "Modeling Components" in the home page, they are redirected to the corresponding page, which will look like the one of Fig. 4. Note that depending on the components that are so far created or uploaded, different components would appear in the list. However, each of the main screens (Modeling Components, Modeling Templates, Projects, Scenarios) has the following in common: 
+1. The **logo** of the MS appears at the top left of the screen - [1] in Fig. 4.
 1. The **active screen** is highlighted in blue background in the left side-menu - [2]. 
 1. The **name** of the logged-in user appears at the bottom left - [3]. 
 1. Links to the [MS **Glossary**](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/wiki/Glossary) and [MS **Online Manual**](https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/wiki/Online-manual) (the current site) appear directly below the user name at the bottom left - [4]. 
@@ -58,10 +58,10 @@ For instance, if the user clicks on the "Modeling Components" in the home page, 
 1. **Links** to the MS **About** page and its **Terms and Conditions** page appear at the bottom right, along with a **log out** button - [6]. Clicking on the log out button terminates the current user session and brings the user to the MS login screen. 
 
 <p align="center">
-<img src="https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/blob/main/figures/HMS-components-page-example-08-01-23-annotated.png" alt="Example of a Modeling Components page" width="700"/>
+<img src="https://raw.githubusercontent.com/MobyX-HARMONY/HARMONY-Platform-Documentation/main/figures/HMS-components-page-example-08-01-23-annotated.png" alt="Example of a Modeling Components page" width="700"/>
 </p>
 <p align = "center">
-Fig. 3 - Example of a Modeling Components page.
+Fig. 4 - Example of a Modeling Components page.
 </p>
 
 The following sections A, B, C, D, and E explain in turn the main functionalities of the MS, which are:
@@ -81,7 +81,7 @@ A **Modelling Component** is a stand-alone model, developed exogenously with res
 <img src="https://user-images.githubusercontent.com/90897603/181219264-8fbcafc1-ad77-4a7a-9b58-cc8fea4ae30e.png" alt="01_components" width="700"/>
 </p>
 <p align = "center">
-Fig.3 - Modelling Components Upload and Create options
+Fig.5 - Modelling Components Upload and Create options
 </p>
 
 There are two ways to do it:
@@ -93,7 +93,7 @@ There are two ways to do it:
 <img src="https://user-images.githubusercontent.com/90897603/181220878-ba13684e-d70b-457d-9cef-5aa3594f3a68.png" alt="02_create_component" width="400"/>
 </p>
 <p align = "center">
-Fig.4 - Fields to be filled in when creating the component
+Fig.6 - Fields to be filled in when creating the component
 </p>
 
 In both cases, in the **_Components_** tab, beside the component name, it is possible to view the component' description page by clicking on the button **_view_**. The aim of the component page is to show the component structure in terms of input and output, both as a list of files and in a schematic visual representation.
@@ -102,7 +102,7 @@ In both cases, in the **_Components_** tab, beside the component name, it is pos
 <img src="https://user-images.githubusercontent.com/90897603/181221602-6cdafdba-1c42-4001-9997-69abd7853348.png" alt="03_visual repr" width="700"/>
 </p>
 <p align = "center">
-Fig.5 - Visual representation of a Modelling Component (Inputs highlighted in red, Outputs highlighted in green)
+Fig.7 - Visual representation of a Modelling Component (Inputs highlighted in red, Outputs highlighted in green)
 </p>
 
 ## B) Build a Modelling Template
@@ -111,7 +111,7 @@ Fig.5 - Visual representation of a Modelling Component (Inputs highlighted in re
 <img src="https://user-images.githubusercontent.com/90897603/182787505-766c2b0f-126e-4d3f-ba98-8063131aa463.png" alt="04B_template_scheme" width="700"/>
 </p>
 <p align = "center">
-Fig.6 - Template created as combination of one or more Modelling Components
+Fig.8 - Template created as combination of one or more Modelling Components
 </p>
 
 Once one or more Modelling Components are available in the MS, it is possible to combine them to create a **Modelling Template**. In case of a single component, the template is simply replicating its structure. Otherwise, the aim of this process is to specify the linkages between two or more modelling components, e.g. the _Demographic Forecasting Model_ feeding the _Regional Economy Model_ with the variable `Total Population by Year` which is calculated in a specific output file and read in a specific input file.
@@ -120,7 +120,7 @@ Once one or more Modelling Components are available in the MS, it is possible to
 <img src="https://user-images.githubusercontent.com/90897603/181222928-2c512879-c3c6-4a1e-9b40-683a0f54c538.png" alt="04_templates" width="700"/>
 </p>
 <p align = "center">
-Fig.7 - Templates Upload and Create options
+Fig.9 - Templates Upload and Create options
 </p>
 
 There are two ways to do it:
@@ -139,14 +139,14 @@ There are two ways to do it:
 <img src="https://user-images.githubusercontent.com/90897603/181224402-db9b8c1f-e722-47a6-899c-4d18193f606a.png" alt="05_create_template" width="700"/>
 </p>
 <p align = "center">
-Fig.8 - Creating a Template usign the "Create Template function"
+Fig.10 - Creating a Template using the "Create Template function"
 </p>
 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/90897603/181224640-f7b6e1ea-37e4-4dbd-9a18-47c83fb5a851.png" alt="06_create_template_generated_inputs" width="700"/>
 </p>
 <p align = "center">
-Fig.9 - Adding Generated Inputs to a Modelling Component fed by another one
+Fig.11 - Adding Generated Inputs to a Modelling Component fed by another one
 </p>
 
 In both cases, in the **_Templates_** tab, beside the template name, it is possible to click on **_view_** to check the template structure, i.e., the Modelling components included, with their inputs, outputs and linkages, and see the visual representation of the Template. With respect to the latest, in addition to the visual representation of the single modelling component, also the linkages between the models used for the Template are represented with purple arrow(s).
@@ -155,7 +155,7 @@ In both cases, in the **_Templates_** tab, beside the template name, it is possi
 <img src="https://user-images.githubusercontent.com/90897603/181225094-4e250bb3-7b02-4673-8e7d-1dfe4c177c69.png" alt="07_visual_repr_template" width="700"/>
 </p>
 <p align = "center">
-Fig.10 - Visual representation of a Template, with the Modelling Components and their linkages
+Fig.12 - Visual representation of a Template, with the Modelling Components and their linkages
 </p>
 
 
@@ -165,7 +165,7 @@ Fig.10 - Visual representation of a Template, with the Modelling Components and 
 <img src="https://user-images.githubusercontent.com/90897603/181226094-8310ffb3-f8f2-4334-8f87-321cf6f19414.png" alt="08_projects" width="700"/>
 </p>
 <p align = "center">
-Fig.11 - Select a Template to create a Project with it
+Fig.13 - Select a Template to create a Project with it
 </p>
 
 Once the modelling **template** has been created, it can be used to upload the input files representing the metropolitan area of interest and initialize the related **Project**. By uploading input files related to a specific context, the Modelling Components and the Templates are applied to the case studies within the **Project**. With this step, not only developers and modellers can use the HARMONY MS, but also planners can play with it. 
@@ -174,7 +174,7 @@ Once the modelling **template** has been created, it can be used to upload the i
 <img src="https://user-images.githubusercontent.com/90897603/182788316-c004879a-bc51-4108-b8c1-fb04f4de55a1.png" alt="08B_project_sheme" width="700"/>
 </p>
 <p align = "center">
-Fig.12 - From a Template, different Projects can be created
+Fig.14 - From a Template, different Projects can be created
 </p>
 
 To create a Project, one can navigate to the **_Projects_** tab, choose the Template to use, and click on **_Create Project_**.  In the _Create Project_ tab, it is possible to move from a modelling component to another one, uploading the required input files. 
@@ -184,7 +184,7 @@ The inputs needed are listed under the label _File key and description_: if an i
 <img src="https://user-images.githubusercontent.com/90897603/181227066-6d3f78bf-c505-4d75-9047-ecbe995e3c2a.png" alt="09_create_project" width="700"/>
 </p>
 <p align = "center">
-Fig.13 - Creating a Project
+Fig.15 - Creating a Project
 </p>
 
 The **HARMONY MS** is able to automatically recognize the input files, if the names are matching those described in the component specifications. Otherwise, one can simply click on the input file not recognized, and select manually the corresponding input file of the modelling component in the related folder. 
@@ -194,7 +194,7 @@ Once all the input files of all the modelling components of the template are cor
 <img src="https://user-images.githubusercontent.com/90897603/181227081-66bea783-a8e0-44dc-b773-95f7adb3a2ea.png" alt="10_uploading_files" width="400"/>
 </p>
 <p align = "center">
-Fig.14 - Uploading files when creating the Projects. 
+Fig.16 - Uploading files when creating the Projects. 
 </p>
 
 
@@ -215,7 +215,7 @@ Moving to the tab **_Scenarios_** of the HARMONY MS, the _default scenario_ auto
 <img src="https://user-images.githubusercontent.com/90897603/190126545-e353d9fa-e54c-42de-8993-2f464e27dfac.png" alt="11_scenarios" width="700"/>
 </p>
 <p align = "center">
-Fig.15 - Scenarios created and run for the Project specified in the top right corner. On the right the options for each scenario.
+Fig.17 - Scenarios created and run for the Project specified in the top right corner. On the right the options for each scenario.
 </p>
 
 ### ii) Create different Scenarios
@@ -225,7 +225,7 @@ One of the main goals of the HARMONY MS is to compare different scenarios, throu
 <img src="https://user-images.githubusercontent.com/90897603/182788823-2069f892-cf5e-4c62-96f9-b8f2e5f8a0d5.png" alt="11B_scenarios_scheme" width="700"/>
 </p>
 <p align = "center">
-Fig.16 - Different Scenarios can be created for the same Project.
+Fig.18 - Different Scenarios can be created for the same Project.
 </p>
 
 ## E) Compare different Scenarios in the HARMONY MS Dashboard
@@ -238,13 +238,13 @@ The list of KPIs is available from a menu at the top of the page: it is possibil
 <img src="https://user-images.githubusercontent.com/104624274/182834760-1dc7a889-3059-41a6-9044-ab9079ab506e.png" alt="configuration" width="700"/>
 </p>
 <p align = "center">
-Fig.17 - Selecting a KPI in the HARMONY MS Dashboard.
+Fig.19 - Selecting a KPI in the HARMONY MS Dashboard.
 </p>
 
-Once a KPI is added, using the buttons at the bottom of the KPI (Fig. X1), it is possible to (going through the buttons from left to right):
+Once a KPI is added, using the buttons at the bottom of the KPI (Fig. 20), it is possible to (going through the buttons from left to right):
 1. delete it.
-1. enlarge it (its width is set to the width of the dashboard - see Fig. X2).
-1. shrink it (its width is set to one third of the width of the dashboard, so that three small sized KPIs can be shown next to each other - see Fig. X1).
+1. enlarge it (its width is set to the width of the dashboard - see Fig. 21).
+1. shrink it (its width is set to one third of the width of the dashboard, so that three small sized KPIs can be shown next to each other - see Fig. 20).
 1. download its data (in CSV format).
 1. select it (for a batch action - so far deletion is supported).
 
@@ -255,14 +255,14 @@ Several KPIs can be deleted by first selecting them and then clicking on the red
 <img src="https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/blob/main/figures/kpis.png" alt="KPIs" width="700"/>
 </p>
 <p align = "center">
-Fig. X1 - Three KPIs in a row of the dashboard.
+Fig.20 - Three KPIs in a row of the dashboard.
 </p>
 
 <p align="center">
 <img src="https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/blob/main/figures/kpis-enlarged.png" alt="KPIs enlarged" width="700"/>
 </p>
 <p align = "center">
-Fig. X2 - KPI 1 is enlarged (compare to Fig. X1).
+Fig.21 - KPI 1 is enlarged (compare to Fig. 20).
 </p>
 
 
@@ -274,7 +274,7 @@ In addition, the following functionality is available by clicking at the `Config
 <img src="https://user-images.githubusercontent.com/90897603/182828505-087b0ca9-3496-40ab-8306-7c55a7b00ec8.png" alt="configuration" width="700"/>
 </p>
 <p align = "center">
-Fig.18 - View or download input and output files in the HARMONY MS Dashboard.
+Fig.22 - View or download input and output files in the HARMONY MS Dashboard.
 </p>
 
 When more than one scenario is simulated, it is possible to compare them through the **HARMONY MS Dashboard**.
@@ -286,7 +286,7 @@ By clicking on the name of the Project on the left side, on top of the page it i
 <img src="https://user-images.githubusercontent.com/90897603/181229554-e0652bcc-5020-4cb5-80ba-9c43eabbdad7.png" alt="12_Dash_comparison" width="700"/>
 </p>
 <p align = "center">
-Fig.19 - Comparing a KPI for different scenarios in the HARMONY MS Dashboard.
+Fig.23 - Comparing a KPI for different scenarios in the HARMONY MS Dashboard.
 </p>
 
 # 3. Extending the MS 
@@ -439,7 +439,7 @@ A successful login as Admin will represent the following screen. Click the add u
 <img src="https://github.com/MobyX-HARMONY/HARMONY-Platform-Documentation/blob/main/figures/create-user.png" alt="Create user" width="700"/>
 </p>
 <p align = "center">
-Fig.X - Creating a new user.
+Fig.24 - Creating a new user.
 </p>
 
 
