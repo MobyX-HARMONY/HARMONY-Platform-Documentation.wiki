@@ -5,6 +5,7 @@ This is the Online Manual of the HARMONY Modeling Suite (**MS** for short). It e
 The MS targets two end users - Transport Modelers (**Modelers** for short) and Transport Planners (**Planners** for short). It also assumes two supporting roles, that of Component Developers (**Developers** for short) and of platform **Maintainers**.  
 
 There are five important concepts in the MS: 
+
 1. **Modeling Components**
 1. **Modeling Templates**
 1. **Projects** 
@@ -48,6 +49,7 @@ Fig.3 - MS home page.
 </p>
 
 For instance, if the user clicks on the "Modeling Components" in the home page, they are redirected to the corresponding page, which will look like the one of Fig. 4. Note that depending on the components that are so far created or uploaded, different components would appear in the list. However, each of the main screens (Modeling Components, Modeling Templates, Projects, Scenarios) has the following in common: 
+
 1. The **logo** of the MS appears at the top left of the screen - [1] in Fig. 4.
 1. The **active screen** is highlighted in blue background in the left side-menu - [2]. 
 1. The **name** of the logged-in user appears at the bottom left - [3]. 
