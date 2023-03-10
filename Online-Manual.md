@@ -28,7 +28,7 @@ A more detailed definition of the above roles and main concepts is available in 
 # 2. Walkthrough of Main Functionalities 
  
 A walkthrough of the main functionalities (and corresponding screens) of the MS is described in the sections below.
-If you want to try out the examples, the mentioned files can be found [here](https://www.dropbox.com/home/HARMONY%20models/specifications).
+If you want to try out the examples, the mentioned files can be found [here](https://www.dropbox.com/sh/2rzhf3k5w4k3qbl/AACkATR1sHTtm0RRW21rKpE9a?dl=0).
 
 The first step as an end user (Modeler or Planner) is to **login** to the platform (Fig. 2). For this, the user needs to navigate to the URL of the platform and use the user name and password provided to them by the platform maintainers. The User Type option needs to be "User" (preselected) and not "Admin".  
 
